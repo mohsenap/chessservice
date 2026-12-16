@@ -36,3 +36,10 @@ from and to. See service.test.js for a complete exchange.
 
 Sessions live in memory in one Node process and disappear on restart.
 Device IDs are client supplied and unauthenticated.
+
+## Live integration test
+
+Run `npm run testvercel` after `npm ci` to test https://chessservice.vercel.app
+over HTTPS and WSS. No local build or server is needed. The test runs the same
+checks as `npm test`, creates two temporary players with unique IDs, and
+deletes the test game after the move.

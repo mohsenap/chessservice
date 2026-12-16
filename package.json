@@ -6,7 +6,8 @@
     "dev": "node server.js --dev",
     "build": "next build",
     "start": "node server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "testvercel": "node service.test.js --vercel"
   },
   "dependencies": {
     "@se-oss/stockfish": "1.0.1",
