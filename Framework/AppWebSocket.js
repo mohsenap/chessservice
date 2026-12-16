@@ -12,7 +12,7 @@ class AppWebSocket {
     this.nextOnlinePlayId = 1;
     this.handleUpgrade = this.handleUpgrade.bind(this);
 
-    this.server.on("upgrade", this.handleUpgrade);
+    this.server?.on("upgrade", this.handleUpgrade);
     this.webSocketServer.on("connection", (client, request) => {
       const url = new URL(request.url || "/", "http://localhost");
       const game = url.searchParams.get("game") || "";
@@ -144,9 +144,10 @@ class AppWebSocket {
   }
 
   close() {
-    this.server.off("upgrade", this.handleUpgrade);
+    this.server?.off("upgrade", this.handleUpgrade);
     this.webSocketServer.close();
   }
 }
 
 module.exports = AppWebSocket;
+
