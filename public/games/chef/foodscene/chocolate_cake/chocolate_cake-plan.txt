@@ -1,0 +1,504 @@
+{
+  "Steps": [
+    {
+      "Step": 1,
+      "Action": "collect",
+      "Item": "CakeFlour",
+      "Title": "برداشت آرد سفید قنادی",
+      "Prompt": "آرد سفید قنادی",
+      "Review": "اقلام این برداشت (CakeFlour ۱۹۰ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 2,
+      "Action": "collect",
+      "Item": "CasterSugar",
+      "Title": "برداشت شکر دانه‌ریز",
+      "Prompt": "شکر دانه‌ریز",
+      "Review": "اقلام این برداشت (CasterSugar ۱۹۰ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 3,
+      "Action": "collect",
+      "Item": "NaturalCocoa",
+      "Title": "برداشت پودر کاکائوی طبیعی",
+      "Prompt": "پودر کاکائوی طبیعی",
+      "Review": "اقلام این برداشت (NaturalCocoa ۳۰ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 4,
+      "Action": "collect",
+      "Item": "BakingSoda",
+      "Title": "برداشت جوش شیرین",
+      "Prompt": "جوش شیرین",
+      "Review": "اقلام این برداشت (BakingSoda ۴ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 5,
+      "Action": "collect",
+      "Item": "FineSalt",
+      "Title": "برداشت نمک ریز",
+      "Prompt": "نمک ریز",
+      "Review": "اقلام این برداشت (FineSalt ۲ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 6,
+      "Action": "collect",
+      "Item": "CakeOil",
+      "Title": "برداشت روغن مایع بی‌بو",
+      "Prompt": "روغن مایع بی‌بو",
+      "Review": "اقلام این برداشت (CakeOil ۷۵ گرم و کمی برای قالب کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 7,
+      "Action": "collect",
+      "Item": "WhiteVinegar",
+      "Title": "برداشت سرکه سفید ۵٪",
+      "Prompt": "سرکه سفید ۵٪",
+      "Review": "اقلام این برداشت (WhiteVinegar ۱۵ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 8,
+      "Action": "collect",
+      "Item": "Water",
+      "Title": "برداشت آب آشامیدنی",
+      "Prompt": "آب آشامیدنی",
+      "Review": "اقلام این برداشت (Water ۲۴۰ گرم کابینت مواد کافی‌شاپ) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 9,
+      "Action": "collect",
+      "Item": "Scale",
+      "Title": "برداشت ترازوی دیجیتال",
+      "Prompt": "ترازوی دیجیتال",
+      "Review": "اقلام این برداشت (Scale) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 10,
+      "Action": "collect",
+      "Item": "MixBowl",
+      "Title": "برداشت کاسه استیل",
+      "Prompt": "کاسه استیل",
+      "Review": "اقلام این برداشت (MixBowl) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 11,
+      "Action": "collect",
+      "Item": "Whisk",
+      "Title": "برداشت همزن دستی",
+      "Prompt": "همزن دستی",
+      "Review": "اقلام این برداشت (Whisk) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 12,
+      "Action": "collect",
+      "Item": "PastryBrush",
+      "Title": "برداشت فرچهٔ قنادی",
+      "Prompt": "فرچهٔ قنادی",
+      "Review": "اقلام این برداشت (PastryBrush) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 13,
+      "Action": "collect",
+      "Item": "CakeTin",
+      "Title": "برداشت قالب گرد ۲۰ سانتی‌متری",
+      "Prompt": "قالب گرد ۲۰ سانتی‌متری",
+      "Review": "اقلام این برداشت (CakeTin) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 14,
+      "Action": "collect",
+      "Item": "CoolingRack",
+      "Title": "برداشت توری خنک‌کننده",
+      "Prompt": "توری خنک‌کننده",
+      "Review": "اقلام این برداشت (CoolingRack) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 15,
+      "Action": "collect",
+      "Item": "CakeTray",
+      "Title": "برداشت سینی کیک",
+      "Prompt": "سینی مخصوص کیک",
+      "Review": "اقلام این برداشت (CakeTray) را از کابینت قنادی بردار، به محل آماده‌سازی ببر و قرار گرفتن آن روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 16,
+      "Action": "collect",
+      "Item": "OvenMitts",
+      "Title": "برداشت دستکش فر",
+      "Prompt": "دستکش فر",
+      "Review": "اقلام این برداشت (OvenMitts) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 17,
+      "Action": "preheat",
+      "Title": "گرم کردن فر",
+      "Prompt": "فر قنادی را روی ۱۷۵ درجهٔ سانتی‌گراد تنظیم کن و تا رسیدن به دما صبر کن."
+    },
+    {
+      "Step": 18,
+      "Action": "grease",
+      "Title": "چرب کردن قالب",
+      "Prompt": "با فرچه کف و دیوارهٔ قالب گرد ۲۰ سانتی‌متری را با لایهٔ نازکی از روغن چرب کن."
+    },
+    {
+      "Step": 19,
+      "Action": "dry",
+      "Title": "توزین و مخلوط کردن مواد خشک",
+      "Prompt": "کاسه را روی ترازو بگذار و پیش از افزودن هر ماده ترازو را صفر کن. ۱۹۰ گرم آرد، ۱۹۰ گرم شکر، ۳۰ گرم کاکائوی طبیعی، ۴ گرم جوش شیرین و ۲ گرم نمک بریز. با همزن دستی گلوله‌های کاکائو را باز کن."
+    },
+    {
+      "Step": 20,
+      "Action": "mix",
+      "Title": "آماده کردن مایه",
+      "Prompt": "۲۴۰ گرم آب، ۷۵ گرم روغن و ۱۵ گرم سرکه سفید ۵٪ را اضافه کن. فقط تا ناپدید شدن رگه‌های آرد هم بزن."
+    },
+    {
+      "Step": 21,
+      "Action": "fill",
+      "Title": "ریختن مایه در قالب",
+      "Prompt": "مایه را بلافاصله در قالب چرب بریز و سطح آن را صاف کن."
+    },
+    {
+      "Step": 22,
+      "Action": "bake",
+      "Title": "پخت در فر",
+      "Prompt": "قالب را در فر گرم بگذار. حدود ۳۰ تا ۳۵ دقیقه بپز تا وسط کیک با فشار ملایم به جای خود برگردد."
+    },
+    {
+      "Step": 23,
+      "Action": "cool",
+      "Title": "خنک کردن",
+      "Prompt": "قالب داغ را با دستکش فر روی توری بگذار. پس از ۱۰ دقیقه کیک را از قالب خارج کن و روی توری کاملاً خنک کن."
+    },
+    {
+      "Step": 24,
+      "Action": "decorate",
+      "Title": "تزیین کیک",
+      "Prompt": "با شکلات و خامه روی کیک گل و قلب بکش."
+    },
+    {
+      "Step": 25,
+      "Action": "refrigerate",
+      "Title": "قرار دادن کیک در یخچال ویترینی",
+      "Prompt": "کیک تزیین‌شده را روی سینی مخصوص بگذار. درِ ویترین یخچالی شیرینی‌پزی را باز کن، سینی را داخل آن قرار بده و در را ببند."
+    },
+    {
+      "Step": 26,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ سرو",
+      "Prompt": "چرخ سرو را جلوی ویترین یخچالی شیرینی‌پزی بیاور.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 27,
+      "Action": "load_cart",
+      "Title": "گذاشتن سینی کیک روی چرخ",
+      "Prompt": "درِ ویترین یخچالی شیرینی‌پزی را باز کن، سینی کیک را بردار و روی طبقهٔ بالایی چرخ سرو بگذار؛ سپس در را ببند.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 28,
+      "Action": "push_cart",
+      "Title": "بردن چرخ به سالن",
+      "Prompt": "چرخ سرو را از آشپزخانه به سالن و کنار میز دونفره ببر.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 29,
+      "Action": "deliver_table",
+      "Title": "سرو کیک شکلاتی",
+      "Prompt": "سینی کیک را از روی چرخ بردار و در مرکز میز مهمان قرار بده.",
+      "TableSeats": 2
+    }
+  ],
+  "Materials": {
+    "CakeFlour": {
+      "Units": 1,
+      "Amount": "۱۹۰ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "CasterSugar": {
+      "Units": 1,
+      "Amount": "۱۹۰ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "NaturalCocoa": {
+      "Units": 1,
+      "Amount": "۳۰ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "BakingSoda": {
+      "Units": 1,
+      "Amount": "۴ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "FineSalt": {
+      "Units": 1,
+      "Amount": "۲ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "CakeOil": {
+      "Units": 1,
+      "Amount": "۷۵ گرم و کمی برای قالب",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "WhiteVinegar": {
+      "Units": 1,
+      "Amount": "۱۵ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    },
+    "Water": {
+      "Units": 1,
+      "Amount": "۲۴۰ گرم",
+      "Source": "کابینت مواد کافی‌شاپ"
+    }
+  },
+  "Voices": {
+    "Policy": "Play the matching WAV or MP3 when present.",
+    "Folder": "res://Audio/ChocolateCake/",
+    "Recordings": {
+      "res://Audio/ChocolateCake/BakingSoda.wav": {
+        "Text": "[playful] جوش شیرین رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CakeFlour.wav": {
+        "Text": "[playful] آرد سفید قنادی رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CakeOil.wav": {
+        "Text": "[playful] روغن مایع بی‌بو رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CakePlate.wav": {
+        "Text": "[playful] بشقاب سرو کیک رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CakeTray.wav": {
+        "Text": "[playful] سینی مخصوص کیک رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "همان راوی سایر صداهای کیک؛ نام سینی را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/CakeTin.wav": {
+        "Text": "[playful] قالب گرد ۲۰ سانتی‌متری رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CasterSugar.wav": {
+        "Text": "[playful] شکر دانه‌ریز رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CoolingRack.wav": {
+        "Text": "[playful] توری خنک‌کننده رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/FineSalt.wav": {
+        "Text": "[playful] نمک ریز رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/MixBowl.wav": {
+        "Text": "[playful] کاسه استیل رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/NaturalCocoa.wav": {
+        "Text": "[playful] پودر کاکائوی طبیعی رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/OvenMitts.wav": {
+        "Text": "[playful] دستکش فر رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/PastryBrush.wav": {
+        "Text": "[playful] فرچهٔ قنادی رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/Scale.wav": {
+        "Text": "[playful] ترازوی دیجیتال رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/Water.wav": {
+        "Text": "[playful] آب آشامیدنی رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/Whisk.wav": {
+        "Text": "[playful] همزن دستی رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/WhiteVinegar.wav": {
+        "Text": "[playful] سرکه سفید ۵٪ رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_BakingSoda.wav": {
+        "Text": "[focused] ۴ گرم جوش شیرین رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_CakeFlour.wav": {
+        "Text": "[focused] ۱۹۰ گرم آرد سفید قنادی رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_CakeOil.wav": {
+        "Text": "[guiding] هفتاد و پنج گرم روغن رو اندازه بگیر و توی کاسه بریز. یه کوچولو روغن هم برای چرب کردن قالب کنار بذار. 🥣",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_CasterSugar.wav": {
+        "Text": "[focused] ۱۹۰ گرم شکر دانه‌ریز رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_FineSalt.wav": {
+        "Text": "[focused] ۲ گرم نمک ریز رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_NaturalCocoa.wav": {
+        "Text": "[focused] ۳۰ گرم پودر کاکائوی طبیعی رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_Water.wav": {
+        "Text": "[focused] ۲۴۰ گرم آب آشامیدنی رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/add_WhiteVinegar.wav": {
+        "Text": "[focused] ۱۵ گرم سرکه سفید ۵٪ رو اندازه بگیر و به کاسه اضافه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/bake.wav": {
+        "Text": "[focused] قالب را در فر گرم بگذار. حدود ۳۰ تا ۳۵ دقیقه بپز تا وسط کیک با فشار ملایم به جای خود برگردد. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/cool.wav": {
+        "Text": "[focused] قالب داغ را با دستکش فر روی توری بگذار. پس از ۱۰ دقیقه کیک را از قالب خارج کن و روی توری کاملاً خنک کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/decorate.wav": {
+        "Text": "[focused] با شکلات و خامه روی کیک گل و قلب بکش. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/deliver.wav": {
+        "Text": "[guiding] گرفتیش! حالا آروم بذارش روی میز کار. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/deliver_table.wav": {
+        "Text": "[guiding] کیک آماده‌ست! سینی رو از روی چرخ سرو بردار و آروم روی میز مهمون بذار. 👩‍🍳",
+        "Notes": "راوی؛ با لحن گرم راهنمایی کن و روی میز مهمان تأکید کن.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/bring_cart.wav": {
+        "Text": "[guiding] چرخ سرو رو جلوی ویترین یخچالی شیرینی‌پزی بیار. 👩‍🍳",
+        "Notes": "راوی؛ واضح و کوتاه راهنمایی کن تا چرخ برای بارگیری آماده شود.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/load_cart.wav": {
+        "Text": "[guiding] سینی کیک رو از یخچال بردار و روی چرخ سرو بذار. 👩‍🍳",
+        "Notes": "راوی؛ حرکت سینی از یخچال به چرخ را روشن بگو.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/push_cart.wav": {
+        "Text": "[guiding] چرخ سرو رو تا کنار میز دونفره ببر. 👩‍🍳",
+        "Notes": "راوی؛ مسیر چرخ تا میز مهمان را کوتاه و روشن راهنمایی کن.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/dry.wav": {
+        "Text": "[focused] کاسه را روی ترازو بگذار و پیش از افزودن هر ماده ترازو را صفر کن. ۱۹۰ گرم آرد، ۱۹۰ گرم شکر، ۳۰ گرم کاکائوی طبیعی، ۴ گرم جوش شیرین و ۲ گرم نمک بریز. با همزن دستی گلوله‌های کاکائو را باز کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/fill.wav": {
+        "Text": "[focused] مایه را بلافاصله در قالب چرب بریز و سطح آن را صاف کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/finished.wav": {
+        "Text": "[excited] وااای، ببین چه کیکی شد! 🍫 [delighted] تبریییک، سرآشپز! این کیک شکلاتی رو خودت پختی! 🎉",
+        "Notes": "راوی؛ «وااای» را با تعجب شیرین شروع کن، بعد از «تبریییک» مکث کن و روی «خودت» تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/grease.wav": {
+        "Text": "[focused] با فرچه کف و دیوارهٔ قالب گرد ۲۰ سانتی‌متری را با لایهٔ نازکی از روغن چرب کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/mix.wav": {
+        "Text": "[focused] ۲۴۰ گرم آب، ۷۵ گرم روغن و ۱۵ گرم سرکه سفید ۵٪ را اضافه کن. فقط تا ناپدید شدن رگه‌های آرد هم بزن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/preheat.wav": {
+        "Text": "[focused] فر قنادی را روی ۱۷۵ درجهٔ سانتی‌گراد تنظیم کن و تا رسیدن به دما صبر کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/serve.wav": {
+        "Text": "[focused] کیک خنک را روی بشقاب سرو بگذار. درِ یخچال ویترینی کافی‌شاپ را باز کن، بشقاب را در یخچال بگذار و در را ببند. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/stir_dry.wav": {
+        "Text": "[guiding] همزن رو توی کاسه بچرخون تا کاکائو و آرد یه رنگ بشن. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/welcome.wav": {
+        "Text": "[excited] سلااام سرآشپز! امروز مهمونمون کیک شکلاتی سفارش داده. آماده‌ای؟ [smiling] بزن بریم! 👋",
+        "Notes": "راوی؛ سلام را کمی بکش و بخش بعد را با لبخند بگو.",
+        "Source": "New remake script"
+      },
+      "res://Audio/OrderCall/answer.mp3": {
+        "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/chocolate_cake.mp3": {
+        "Text": "[cheerful] سلام سرآشپز! لطفاً کیک شکلاتی برام آماده می‌کنید؟ 😊",
+        "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/accept.mp3": {
+        "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      }
+    },
+    "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt"
+  },
+  "Description": {
+    "RequiredPay": "free",
+    "Description": "کیک کاکائویی کافی‌شاپ برای ۸ نفر، در قالب گرد ۲۰ سانتی‌متری. زمان پخت و خنک شدن در بازی سریع‌تر می‌گذرد.",
+    "Tools": [
+      "Scale",
+      "MixBowl",
+      "Whisk",
+      "PastryBrush",
+      "CakeTin",
+      "CoolingRack",
+      "CakeTray",
+      "OvenMitts",
+      "PastryDeckOven"
+    ],
+    "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "Description": {
+    "Description": "زرشک‌پلو با ته‌دیگ سیب‌زمینی و هشت تکه مرغ زعفرانی برای چهار نفر، در دو دیس جداگانه.",
+    "Tools": [
+      "RiceCup",
+      "StockPot",
+      "PotLid",
+      "SautePan",
+      "ChickenPan",
+      "BerryPan",
+      "Teaspoon",
+      "CuttingBoard",
+      "TableKnife",
+      "Colander",
+      "Platter",
+      "ChickenPlatter"
+    ],
+    "RequiredPay": "free"
+  },
+  "Materials": {
+    "RiceBag": {
+      "Units": 1,
+      "Amount": "۳ پیمانه",
+      "Source": "کابینت"
+    },
+    "Onion": {
+      "Units": 1,
+      "Amount": "۱ عدد بزرگ",
+      "Source": "سبد سبزیجات"
+    },
+    "Oil": {
+      "Units": 1,
+      "Amount": "۳ قاشق غذاخوری",
+      "Source": "کابینت"
+    },
+    "Salt": {
+      "Units": 1,
+      "Amount": "به میزان لازم",
+      "Source": "کابینت"
+    },
+    "Turmeric": {
+      "Units": 1,
+      "Amount": "۱ قاشق چای‌خوری",
+      "Source": "کابینت"
+    },
+    "BlackPepper": {
+      "Units": 1,
+      "Amount": "نیم قاشق چای‌خوری",
+      "Source": "کابینت"
+    },
+    "Chicken": {
+      "Units": 1,
+      "Amount": "یک مرغ کوچک، حدود ۱ کیلوگرم",
+      "Source": "یخچال"
+    },
+    "TomatoPaste": {
+      "Units": 1,
+      "Amount": "۲ قاشق غذاخوری",
+      "Source": "کابینت"
+    },
+    "Saffron": {
+      "Units": 1,
+      "Amount": "یک‌چهارم قاشق چای‌خوری",
+      "Source": "کابینت"
+    },
+    "زرشک": {
+      "Units": 1,
+      "Amount": "نیم پیمانه",
+      "Source": "کابینت ادویه کنار زعفران"
+    },
+    "Potato": {
+      "Units": 1,
+      "Source": "سبد سبزیجات",
+      "Amount": "یک عدد برای ته‌دیگ"
+    }
+  },
+  "Steps": [
+    {
+      "Action": "collect",
+      "Item": "RiceBag",
+      "Title": "برداشت کیسه برنج",
+      "Prompt": "کیسه برنج رو بردار!",
+      "Voice": "RiceBag",
+      "Step": 1,
+      "Review": "کیسه برنج رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "RiceCup",
+      "Title": "برداشت پیمانه",
+      "Prompt": "پیمانه رو بردار!",
+      "Voice": "RiceCup",
+      "Step": 2,
+      "Review": "پیمانه رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Oil",
+      "Title": "برداشت بطری روغن",
+      "Prompt": "بطری روغن رو بردار!",
+      "Voice": "Oil",
+      "Step": 3,
+      "Review": "بطری روغن رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "TomatoPaste",
+      "Title": "برداشت رب گوجه‌فرنگی",
+      "Prompt": "رب گوجه‌فرنگی رو بردار!",
+      "Voice": "TomatoPaste",
+      "Step": 4,
+      "Review": "رب گوجه‌فرنگی رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Onion",
+      "Title": "برداشت پیاز",
+      "Prompt": "پیاز رو بردار!",
+      "Voice": "Onion",
+      "Step": 5,
+      "Review": "پیاز رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Potato",
+      "Title": "برداشت سیب‌زمینی",
+      "Prompt": "سیب‌زمینی رو بردار!",
+      "Voice": "Potato",
+      "Step": 6,
+      "Review": "سیب‌زمینی رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک رو بردار!",
+      "Voice": "Salt",
+      "Step": 7,
+      "Review": "نمک رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Turmeric",
+      "Title": "برداشت زردچوبه",
+      "Prompt": "زردچوبه رو بردار!",
+      "Voice": "Turmeric",
+      "Step": 8,
+      "Review": "زردچوبه رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "BlackPepper",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه رو بردار!",
+      "Voice": "BlackPepper",
+      "Step": 9,
+      "Review": "فلفل سیاه رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Saffron",
+      "Title": "برداشت زعفران آسیاب‌شده",
+      "Prompt": "زعفران آسیاب‌شده رو بردار!",
+      "Voice": "Saffron",
+      "Step": 10,
+      "Review": "زعفران آسیاب‌شده رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "زرشک",
+      "Title": "برداشت کاسه زرشک قرمز",
+      "Prompt": "کاسه زرشک قرمز رو بردار!",
+      "Voice": "Barberries",
+      "Step": 11,
+      "Review": "کاسه زرشک قرمز رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Chicken",
+      "Title": "برداشت مرغ کامل",
+      "Prompt": "مرغ کامل رو بردار!",
+      "Voice": "Chicken",
+      "Step": 12,
+      "Review": "مرغ کامل رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "StockPot",
+      "Title": "برداشت قابلمه برنج",
+      "Prompt": "قابلمه برنج رو بردار!",
+      "Voice": "StockPot",
+      "Step": 13,
+      "Review": "قابلمه برنج رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "PotLid",
+      "Title": "برداشت درِ قابلمه",
+      "Prompt": "درِ قابلمه رو بردار!",
+      "Voice": "PotLid",
+      "Step": 14,
+      "Review": "درِ قابلمه رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "SautePan",
+      "Title": "برداشت تابه گود برای شستن برنج",
+      "Prompt": "تابه گود برای شستن برنج رو بردار!",
+      "Voice": "SautePan",
+      "Step": 15,
+      "Review": "تابه گود برای شستن برنج رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "ChickenPan",
+      "Title": "برداشت تابه بزرگ مرغ با در شیشه‌ای",
+      "Prompt": "تابه بزرگ مرغ رو با درِ شیشه‌ایش از کنار تابه کوچیک بردار!",
+      "Voice": "ChickenPan",
+      "Step": 16,
+      "Review": "تابه بزرگ مرغ رو با درِ شیشه‌ایش از کنار تابه کوچیک بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "BerryPan",
+      "Title": "برداشت تابه زرشک",
+      "Prompt": "حالا تابه کوچیک زرشک رو هم بردار!",
+      "Voice": "BerryPan",
+      "Step": 17,
+      "Review": "حالا تابه کوچیک زرشک رو هم بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Teaspoon",
+      "Title": "برداشت قاشق",
+      "Prompt": "قاشق رو بردار!",
+      "Voice": "Teaspoon",
+      "Step": 18,
+      "Review": "قاشق رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "CuttingBoard",
+      "Title": "برداشت تخته برش",
+      "Prompt": "تخته برش رو بردار!",
+      "Voice": "CuttingBoard",
+      "Step": 19,
+      "Review": "تخته برش رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "TableKnife",
+      "Title": "برداشت چاقوی آشپزخونه",
+      "Prompt": "چاقوی آشپزخونه رو بردار!",
+      "Voice": "TableKnife",
+      "Step": 20,
+      "Review": "چاقوی آشپزخونه رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Colander",
+      "Title": "برداشت آبکش",
+      "Prompt": "آبکش رو بردار!",
+      "Voice": "Colander",
+      "Step": 21,
+      "Review": "آبکش رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "Platter",
+      "Title": "برداشت دیس برنج",
+      "Prompt": "دیس سرو برنج رو بردار!",
+      "Voice": "Platter",
+      "Step": 22,
+      "Review": "دیس سرو برنج رو بردار!"
+    },
+    {
+      "Action": "collect",
+      "Item": "ChickenPlatter",
+      "Title": "برداشت دیس مرغ",
+      "Prompt": "یه دیس جدا هم برای مرغ بردار!",
+      "Voice": "ChickenPlatter",
+      "Step": 23,
+      "Review": "یه دیس جدا هم برای مرغ بردار!"
+    },
+    {
+      "Action": "measure",
+      "Title": "پیمانه کردن برنج",
+      "Prompt": "اول از برنج شروع کنیم! سه پیمانه برنج توی تابه گود بریز.",
+      "Voice": "measure",
+      "Target": "RiceBag",
+      "Step": 24,
+      "Review": "اول از برنج شروع کنیم! سه پیمانه برنج توی تابه گود بریز."
+    },
+    {
+      "Action": "wash",
+      "Title": "شستن و خیساندن برنج",
+      "Prompt": "آروم برنج رو بشور تا آبش زلال بشه. کمی نمک بریز و نیم ساعت فرصت بده دونه‌ها خیس بخورن.",
+      "Voice": "wash",
+      "Target": "SautePan",
+      "Step": 25,
+      "Review": "آروم برنج رو بشور تا آبش زلال بشه. کمی نمک بریز و نیم ساعت فرصت بده دونه‌ها خیس بخورن."
+    },
+    {
+      "Action": "boil",
+      "Title": "جوشاندن برنج",
+      "Prompt": "آب برنج رو خالی کن. حالا برنج رو توی آب جوش و نمک بریز. حدود هفت دقیقه صبر کن تا مغز دونه‌ها هنوز کمی سفت باشه.",
+      "Voice": "boil",
+      "Target": "StockPot",
+      "Step": 26,
+      "Review": "آب برنج رو خالی کن. حالا برنج رو توی آب جوش و نمک بریز. حدود هفت دقیقه صبر کن تا مغز دونه‌ها هنوز کمی سفت باشه."
+    },
+    {
+      "Action": "drain",
+      "Title": "آبکش کردن برنج",
+      "Prompt": "وقت آبکشه! برنج رو توی آبکش بریز و یه کم آب روش بگیر تا نمک اضافه بره.",
+      "Voice": "drain",
+      "Target": "Colander",
+      "Step": 27,
+      "Review": "وقت آبکشه! برنج رو توی آبکش بریز و یه کم آب روش بگیر تا نمک اضافه بره."
+    },
+    {
+      "Action": "tahdig",
+      "Title": "برش سیب‌زمینی برای ته‌دیگ",
+      "Prompt": "نوبت ته‌دیگ طلاییه! سیب‌زمینی رو روی تخته به هفت حلقه برش بزن. کف قابلمه روغن بریز و حلقه‌ها رو کنار هم بچین.",
+      "Voice": "tahdig",
+      "Target": "Potato",
+      "Step": 28,
+      "Review": "نوبت ته‌دیگ طلاییه! سیب‌زمینی رو روی تخته به هفت حلقه برش بزن. کف قابلمه روغن بریز و حلقه‌ها رو کنار هم بچین."
+    },
+    {
+      "Action": "steam",
+      "Title": "باز کردن راه بخار و دم کردن پلو",
+      "Prompt": "برنج رو روی سیب‌زمینی‌ها بریز. با دسته قاشق چند سوراخ در برنج ایجاد کن تا بخار بالا بیاد. درِ قابلمه رو بذار و چهل دقیقه روی شعله کم دم کن.",
+      "Voice": "steam",
+      "Target": "StockPot",
+      "Step": 29,
+      "Review": "برنج رو روی سیب‌زمینی‌ها بریز. با دسته قاشق چند سوراخ در برنج ایجاد کن تا بخار بالا بیاد. درِ قابلمه رو بذار و چهل دقیقه روی شعله کم دم کن."
+    },
+    {
+      "Action": "bloom",
+      "Title": "دم کردن زعفران",
+      "Prompt": "حالا نوبت عطر زعفرونه! کمی آب داغ روی زعفرون بریز و ده دقیقه بذار رنگ بده.",
+      "Voice": "bloom",
+      "Target": "Saffron",
+      "Step": 30,
+      "Review": "حالا نوبت عطر زعفرونه! کمی آب داغ روی زعفرون بریز و ده دقیقه بذار رنگ بده."
+    },
+    {
+      "Action": "base",
+      "Title": "سرخ کردن پیاز در تابه بزرگ",
+      "Prompt": "پیاز رو خرد کن. تابه بزرگ رو روی شعله بذار و درِ شیشه‌ایش رو بردار. روغن بریز و پیاز رو هم بزن تا طلایی بشه!",
+      "Voice": "base",
+      "Target": "Onion",
+      "Step": 31,
+      "Review": "پیاز رو خرد کن. تابه بزرگ رو روی شعله بذار و درِ شیشه‌ایش رو بردار. روغن بریز و پیاز رو هم بزن تا طلایی بشه!"
+    },
+    {
+      "Action": "brown_chicken",
+      "Title": "برش و سرخ کردن مرغ",
+      "Prompt": "مرغ رو به هشت تکه تقسیم کن. کنار پیازها بچین و فرصت بده هر دو طرفش حسابی طلایی بشه! بعد تخته و چاقو رو بشور.",
+      "Voice": "brown_chicken",
+      "Target": "Chicken",
+      "Step": 32,
+      "Review": "مرغ رو به هشت تکه تقسیم کن. کنار پیازها بچین و فرصت بده هر دو طرفش حسابی طلایی بشه! بعد تخته و چاقو رو بشور."
+    },
+    {
+      "Action": "braise",
+      "Title": "پخت مرغ زیر در شیشه‌ای",
+      "Prompt": "حالا آب، رب، زردچوبه، فلفل و نمک رو اضافه کن. کمی زعفرون بریز. درِ شیشه‌ای تابه رو بذار تا مرغ با حرارت ملایم بپزه.",
+      "Voice": "braise",
+      "Target": "TomatoPaste",
+      "Step": 33,
+      "Review": "حالا آب، رب، زردچوبه، فلفل و نمک رو اضافه کن. کمی زعفرون بریز. درِ شیشه‌ای تابه رو بذار تا مرغ با حرارت ملایم بپزه."
+    },
+    {
+      "Action": "berries",
+      "Title": "تفت کوتاه زرشک",
+      "Prompt": "یه کم روغن توی تابه کوچیک بریز. زرشک‌ها رو روی شعله کم خیلی کوتاه تفت بده تا قرمز و براق بمونن!",
+      "Voice": "berries",
+      "Target": "BerryPan",
+      "Step": 34,
+      "Review": "یه کم روغن توی تابه کوچیک بریز. زرشک‌ها رو روی شعله کم خیلی کوتاه تفت بده تا قرمز و براق بمونن!"
+    },
+    {
+      "Action": "plate_meal",
+      "Title": "چیدن دو دیس",
+      "Prompt": "چه عطری! درِ تابه رو بردار. پلو و ته‌دیگ رو توی دیس اول بکش و با زعفرون و زرشک تزیین کن. مرغ و سس رو توی دیس دوم بچین.",
+      "Voice": "plate_meal",
+      "Target": "Platter",
+      "Step": 35,
+      "Review": "چه عطری! درِ تابه رو بردار. پلو و ته‌دیگ رو توی دیس اول بکش و با زعفرون و زرشک تزیین کن. مرغ و سس رو توی دیس دوم بچین."
+    },
+    {
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ سرو",
+      "Prompt": "مهمون‌ها منتظرن! چرخ سرو رو کنار میز کار بیار.",
+      "Voice": "bring_cart",
+      "TableSeats": 4,
+      "Step": 36,
+      "Review": "مهمون‌ها منتظرن! چرخ سرو رو کنار میز کار بیار."
+    },
+    {
+      "Action": "load_cart",
+      "Title": "گذاشتن دو دیس روی چرخ",
+      "Prompt": "دیس برنج و دیس مرغ رو کنار هم روی چرخ بذار!",
+      "Voice": "load_cart",
+      "TableSeats": 4,
+      "Step": 37,
+      "Review": "دیس برنج و دیس مرغ رو کنار هم روی چرخ بذار!"
+    },
+    {
+      "Action": "push_cart",
+      "Title": "حرکت به سمت میز چهار نفره",
+      "Prompt": "آروم چرخ رو تا کنار میز چهار نفره ببر!",
+      "Voice": "push_cart",
+      "TableSeats": 4,
+      "Step": 38,
+      "Review": "آروم چرخ رو تا کنار میز چهار نفره ببر!"
+    },
+    {
+      "Action": "deliver_table",
+      "Title": "تحویل دو دیس",
+      "Prompt": "هر دو دیس رو روی میز مهمون‌ها بذار. چه سفره رنگارنگی!",
+      "Voice": "deliver_table",
+      "TableSeats": 4,
+      "Step": 39,
+      "Review": "هر دو دیس رو روی میز مهمون‌ها بذار. چه سفره رنگارنگی!"
+    }
+  ],
+  "Voices": {
+    "Policy": "Text contains ElevenLabs performance tags. Microsoft Dilara reads SpokenText. Use deliver for groups and deliver_one for single pickups.",
+    "Recordings": {
+      "user://foodscene/zereshk_polo/sound/welcome.mp3": {
+        "Text": "[excited] سلام سرآشپز!!! امروز برای چهار مهمون زرشک‌پلو با مرغ داریم! قراره عطر زعفرون تا سالن بره!",
+        "SpokenText": "سلام سرآشپز! امروز برای چهار مهمون زرشک‌پلو با مرغ داریم! قراره عطر زعفرون تا سالن بره!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/deliver.mp3": {
+        "Text": "[encouraging] حالا بذارشون روی میز کار!!!",
+        "SpokenText": "حالا بذارشون روی میز کار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/deliver_one.mp3": {
+        "Text": "[warm] حالا بذارش روی میز کار!",
+        "SpokenText": "حالا بذارش روی میز کار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/open.mp3": {
+        "Text": "[guiding] در رو باز کن!",
+        "SpokenText": "در رو باز کن!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/drawer_open.mp3": {
+        "Text": "[guiding] کشو رو باز کن!",
+        "SpokenText": "کشو رو باز کن!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/finished.mp3": {
+        "Text": "[delighted] به‌به!!! ببین زرشک‌های قرمز روی پلوی زعفرونی چقدر قشنگ شدن! نوش جان مهمون‌ها!",
+        "SpokenText": "به‌به! ببین زرشک‌های قرمز روی پلوی زعفرونی چقدر قشنگ شدن! نوش جان مهمون‌ها!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/order.mp3": {
+        "Text": "[cheerful] سلام سرآشپز! لطفاً برای چهار نفر زرشک‌پلو با مرغ آماده می‌کنید؟",
+        "SpokenText": "سلام سرآشپز! لطفاً برای چهار نفر زرشک‌پلو با مرغ آماده می‌کنید؟",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/RiceBag.mp3": {
+        "Text": "[friendly] کیسه برنج رو بردار!!!",
+        "SpokenText": "کیسه برنج رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/RiceCup.mp3": {
+        "Text": "[friendly] پیمانه رو بردار!!!",
+        "SpokenText": "پیمانه رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Oil.mp3": {
+        "Text": "[friendly] بطری روغن رو بردار!!!",
+        "SpokenText": "بطری روغن رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/TomatoPaste.mp3": {
+        "Text": "[friendly] رب گوجه‌فرنگی رو بردار!!!",
+        "SpokenText": "رب گوجه‌فرنگی رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Onion.mp3": {
+        "Text": "[friendly] پیاز رو بردار!!!",
+        "SpokenText": "پیاز رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Potato.mp3": {
+        "Text": "[friendly] سیب‌زمینی رو بردار!!!",
+        "SpokenText": "سیب‌زمینی رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Salt.mp3": {
+        "Text": "[friendly] نمک رو بردار!!!",
+        "SpokenText": "نمک رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Turmeric.mp3": {
+        "Text": "[friendly] زردچوبه رو بردار!!!",
+        "SpokenText": "زردچوبه رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/BlackPepper.mp3": {
+        "Text": "[friendly] فلفل سیاه رو بردار!!!",
+        "SpokenText": "فلفل سیاه رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Saffron.mp3": {
+        "Text": "[friendly] زعفران آسیاب‌شده رو بردار!!!",
+        "SpokenText": "زعفران آسیاب‌شده رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Barberries.mp3": {
+        "Text": "[friendly] کاسه زرشک قرمز رو بردار!!!",
+        "SpokenText": "کاسه زرشک قرمز رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Chicken.mp3": {
+        "Text": "[friendly] مرغ کامل رو بردار!!!",
+        "SpokenText": "مرغ کامل رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/StockPot.mp3": {
+        "Text": "[friendly] قابلمه برنج رو بردار!!!",
+        "SpokenText": "قابلمه برنج رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/PotLid.mp3": {
+        "Text": "[friendly] درِ قابلمه رو بردار!!!",
+        "SpokenText": "درِ قابلمه رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/SautePan.mp3": {
+        "Text": "[friendly] تابه گود برای شستن برنج رو بردار!!!",
+        "SpokenText": "تابه گود برای شستن برنج رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/ChickenPan.mp3": {
+        "Text": "[friendly] تابه بزرگ مرغ رو با درِ شیشه‌ایش از کنار تابه کوچیک بردار!!!",
+        "SpokenText": "تابه بزرگ مرغ رو با درِ شیشه‌ایش از کنار تابه کوچیک بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/BerryPan.mp3": {
+        "Text": "[cheerful] حالا تابه کوچیک زرشک رو هم بردار!",
+        "SpokenText": "حالا تابه کوچیک زرشک رو هم بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Teaspoon.mp3": {
+        "Text": "[friendly] قاشق رو بردار!!!",
+        "SpokenText": "قاشق رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/CuttingBoard.mp3": {
+        "Text": "[friendly] تخته برش رو بردار!!!",
+        "SpokenText": "تخته برش رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/TableKnife.mp3": {
+        "Text": "[friendly] چاقوی آشپزخونه رو بردار!!!",
+        "SpokenText": "چاقوی آشپزخونه رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Colander.mp3": {
+        "Text": "[friendly] آبکش رو بردار!!!",
+        "SpokenText": "آبکش رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/Platter.mp3": {
+        "Text": "[friendly] دیس سرو برنج رو بردار!!!",
+        "SpokenText": "دیس سرو برنج رو بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/ChickenPlatter.mp3": {
+        "Text": "[upbeat] یه دیس جدا هم برای مرغ بردار!",
+        "SpokenText": "یه دیس جدا هم برای مرغ بردار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/measure.mp3": {
+        "Text": "[upbeat] اول از برنج شروع کنیم! سه پیمانه برنج توی تابه گود بریز.",
+        "SpokenText": "اول از برنج شروع کنیم! سه پیمانه برنج توی تابه گود بریز.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/wash.mp3": {
+        "Text": "[gentle] آروم برنج رو بشور تا آبش زلال بشه. کمی نمک بریز و نیم ساعت فرصت بده دونه‌ها خیس بخورن.",
+        "SpokenText": "آروم برنج رو بشور تا آبش زلال بشه. کمی نمک بریز و نیم ساعت فرصت بده دونه‌ها خیس بخورن.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/boil.mp3": {
+        "Text": "[guiding] آب برنج رو خالی کن. حالا برنج رو توی آب جوش و نمک بریز. حدود هفت دقیقه صبر کن تا مغز دونه‌ها هنوز کمی سفت باشه.",
+        "SpokenText": "آب برنج رو خالی کن. حالا برنج رو توی آب جوش و نمک بریز. حدود هفت دقیقه صبر کن تا مغز دونه‌ها هنوز کمی سفت باشه.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/drain.mp3": {
+        "Text": "[focused] وقت آبکشه! برنج رو توی آبکش بریز و یه کم آب روش بگیر تا نمک اضافه بره.",
+        "SpokenText": "وقت آبکشه! برنج رو توی آبکش بریز و یه کم آب روش بگیر تا نمک اضافه بره.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/tahdig.mp3": {
+        "Text": "[excited] نوبت ته‌دیگ طلاییه!!! سیب‌زمینی رو روی تخته به هفت حلقه برش بزن. کف قابلمه روغن بریز و حلقه‌ها رو کنار هم بچین.",
+        "SpokenText": "نوبت ته‌دیگ طلاییه! سیب‌زمینی رو روی تخته به هفت حلقه برش بزن. کف قابلمه روغن بریز و حلقه‌ها رو کنار هم بچین.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/steam.mp3": {
+        "Text": "[guiding] برنج رو روی سیب‌زمینی‌ها بریز. با دسته قاشق چند سوراخ در برنج ایجاد کن تا بخار بالا بیاد. درِ قابلمه رو بذار و چهل دقیقه روی شعله کم دم کن.",
+        "SpokenText": "برنج رو روی سیب‌زمینی‌ها بریز. با دسته قاشق چند سوراخ در برنج ایجاد کن تا بخار بالا بیاد. درِ قابلمه رو بذار و چهل دقیقه روی شعله کم دم کن.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/bloom.mp3": {
+        "Text": "[warm] حالا نوبت عطر زعفرونه! کمی آب داغ روی زعفرون بریز و ده دقیقه بذار رنگ بده.",
+        "SpokenText": "حالا نوبت عطر زعفرونه! کمی آب داغ روی زعفرون بریز و ده دقیقه بذار رنگ بده.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/base.mp3": {
+        "Text": "[cheerful] پیاز رو خرد کن. تابه بزرگ رو روی شعله بذار و درِ شیشه‌ایش رو بردار. روغن بریز و پیاز رو هم بزن تا طلایی بشه!",
+        "SpokenText": "پیاز رو خرد کن. تابه بزرگ رو روی شعله بذار و درِ شیشه‌ایش رو بردار. روغن بریز و پیاز رو هم بزن تا طلایی بشه!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/brown_chicken.mp3": {
+        "Text": "[focused] مرغ رو به هشت تکه تقسیم کن. کنار پیازها بچین و فرصت بده هر دو طرفش حسابی طلایی بشه! بعد تخته و چاقو رو بشور.",
+        "SpokenText": "مرغ رو به هشت تکه تقسیم کن. کنار پیازها بچین و فرصت بده هر دو طرفش حسابی طلایی بشه! بعد تخته و چاقو رو بشور.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/braise.mp3": {
+        "Text": "[warm] حالا آب، رب، زردچوبه، فلفل و نمک رو اضافه کن. کمی زعفرون بریز. درِ شیشه‌ای تابه رو بذار تا مرغ با حرارت ملایم بپزه.",
+        "SpokenText": "حالا آب، رب، زردچوبه، فلفل و نمک رو اضافه کن. کمی زعفرون بریز. درِ شیشه‌ای تابه رو بذار تا مرغ با حرارت ملایم بپزه.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/berries.mp3": {
+        "Text": "[gentle] یه کم روغن توی تابه کوچیک بریز. زرشک‌ها رو روی شعله کم خیلی کوتاه تفت بده تا قرمز و براق بمونن!",
+        "SpokenText": "یه کم روغن توی تابه کوچیک بریز. زرشک‌ها رو روی شعله کم خیلی کوتاه تفت بده تا قرمز و براق بمونن!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/plate_meal.mp3": {
+        "Text": "[excited] چه عطری!!! درِ تابه رو بردار. پلو و ته‌دیگ رو توی دیس اول بکش و با زعفرون و زرشک تزیین کن. مرغ و سس رو توی دیس دوم بچین.",
+        "SpokenText": "چه عطری! درِ تابه رو بردار. پلو و ته‌دیگ رو توی دیس اول بکش و با زعفرون و زرشک تزیین کن. مرغ و سس رو توی دیس دوم بچین.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/bring_cart.mp3": {
+        "Text": "[upbeat] مهمون‌ها منتظرن! چرخ سرو رو کنار میز کار بیار.",
+        "SpokenText": "مهمون‌ها منتظرن! چرخ سرو رو کنار میز کار بیار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/load_cart.mp3": {
+        "Text": "[guiding] دیس برنج و دیس مرغ رو کنار هم روی چرخ بذار!",
+        "SpokenText": "دیس برنج و دیس مرغ رو کنار هم روی چرخ بذار!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/push_cart.mp3": {
+        "Text": "[cheerful] آروم چرخ رو تا کنار میز چهار نفره ببر!",
+        "SpokenText": "آروم چرخ رو تا کنار میز چهار نفره ببر!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      },
+      "user://foodscene/zereshk_polo/sound/deliver_table.mp3": {
+        "Text": "[delighted] هر دو دیس رو روی میز مهمون‌ها بذار. چه سفره رنگارنگی!!!",
+        "SpokenText": "هر دو دیس رو روی میز مهمون‌ها بذار. چه سفره رنگارنگی!",
+        "Source": "ElevenLabs Meisam - Multilingual Persian - 2026-12-14"
+      }
+    }
+  }
+}

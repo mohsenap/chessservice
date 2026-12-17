@@ -1,0 +1,289 @@
+{
+  "Steps": [
+    {
+      "Step": 1,
+      "Action": "collect",
+      "Item": "Mozzarella",
+      "Title": "برداشت موتزارلای تازه",
+      "Prompt": "کاسهٔ موتزارلای تازه را از یخچال بردار.",
+      "Review": "اقلام این برداشت (Mozzarella موتزارلای تازه یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 2,
+      "Action": "collect",
+      "Item": "Sausage",
+      "Title": "برداشت دو سوسیس",
+      "Prompt": "دو عدد سوسیس را از یخچال بردار.",
+      "Review": "اقلام این برداشت (Sausage دو عدد سوسیس یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 3,
+      "Action": "collect",
+      "Item": "KetchupBottle",
+      "Title": "برداشت بطری سس کچاپ",
+      "Prompt": "بطری سس کچاپ را از یخچال بردار.",
+      "Review": "اقلام این برداشت (KetchupBottle بطری سس کچاپ یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 4,
+      "Action": "collect",
+      "Item": "TableKnife",
+      "Title": "برداشت چاقوی آشپزخانه",
+      "Prompt": "چاقوی آشپزخانه را برای برش مواد بردار.",
+      "Review": "اقلام این برداشت (TableKnife) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 5,
+      "Action": "collect",
+      "Item": "PizzaRocker",
+      "Title": "برداشت تیغهٔ هلالی پیتزا",
+      "Prompt": "تیغهٔ هلالی پیتزا را از کشوی پایینی کابینت بردار و به میز پیتزا ببر.",
+      "Review": "اقلام این برداشت (PizzaRocker) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 6,
+      "Action": "shape",
+      "Title": "باز کردن خمیر",
+      "Prompt": "خمیر را روی میز با وردنه گرد و نازک کن."
+    },
+    {
+      "Step": 7,
+      "Action": "sauce",
+      "Title": "پخش کردن سس",
+      "Prompt": "سس گوجه را تا نزدیک لبهٔ خمیر پخش کن."
+    },
+    {
+      "Step": 8,
+      "Action": "cheese",
+      "Title": "چیدن پنیر",
+      "Prompt": "تکه‌های موتزارلا را روی سس بچین."
+    },
+    {
+      "Step": 9,
+      "Action": "cut_meat",
+      "Title": "برش سوسیس",
+      "Prompt": "هر دو سوسیس را با چاقوی آشپزخانه روی تختهٔ میز کنار تنور ورقه کن."
+    },
+    {
+      "Step": 10,
+      "Action": "add_meat",
+      "Title": "چیدن سوسیس",
+      "Prompt": "تمام حلقه‌های هر دو سوسیس را روی پنیر پخش کن."
+    },
+    {
+      "Step": 11,
+      "Action": "bake",
+      "Title": "پخت در تنور",
+      "Prompt": "پاروی چوبی را از کنار تنور بردار، به میز ببر و پیتزا را با پارو روی سنگ تنور بگذار."
+    },
+    {
+      "Step": 12,
+      "Action": "serve",
+      "Title": "بیرون آوردن پیتزا",
+      "Prompt": "با پارو پیتزا را از تنور بیرون بیاور و روی تخته بگذار."
+    },
+    {
+      "Step": 13,
+      "Action": "slice",
+      "Title": "برش پیتزا",
+      "Prompt": "با تیغهٔ هلالی پیتزا سه برش از مرکز بزن تا شش برش پیتزا داشته باشی."
+    },
+    {
+      "Step": 14,
+      "Action": "get_box",
+      "Title": "برداشت جعبه",
+      "Prompt": "جعبه و بسته‌های کوچک سس گوجه، مایونز و فرانسوی را از کابینت بالا بردار."
+    },
+    {
+      "Step": 15,
+      "Action": "pack",
+      "Title": "بسته‌بندی",
+      "Prompt": "برش‌ها را در جعبه بچین، در آن را ببند و بسته‌های سس را روی جعبه بگذار."
+    },
+    {
+      "Step": 16,
+      "Action": "load_sauces",
+      "Title": "برداشت بطری‌های سس",
+      "Prompt": "سه بطری سس را از کابینت بردار و روی چرخ سرو بگذار."
+    },
+    {
+      "Step": 17,
+      "Action": "dispatch",
+      "Title": "سرو روی میز مهمان",
+      "Prompt": "پیتزا، بسته‌های سس و سه بطری فشاری را با چرخ سرو به میز دو نفره ببر."
+    },
+    {
+      "Step": 18,
+      "Action": "open_table",
+      "Title": "باز کردن جعبه",
+      "Prompt": "در جعبه را باز کن تا مهمان‌ها پیتزا را ببینند."
+    }
+  ],
+  "Materials": {
+    "Dough": {
+      "Units": 1,
+      "Amount": "یک چانه",
+      "Source": "میز کنار تنور"
+    },
+    "Mozzarella": {
+      "Amount": "موتزارلای تازه",
+      "Units": 1,
+      "Source": "یخچال"
+    },
+    "KetchupBottle": {
+      "Units": 1,
+      "Source": "یخچال",
+      "Amount": "بطری سس کچاپ"
+    },
+    "Sausage": {
+      "Units": 2,
+      "Source": "یخچال",
+      "Amount": "دو عدد سوسیس"
+    }
+  },
+  "Voices": {
+    "Policy": "Use the configured voice folder and fall back to Margherita. PizzaRocker uses TableKnife. Meat pizzas use VegetablePizza/serve.wav. load_sauces is silent.",
+    "Folder": "res://Audio/Sausage/",
+    "Recordings": {
+      "res://Audio/Sausage/welcome.mp3": {
+        "Text": "[excited] سلااام سرآشپز! امروز مهمونمون پیتزای سوسیس سفارش داده. آماده‌ای؟ [smiling] بزن بریم! 👋",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/open.mp3": {
+        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن! 👩‍🍳",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/drawer_open.mp3": {
+        "Text": "[guiding] کشو رو به طرف خودت بکش تا بتونی وسیله رو برداری. 👩‍🍳",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/Mozzarella.mp3": {
+        "Text": "[playful] موتزارلای تازه رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/Sausage.mp3": {
+        "Text": "[playful] دو تا سوسیس رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/PizzaSauce.mp3": {
+        "Text": "[playful] سس قرمز رو از یخچال بردار و بیار روی میز کار. 🙂",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/TableKnife.mp3": {
+        "Text": "[guiding] چاقو رو از دسته بگیر و کنار تخته بذار. 👩‍🍳",
+        "Notes": "Used for both the TableKnife and PizzaRocker cues.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/deliver.mp3": {
+        "Text": "[guiding] گرفتیش! حالا آروم بذارش روی میز کار. 👩‍🍳",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/shape.mp3": {
+        "Text": "[focused] خمیر را روی میز با وردنه گرد و نازک کن. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/sauce.mp3": {
+        "Text": "[focused] سس گوجه را تا نزدیک لبهٔ خمیر پخش کن. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/cheese.mp3": {
+        "Text": "[focused] تکه‌های موتزارلا را روی سس بچین. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/cut_meat.mp3": {
+        "Text": "[focused] هر دو سوسیس را با چاقوی آشپزخانه روی تختهٔ میز کنار تنور ورقه کن. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/add_meat.mp3": {
+        "Text": "[focused] تمام حلقه‌های هر دو سوسیس را روی پنیر پخش کن. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/bake.mp3": {
+        "Text": "[focused] پاروی چوبی را از کنار تنور بردار، به میز ببر و پیتزا را با پارو روی سنگ تنور بگذار. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/serve.mp3": {
+        "Text": "[focused] با پارو پیتزا را از تنور بیرون بیاور و روی تخته بگذار. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/slice.mp3": {
+        "Text": "[focused] با تیغهٔ هلالی پیتزا سه برش از مرکز بزن تا شش برش پیتزا داشته باشی. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/get_box.mp3": {
+        "Text": "[focused] جعبه و بسته‌های کوچک سس گوجه، مایونز و فرانسوی را از کابینت بالا بردار. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/pack.mp3": {
+        "Text": "[focused] برش‌ها را در جعبه بچین، در آن را ببند و بسته‌های سس را روی جعبه بگذار. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/dispatch.mp3": {
+        "Text": "[focused] پیتزا، بسته‌های سس و سه بطری فشاری را با چرخ سرو به میز دو نفره ببر. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/open_table.mp3": {
+        "Text": "[focused] در جعبه را باز کن تا مهمان‌ها پیتزا را ببینند. 👀",
+        "Notes": "Split from the supplied combined ElevenLabs MP3.",
+        "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/Sausage/finished.mp3": {
+        "Text": "[delighted] وااای، چه پیتزای سوسیس خوش‌رنگی! [excited] آفرین سرآشپز! سفارش مهمون آماده‌ست! 🎉",
+        "Notes": "Replaced with the supplied Sausage-specific finished voice.",
+        "Source": "ElevenLabs_2026-12-13T03_59_41_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
+      },
+      "res://Audio/OrderCall/answer.mp3": {
+        "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/sausage_pizza.mp3": {
+        "Text": "[cheerful] سلام سرآشپز! لطفاً پیتزای سوسیس برام آماده می‌کنید؟ 😊",
+        "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/accept.mp3": {
+        "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      }
+    },
+    "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt",
+    "MargheritaFallbackManifest": "res://Scripts/Foods/margherita/margherita-plan.txt",
+    "ServeCueManifest": "res://Scripts/Foods/vegetable_pizza/vegetable_pizza-plan.txt"
+  },
+  "Description": {
+    "RequiredPay": "free",
+    "Description": "پیتزای تنوری با سوسیس، سس گوجه و موتزارلا.",
+    "Tools": [
+      "RollingPin",
+      "BreadPeel",
+      "PizzaPeel",
+      "ServingBoard",
+      "TableKnife",
+      "PizzaRocker",
+      "PizzaBox"
+    ],
+    "VoiceFolder": "Sausage",
+    "Meat": "Sausage",
+    "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."
+  }
+}

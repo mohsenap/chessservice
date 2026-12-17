@@ -1,0 +1,117 @@
+{
+  "Steps": [
+    {
+      "Step": 1,
+      "Action": "flour",
+      "Title": "آردپاشی میز",
+      "Prompt": "به میز کنار تنور برو و روی سطح کار کمی آرد بپاش."
+    },
+    {
+      "Step": 2,
+      "Action": "roll",
+      "Title": "باز کردن چانهٔ اول",
+      "Prompt": "چانهٔ اول را با وردنه به شکل نان تخت باز کن.",
+      "Portion": 1
+    },
+    {
+      "Step": 3,
+      "Action": "roll",
+      "Title": "باز کردن چانهٔ دوم",
+      "Prompt": "چانهٔ دوم را هم با وردنه باز کن و کنار اولی بگذار.",
+      "Portion": 2
+    },
+    {
+      "Step": 4,
+      "Action": "bake",
+      "Title": "پخت دو نان",
+      "Prompt": "با پاروی نان هر دو خمیر را روی سنگ تنور بگذار تا طلایی شوند."
+    },
+    {
+      "Step": 5,
+      "Action": "box",
+      "Title": "گذاشتن نان در جعبه",
+      "Prompt": "با پاروی گرد هر دو نان را از دهانهٔ تنور بیرون بیاور و از کنار تنور در جعبهٔ نان بگذار."
+    }
+  ],
+  "Materials": {
+    "Dough": {
+      "Units": 2,
+      "Amount": "دو چانهٔ خمیر",
+      "Source": "میز کنار تنور"
+    },
+    "Flour": {
+      "Units": 1,
+      "Amount": "کمی آرد",
+      "Source": "کاسهٔ آرد روی میز"
+    }
+  },
+  "Voices": {
+    "Policy": "Use roll_first and roll_second for the two dough portions.",
+    "Folder": "res://Audio/BakeBread/",
+    "Recordings": {
+      "res://Audio/BakeBread/bake.mp3": {
+        "Text": "[focused] با پاروی نان هر دو خمیر را روی سنگ تنور بگذار تا طلایی شوند. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/BakeBread/box.mp3": {
+        "Text": "[focused] با پاروی گرد هر دو نان را از دهانهٔ تنور بیرون بیاور و از کنار تنور در جعبهٔ نان بگذار. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/BakeBread/finished.mp3": {
+        "Text": "[delighted] وااای، چه پخت نان خوش‌رنگی! [excited] آفرین سرآشپز! سفارش مهمون آماده‌ست! 🎉",
+        "Notes": "راوی؛ پیش از آفرین مکث کن و با شادی صدایت را کمی بالا ببر.",
+        "Source": "New remake script"
+      },
+      "res://Audio/BakeBread/flour.mp3": {
+        "Text": "[focused] به میز کنار تنور برو و روی سطح کار کمی آرد بپاش. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/BakeBread/roll_first.mp3": {
+        "Text": "[guiding] وردنه رو از وسط چونهٔ اول به سمت لبه‌ها ببر. ببین چطور پهن می‌شه! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/BakeBread/roll_second.mp3": {
+        "Text": "[guiding] حالا نوبت چونهٔ دومه! اینم باز کن و کنار اولی بذار. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/BakeBread/welcome.mp3": {
+        "Text": "[excited] سلااام سرآشپز! امروز مهمونمون پخت نان سفارش داده. آماده‌ای؟ [smiling] بزن بریم! 👋",
+        "Notes": "راوی؛ سلام را کمی بکش و بخش بعد را با لبخند بگو.",
+        "Source": "New remake script"
+      },
+      "res://Audio/OrderCall/answer.mp3": {
+        "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/bake_bread.mp3": {
+        "Text": "[cheerful] سلام سرآشپز! لطفاً نان تازه برام آماده می‌کنید؟ 😊",
+        "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/accept.mp3": {
+        "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      }
+    },
+    "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt"
+  },
+  "Description": {
+    "RequiredPay": "free",
+    "Description": "دو چانه را روی میز نانوایی باز کن، در تنور بپز و نان‌های تازه را در جعبهٔ نان بگذار.",
+    "Tools": [
+      "RollingPin",
+      "BreadPeel",
+      "PizzaPeel",
+      "BreadOven",
+      "BreadBox"
+    ],
+    "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."
+  }
+}

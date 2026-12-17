@@ -1,0 +1,501 @@
+{
+  "Steps": [
+    {
+      "Step": 1,
+      "Action": "collect",
+      "Item": "Spaghetti",
+      "Title": "برداشت رشتهٔ ماکارانی",
+      "Prompt": "رشتهٔ ماکارانی را بردار.",
+      "Review": "اقلام این برداشت (Spaghetti ۲۰۰ گرم) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 2,
+      "Action": "collect",
+      "Item": "GroundBeef",
+      "Title": "برداشت گوشت چرخ‌کرده",
+      "Prompt": "گوشت چرخ‌کرده را بردار.",
+      "Review": "اقلام این برداشت (GroundBeef ۱۵۰ گرم) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 3,
+      "Action": "collect",
+      "Item": "Onion",
+      "Title": "برداشت پیاز",
+      "Prompt": "پیاز را بردار.",
+      "Review": "اقلام این برداشت (Onion یک عدد کوچک) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 4,
+      "Action": "collect",
+      "Item": "TomatoPaste",
+      "Title": "برداشت رب گوجه‌فرنگی",
+      "Prompt": "رب گوجه‌فرنگی را بردار.",
+      "Review": "اقلام این برداشت (TomatoPaste دو قاشق غذاخوری) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 5,
+      "Action": "collect",
+      "Item": "Potato",
+      "Title": "برداشت سیب‌زمینی",
+      "Prompt": "سیب‌زمینی را بردار.",
+      "Review": "اقلام این برداشت (Potato یک عدد متوسط) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 6,
+      "Action": "collect",
+      "Item": "Oil",
+      "Title": "برداشت روغن",
+      "Prompt": "روغن را بردار.",
+      "Review": "اقلام این برداشت (Oil دو قاشق غذاخوری) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 7,
+      "Action": "collect",
+      "Item": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک را بردار.",
+      "Review": "اقلام این برداشت (Salt به میزان لازم) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 8,
+      "Action": "collect",
+      "Item": "Turmeric",
+      "Title": "برداشت زردچوبه",
+      "Prompt": "زردچوبه را بردار.",
+      "Review": "اقلام این برداشت (Turmeric نصف قاشق چای‌خوری) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 9,
+      "Action": "collect",
+      "Item": "BlackPepper",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه را بردار.",
+      "Review": "اقلام این برداشت (BlackPepper یک‌چهارم قاشق چای‌خوری) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 10,
+      "Action": "collect",
+      "Item": "Paprika",
+      "Title": "برداشت پاپریکا",
+      "Prompt": "پاپریکا را بردار.",
+      "Review": "اقلام این برداشت (Paprika نصف قاشق چای‌خوری) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 11,
+      "Action": "collect",
+      "Item": "Cumin",
+      "Title": "برداشت زیره",
+      "Prompt": "زیره را بردار.",
+      "Review": "اقلام این برداشت (Cumin یک پنس) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 12,
+      "Action": "collect",
+      "Item": "StockPot",
+      "Title": "برداشت قابلمه",
+      "Prompt": "قابلمه را بردار و روی میز کار بگذار.",
+      "Review": "اقلام این برداشت (StockPot) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 13,
+      "Action": "collect",
+      "Item": "FryingPan",
+      "Title": "برداشت ماهیتابه",
+      "Prompt": "ماهیتابه را بردار و روی میز کار بگذار.",
+      "Review": "اقلام این برداشت (FryingPan) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 14,
+      "Action": "collect",
+      "Item": "Colander",
+      "Title": "برداشت آبکش",
+      "Prompt": "آبکش را بردار و روی میز کار بگذار.",
+      "Review": "اقلام این برداشت (Colander) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 15,
+      "Action": "collect",
+      "Item": "PotLid",
+      "Title": "برداشت درِ قابلمه",
+      "Prompt": "درِ قابلمه را بردار و روی میز کار بگذار.",
+      "Review": "اقلام این برداشت (PotLid) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 16,
+      "Action": "collect",
+      "Item": "CuttingBoard",
+      "Title": "برداشت تختهٔ برش",
+      "Prompt": "تختهٔ برش را بردار و روی میز کار بگذار.",
+      "Review": "اقلام این برداشت (CuttingBoard) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 17,
+      "Action": "collect",
+      "Item": "TableKnife",
+      "Title": "برداشت چاقو",
+      "Prompt": "چاقو را بردار و روی میز کار بگذار.",
+      "Review": "اقلام این برداشت (TableKnife) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 18,
+      "Action": "collect",
+      "Item": "Platter",
+      "Title": "برداشت دیس",
+      "Prompt": "یک دیس برای ماکارونی بردار.",
+      "Review": "اقلام این برداشت (Platter) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 19,
+      "Action": "chop",
+      "Target": "CuttingBoard",
+      "Title": "خرد کردن پیاز و برش سیب‌زمینی",
+      "Prompt": "روی تخته پیاز را نگینی خرد کن و سیب‌زمینی را برای ته‌دیگ حلقه کن."
+    },
+    {
+      "Step": 20,
+      "Action": "saute",
+      "Target": "FryingPan",
+      "Title": "تفت دادن پیاز",
+      "Prompt": "ماهیتابه را روی شعله بگذار. پیاز را با کمی روغن تفت بده تا طلایی شود."
+    },
+    {
+      "Step": 21,
+      "Action": "brown",
+      "Target": "GroundBeef",
+      "Title": "سرخ کردن گوشت",
+      "Prompt": "گوشت را اضافه کن و تابه را تکان بده تا گوشت تفت بخورد."
+    },
+    {
+      "Step": 22,
+      "Action": "sauce",
+      "Target": "TomatoPaste",
+      "Title": "آماده کردن مایهٔ ماکارانی",
+      "Prompt": "زردچوبه، فلفل سیاه، پاپریکا و کمی زیره بریز. رب را تفت بده، کمی آب اضافه کن و بگذار مایه غلیظ شود."
+    },
+    {
+      "Step": 23,
+      "Action": "boil",
+      "Target": "StockPot",
+      "Title": "جوشاندن آب",
+      "Prompt": "قابلمه را کنار سینک از آب پر کن. روی اجاق بگذار، نمک اضافه کن و آب را به جوش بیاور."
+    },
+    {
+      "Step": 24,
+      "Action": "pasta",
+      "Target": "Spaghetti",
+      "Title": "نیم‌پز کردن رشته‌ها",
+      "Prompt": "رشته‌ها را در آب جوش بریز و هم بزن. وقتی هنوز مغز رشته کمی سفت است، وقت آبکش کردن است."
+    },
+    {
+      "Step": 25,
+      "Action": "drain",
+      "Target": "Colander",
+      "Title": "آبکش کردن",
+      "Prompt": "آبکش را در سینک بگذار و رشته‌ها را داخل آن خالی کن."
+    },
+    {
+      "Step": 26,
+      "Action": "tahdig",
+      "Target": "Potato",
+      "Title": "چیدن ته‌دیگ",
+      "Prompt": "کف قابلمه کمی روغن بریز و حلقه‌های سیب‌زمینی را کنار هم بچین."
+    },
+    {
+      "Step": 27,
+      "Action": "layer",
+      "Target": "Colander",
+      "Title": "لایه‌چینی",
+      "Prompt": "رشته و مایهٔ گوشتی را لایه‌لایه روی سیب‌زمینی‌ها بریز."
+    },
+    {
+      "Step": 28,
+      "Action": "steam",
+      "Target": "PotLid",
+      "Title": "دم کردن",
+      "Prompt": "در قابلمه را بگذار. روی شعلهٔ کم دم بده تا رشته‌ها مزه بگیرند و ته‌دیگ طلایی شود."
+    },
+    {
+      "Step": 29,
+      "Action": "dish",
+      "Target": "StockPot",
+      "Title": "کشیدن ماکارانی",
+      "Prompt": "قابلمه را بالای دیس برگردان تا ماکارونی و ته‌دیگ روی دیس قرار بگیرند."
+    },
+    {
+      "Step": 30,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ سرو",
+      "Prompt": "چرخ دوطبقه را از محل توقف به کنار میز کار بیاورید."
+    },
+    {
+      "Step": 31,
+      "Action": "load_cart",
+      "Title": "گذاشتن دیس روی چرخ",
+      "Prompt": "دیس ماکارونی را روی چرخ بگذار."
+    },
+    {
+      "Step": 32,
+      "Action": "push_cart",
+      "Title": "رساندن چرخ به سالن",
+      "Prompt": "چرخ را تا درِ شیشه‌ای هل دهید. صبر کنید دو لنگه روی ریل به طرفین باز شوند، سپس از میان در عبور کنید و کنار میز دونفره بایستید.",
+      "TableSeats": 2,
+      "Review": "چرخ حامل سفارش را از درگاه عبور بده و کنار میز مهمان متوقف کن. ظرفیت میز مهمان: 2 نفر."
+    },
+    {
+      "Step": 33,
+      "Action": "deliver_table",
+      "Title": "سرو روی میز مهمان",
+      "Prompt": "دیس ماکارونی را در مرکز میز دونفره بگذار.",
+      "TableSeats": 2,
+      "Review": "سفارش را از روی چرخ بردار و روی میز مهمان قرار بده. ظرفیت میز مهمان: 2 نفر."
+    }
+  ],
+  "Materials": {
+    "Spaghetti": {
+      "Units": 1,
+      "Amount": "۲۰۰ گرم"
+    },
+    "GroundBeef": {
+      "Units": 1,
+      "Amount": "۱۵۰ گرم"
+    },
+    "Onion": {
+      "Units": 1,
+      "Amount": "یک عدد کوچک"
+    },
+    "TomatoPaste": {
+      "Units": 1,
+      "Amount": "دو قاشق غذاخوری"
+    },
+    "Potato": {
+      "Units": 1,
+      "Amount": "یک عدد متوسط"
+    },
+    "Oil": {
+      "Units": 1,
+      "Amount": "دو قاشق غذاخوری"
+    },
+    "Salt": {
+      "Units": 1,
+      "Amount": "به میزان لازم"
+    },
+    "Turmeric": {
+      "Units": 1,
+      "Amount": "نصف قاشق چای‌خوری"
+    },
+    "BlackPepper": {
+      "Units": 1,
+      "Amount": "یک‌چهارم قاشق چای‌خوری"
+    },
+    "Paprika": {
+      "Units": 1,
+      "Amount": "نصف قاشق چای‌خوری"
+    },
+    "Cumin": {
+      "Units": 1,
+      "Amount": "یک پنس"
+    }
+  },
+  "Voices": {
+    "Policy": "Load shared FriedEgg recordings from foodscene/sharedsounds. Platter and Tray use the ServingTray recording; brown, dish, load_cart and deliver_table are silent.",
+    "Folder": "res://Audio/Makaroni/",
+    "Recordings": {
+      "res://Audio/Makaroni/BlackPepper.mp3": {
+        "Text": "فلفل سیاه رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Colander.mp3": {
+        "Text": "[playful] آبکش رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Cumin.mp3": {
+        "Text": "زیره رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/CuttingBoard.mp3": {
+        "Text": "[playful] تختهٔ برش رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/GroundBeef.mp3": {
+        "Text": "گوشت چرخ‌کرده رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Oil.mp3": {
+        "Text": "روغن رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Onion.mp3": {
+        "Text": "پیاز رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Paprika.mp3": {
+        "Text": "پاپریکا رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Plate.mp3": {
+        "Text": "[guiding] یه بشقاب تمیز بردار و روی میز بذار. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/PotLid.mp3": {
+        "Text": "[playful] درِ قابلمه رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Potato.mp3": {
+        "Text": "سیب‌زمینی رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Salt.mp3": {
+        "Text": "نمک رو بردار.",
+        "Notes": "راوی؛ جملهٔ کوتاه و مستقیم، بدون مقدار یا توضیح اضافه.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/ServingTray.mp3": {
+        "Text": "[guiding] سینی سرو رو بردار و بیار روی میز کار. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Spaghetti.mp3": {
+        "Text": "ماکارانی رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Spatula.mp3": {
+        "Text": "[guiding] کفگیر رو از دسته بگیر و بیار کنار تابه. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/StockPot.mp3": {
+        "Text": "[playful] قابلمه رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/TableKnife.mp3": {
+        "Text": "[playful] چاقو رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/TomatoPaste.mp3": {
+        "Text": "رب گوجه‌فرنگی رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/Turmeric.mp3": {
+        "Text": "زردچوبه رو بردار.",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/boil.mp3": {
+        "Text": "[focused] قابلمه را کنار سینک از آب پر کن. روی اجاق بگذار، نمک اضافه کن و آب را به جوش بیاور. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/brown.mp3": {
+        "Text": "[focused] گوشت را اضافه کن و تابه را تکان بده تا گوشت تفت بخورد. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/chop.mp3": {
+        "Text": "[focused] روی تخته پیاز را نگینی خرد کن و سیب‌زمینی را برای ته‌دیگ حلقه کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/dish.mp3": {
+        "Text": "[focused] قابلمه را بالای دیس برگردان تا ماکارونی و ته‌دیگ روی دیس قرار بگیرند. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/drain.mp3": {
+        "Text": "[focused] آبکش را در سینک بگذار و رشته‌ها را داخل آن خالی کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/finished.mp3": {
+        "Text": "[delighted] وااای، چه ماکارانی خوش‌رنگی! [excited] آفرین سرآشپز! سفارش مهمون آماده‌ست! 🎉",
+        "Notes": "راوی؛ پیش از آفرین مکث کن و با شادی صدایت را کمی بالا ببر.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/layer.mp3": {
+        "Text": "[focused] رشته و مایهٔ گوشتی را لایه‌لایه روی سیب‌زمینی‌ها بریز. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/pasta.mp3": {
+        "Text": "[focused] رشته‌ها را در آب جوش بریز و هم بزن. وقتی هنوز مغز رشته کمی سفت است، وقت آبکش کردن است. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/sauce.mp3": {
+        "Text": "[focused] زردچوبه، فلفل سیاه، پاپریکا و کمی زیره بریز. رب را تفت بده، کمی آب اضافه کن و بگذار مایه غلیظ شود. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/saute.mp3": {
+        "Text": "[focused] ماهیتابه را روی شعله بگذار. پیاز را با کمی روغن تفت بده تا طلایی شود. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/serve.mp3": {
+        "Text": "[guiding] سفارش رو بچین و آمادهٔ سرو کن. چه عطر خوبی! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/steam.mp3": {
+        "Text": "[focused] در قابلمه را بگذار. روی شعلهٔ کم دم بده تا رشته‌ها مزه بگیرند و ته‌دیگ طلایی شود. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/tahdig.mp3": {
+        "Text": "[focused] کف قابلمه کمی روغن بریز و حلقه‌های سیب‌زمینی را کنار هم بچین. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/Makaroni/welcome.mp3": {
+        "Text": "[excited] سلااام سرآشپز! امروز مهمونمون ماکارانی سفارش داده. آماده‌ای؟ [smiling] بزن بریم! 👋",
+        "Notes": "راوی؛ سلام را کمی بکش و بخش بعد را با لبخند بگو.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
+      },
+      "res://Audio/OrderCall/answer.mp3": {
+        "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian; dialogue from OrderCall.gd)"
+      },
+      "res://Audio/OrderCall/makaroni.mp3": {
+        "Text": "[cheerful] سلام سرآشپز! لطفاً ماکارانی برام آماده می‌کنید؟ 😊",
+        "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
+        "Source": "ElevenLabs (Sara - Neutral Persian Female; dialogue from OrderCall.gd)"
+      },
+      "res://Audio/OrderCall/accept.mp3": {
+        "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "ElevenLabs (Meisam - Multilingual Persian; dialogue from OrderCall.gd)"
+      }
+    },
+    "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt",
+    "SharedFriedEggCueManifest": "res://Scripts/Foods/nimroo/nimroo-plan.txt"
+  },
+  "Description": {
+    "RequiredPay": "free",
+    "Description": "ماکارانی ایرانی با مایهٔ گوشت و رب و ته‌دیگ سیب‌زمینی، برای دو نفر.",
+    "Tools": [
+      "StockPot",
+      "FryingPan",
+      "Colander",
+      "PotLid",
+      "CuttingBoard",
+      "TableKnife",
+      "Platter"
+    ],
+    "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."
+  }
+}

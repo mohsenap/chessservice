@@ -1,0 +1,241 @@
+{
+  "Steps": [
+    {
+      "Step": 1,
+      "Action": "collect",
+      "Item": "ShreddedMozzarella",
+      "Title": "برداشت موتزارلای رشته‌ای",
+      "Prompt": "کاسه‌های موتزارلای رشته‌ای، پنیر گودا، قارچ، زیتون حلقه‌ای، دانهٔ ذرت را از یخچال بردار.",
+      "Review": "اقلام این برداشت (ShreddedMozzarella موتزارلای رشته‌ای یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 2,
+      "Action": "collect",
+      "Item": "Gouda",
+      "Title": "برداشت پنیر گودا",
+      "Prompt": "",
+      "Review": "اقلام این برداشت (Gouda پنیر گودا یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 3,
+      "Action": "collect",
+      "Item": "Mushrooms",
+      "Title": "برداشت قارچ",
+      "Prompt": "",
+      "Review": "اقلام این برداشت (Mushrooms قارچ یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 4,
+      "Action": "collect",
+      "Item": "Olives",
+      "Title": "برداشت زیتون حلقه‌ای",
+      "Prompt": "",
+      "Review": "اقلام این برداشت (Olives زیتون حلقه‌ای یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 5,
+      "Action": "collect",
+      "Item": "Corn",
+      "Title": "برداشت دانهٔ ذرت",
+      "Prompt": "",
+      "Review": "اقلام این برداشت (Corn دانهٔ ذرت یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 6,
+      "Action": "collect",
+      "Item": "KetchupBottle",
+      "Title": "برداشت بطری سس کچاپ",
+      "Prompt": "بطری سس کچاپ را از یخچال بردار و به میز کنار تنور ببر.",
+      "Review": "اقلام این برداشت (KetchupBottle بطری سس کچاپ یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 7,
+      "Action": "collect",
+      "Item": "PizzaRocker",
+      "Title": "برداشت تیغهٔ هلالی پیتزا",
+      "Prompt": "تیغهٔ هلالی پیتزا را از کشوی پایینی کابینت بردار و به میز پیتزا ببر.",
+      "Review": "اقلام این برداشت (PizzaRocker) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 8,
+      "Action": "shape",
+      "Title": "باز کردن خمیر",
+      "Prompt": "خمیر را روی میز با وردنه گرد و نازک کن."
+    },
+    {
+      "Step": 9,
+      "Action": "sauce",
+      "Title": "پخش کردن سس",
+      "Prompt": "سس گوجه را تا نزدیک لبهٔ خمیر پخش کن."
+    },
+    {
+      "Step": 10,
+      "Action": "cheese",
+      "Title": "چیدن پنیر",
+      "Prompt": "موتزارلای رشته‌ای و گودا را روی سس پخش کن."
+    },
+    {
+      "Step": 11,
+      "Action": "vegetables",
+      "Title": "چیدن سبزیجات",
+      "Prompt": "قارچ، حلقه‌های زیتون و دانه‌های ذرت را روی پنیر پخش کن."
+    },
+    {
+      "Step": 12,
+      "Action": "bake",
+      "Title": "پخت در تنور",
+      "Prompt": "پاروی چوبی را از کنار تنور بردار، به میز ببر و پیتزا را با پارو روی سنگ تنور بگذار."
+    },
+    {
+      "Step": 13,
+      "Action": "serve",
+      "Title": "بیرون آوردن پیتزا",
+      "Prompt": "با پارو پیتزا را از تنور بیرون بیاور و روی تخته بگذار."
+    },
+    {
+      "Step": 14,
+      "Action": "slice",
+      "Title": "برش پیتزا",
+      "Prompt": "با تیغهٔ هلالی پیتزا سه برش از مرکز بزن تا شش برش پیتزا داشته باشی."
+    },
+    {
+      "Step": 15,
+      "Action": "get_box",
+      "Title": "برداشت جعبه",
+      "Prompt": "جعبه و بسته‌های کوچک سس گوجه، مایونز و فرانسوی را از کابینت بالا بردار."
+    },
+    {
+      "Step": 16,
+      "Action": "pack",
+      "Title": "بسته‌بندی",
+      "Prompt": "برش‌ها را در جعبه بچین، در آن را ببند و بسته‌های سس را روی جعبه بگذار."
+    },
+    {
+      "Step": 17,
+      "Action": "load_sauces",
+      "Title": "برداشت بطری‌های سس",
+      "Prompt": "سه بطری سس را از کابینت بردار و روی چرخ سرو بگذار."
+    },
+    {
+      "Step": 18,
+      "Action": "dispatch",
+      "Title": "سرو روی میز مهمان",
+      "Prompt": "پیتزا، بسته‌های سس و سه بطری فشاری را با چرخ سرو به میز دو نفره ببر."
+    },
+    {
+      "Step": 19,
+      "Action": "open_table",
+      "Title": "باز کردن جعبه",
+      "Prompt": "در جعبه را باز کن تا مهمان‌ها پیتزا را ببینند."
+    }
+  ],
+  "Materials": {
+    "Dough": {
+      "Units": 1,
+      "Amount": "یک چانه",
+      "Source": "میز کنار تنور"
+    },
+    "ShreddedMozzarella": {
+      "Amount": "موتزارلای رشته‌ای",
+      "Units": 1,
+      "Source": "یخچال"
+    },
+    "Gouda": {
+      "Amount": "پنیر گودا",
+      "Units": 1,
+      "Source": "یخچال"
+    },
+    "Mushrooms": {
+      "Amount": "قارچ",
+      "Units": 1,
+      "Source": "یخچال"
+    },
+    "Olives": {
+      "Amount": "زیتون حلقه‌ای",
+      "Units": 1,
+      "Source": "یخچال"
+    },
+    "Corn": {
+      "Amount": "دانهٔ ذرت",
+      "Units": 1,
+      "Source": "یخچال"
+    },
+    "KetchupBottle": {
+      "Units": 1,
+      "Source": "یخچال",
+      "Amount": "بطری سس کچاپ"
+    }
+  },
+  "Voices": {
+    "Policy": "Use the configured voice folder and fall back to Margherita. PizzaRocker uses TableKnife. Meat pizzas use VegetablePizza/serve.wav. load_sauces is silent.",
+    "Folder": "res://Audio/VegetablePizza/",
+    "Recordings": {
+      "res://Audio/VegetablePizza/PizzaSauce.wav": {
+        "Text": "[playful] مواد از یخچال رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/VegetablePizza/ShreddedMozzarella.wav": {
+        "Text": "[playful] موتزارلای رشته‌ای رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "New remake script"
+      },
+      "res://Audio/VegetablePizza/cheese.wav": {
+        "Text": "[focused] موتزارلای رشته‌ای و گودا را روی سس پخش کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/VegetablePizza/finished.wav": {
+        "Text": "[delighted] وااای، چه پیتزای سبزیجات خوش‌رنگی! [excited] آفرین سرآشپز! سفارش مهمون آماده‌ست! 🎉",
+        "Notes": "راوی؛ پیش از آفرین مکث کن و با شادی صدایت را کمی بالا ببر.",
+        "Source": "New remake script"
+      },
+      "res://Audio/VegetablePizza/serve.wav": {
+        "Text": "[focused] با پارو پیتزا را از تنور بیرون بیاور و روی تخته بگذار. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/VegetablePizza/vegetables.wav": {
+        "Text": "[focused] قارچ، حلقه‌های زیتون و دانه‌های ذرت را روی پنیر پخش کن. 👀",
+        "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/VegetablePizza/welcome.wav": {
+        "Text": "[excited] سلااام سرآشپز! امروز مهمونمون پیتزای سبزیجات سفارش داده. آماده‌ای؟ [smiling] بزن بریم! 👋",
+        "Notes": "راوی؛ سلام را کمی بکش و بخش بعد را با لبخند بگو.",
+        "Source": "New remake script"
+      },
+      "res://Audio/OrderCall/answer.mp3": {
+        "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/vegetable_pizza.mp3": {
+        "Text": "[cheerful] سلام سرآشپز! لطفاً پیتزای سبزیجات برام آماده می‌کنید؟ 😊",
+        "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
+        "Source": "OrderCall.gd dialogue"
+      },
+      "res://Audio/OrderCall/accept.mp3": {
+        "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
+        "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
+        "Source": "OrderCall.gd dialogue"
+      }
+    },
+    "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt",
+    "MargheritaFallbackManifest": "res://Scripts/Foods/margherita/margherita-plan.txt"
+  },
+  "Description": {
+    "RequiredPay": "free",
+    "Description": "پیتزای قارچ و زیتون با ذرت، موتزارلای رشته‌ای و پنیر گودا.",
+    "Tools": [
+      "RollingPin",
+      "BreadPeel",
+      "PizzaPeel",
+      "ServingBoard",
+      "PizzaRocker",
+      "PizzaBox"
+    ],
+    "VoiceFolder": "VegetablePizza",
+    "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."
+  }
+}
