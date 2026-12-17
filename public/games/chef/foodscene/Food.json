@@ -4,7 +4,7 @@
     "Name": "پخت نان",
     "ScriptPath": "foodscene/bake_bread/BakeBread.gd",
     "category": "نان",
-    "version": 15,
+    "version": 16,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -70,7 +70,55 @@
       ],
       "script": "foodscene/bake_bread/BakeBread.gd",
       "manifest": "foodscene/bake_bread/bake_bread-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "7a0b7391ec4a6044a825e1f69973ffeddcabd203ac6b9ce97d4f9e38d109c72f",
+          "bytes": 1236917,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/BreadPeel.glb": [
@@ -224,7 +272,7 @@
     "Name": "نیمرو",
     "ScriptPath": "foodscene/nimroo/FriedEgg.gd",
     "category": "صبحانه",
-    "version": 13,
+    "version": 14,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -313,7 +361,78 @@
       ],
       "script": "foodscene/nimroo/FriedEgg.gd",
       "manifest": "foodscene/nimroo/nimroo-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            8,
+            9,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        },
+        {
+          "hash": "c9c463da12bf0b4e3e3caf42a852f7228e2050477571b9757e10a0458e36a0fc",
+          "bytes": 2560524,
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "hash": "e610336a7d266dca0d6addfaac9cc44208f56f8383eec205b3d97bd14e5bc18b",
+          "bytes": 216600,
+          "indices": [
+            1,
+            5
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Materials/Bread.glb": [
@@ -542,7 +661,7 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 20,
+    "version": 21,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -697,7 +816,114 @@
       ],
       "script": "foodscene/joojeh_kabab/JoojehKabab.gd",
       "manifest": "foodscene/joojeh_kabab/joojeh_kabab-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            15,
+            17,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80
+          ]
+        },
+        {
+          "hash": "c2e5a1cadbc63eeb445ddc1607a8655201d6396b7c28494b2e9483abe7170d1d",
+          "bytes": 5025312,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8,
+            10,
+            12,
+            13,
+            14,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "hash": "b02986daa8bee5b629e1e414ef3969bc31db3e6448ab52ca9b51b1313680868b",
+          "bytes": 551570,
+          "indices": [
+            5,
+            6,
+            7,
+            9,
+            62
+          ]
+        },
+        {
+          "hash": "01919ed93ddfcf8a153fa573d652a96d4b876ea26cdb937111089780d1020679",
+          "bytes": 6317406,
+          "indices": [
+            11,
+            16
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Materials/BlackPepper.glb": [
@@ -1039,7 +1265,7 @@
     "Name": "ماکارانی",
     "ScriptPath": "foodscene/makaroni/Makaroni.gd",
     "category": "غذای اصلی",
-    "version": 16,
+    "version": 17,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -1186,7 +1412,103 @@
       ],
       "script": "foodscene/makaroni/Makaroni.gd",
       "manifest": "foodscene/makaroni/makaroni-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            20,
+            21,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        },
+        {
+          "hash": "b02986daa8bee5b629e1e414ef3969bc31db3e6448ab52ca9b51b1313680868b",
+          "bytes": 551570,
+          "indices": [
+            11,
+            12,
+            13,
+            15,
+            22
+          ]
+        },
+        {
+          "hash": "6096383110496614cdf608fc0d04a6eca14cfdd0d5167643911b657c971eec0b",
+          "bytes": 2834512,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Materials/BlackPepper.glb": [
@@ -1505,7 +1827,7 @@
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 24,
+    "version": 25,
     "needToUpdate": false,
     "RequiredPay": "free",
     "Id": "zereshk_polo",
@@ -1671,7 +1993,119 @@
       ],
       "script": "foodscene/zereshk_polo/ZereshkPolo.gd",
       "manifest": "foodscene/zereshk_polo/zereshk_polo-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            16,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "hash": "b02986daa8bee5b629e1e414ef3969bc31db3e6448ab52ca9b51b1313680868b",
+          "bytes": 551570,
+          "indices": [
+            7,
+            8,
+            9,
+            11,
+            19
+          ]
+        },
+        {
+          "hash": "01919ed93ddfcf8a153fa573d652a96d4b876ea26cdb937111089780d1020679",
+          "bytes": 6317406,
+          "indices": [
+            13,
+            17
+          ]
+        },
+        {
+          "hash": "29229f3f3593c368f2efe6118d89846bf61e5f09ecba94e5675b68d788066c2d",
+          "bytes": 2833913,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            10,
+            12,
+            14,
+            15,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Materials/BlackPepper.glb": [
@@ -2033,7 +2467,7 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 23,
+    "version": 24,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -2183,7 +2617,108 @@
       ],
       "script": "foodscene/fried_chicken/FriedChicken.gd",
       "manifest": "foodscene/fried_chicken/fried_chicken-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            15,
+            53,
+            55,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ]
+        },
+        {
+          "hash": "d756d9c878f81a9318bb844eaf31a2e23017385ded21cd4fd5c916966f5f8a97",
+          "bytes": 3042753,
+          "indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            56,
+            57
+          ]
+        },
+        {
+          "hash": "b02986daa8bee5b629e1e414ef3969bc31db3e6448ab52ca9b51b1313680868b",
+          "bytes": 551570,
+          "indices": [
+            8,
+            9,
+            10,
+            12,
+            54
+          ]
+        },
+        {
+          "hash": "e610336a7d266dca0d6addfaac9cc44208f56f8383eec205b3d97bd14e5bc18b",
+          "bytes": 216600,
+          "indices": [
+            1,
+            11
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Materials/BlackPepper.glb": [
@@ -2503,7 +3038,7 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 25,
+    "version": 26,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -2614,7 +3149,90 @@
       ],
       "script": "foodscene/hot_dog/HotDog.gd",
       "manifest": "foodscene/hot_dog/hot_dog-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            9,
+            41,
+            43,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "hash": "d40709f36b26513afafab192bade13a6d059c011627bcb1c29649c07fb7c56cb",
+          "bytes": 2236894,
+          "indices": [
+            0,
+            1,
+            2,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            44,
+            45
+          ]
+        },
+        {
+          "hash": "b02986daa8bee5b629e1e414ef3969bc31db3e6448ab52ca9b51b1313680868b",
+          "bytes": 551570,
+          "indices": [
+            3,
+            4,
+            5,
+            6,
+            42
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Pizza/FrenchBottle.glb": [
@@ -2886,7 +3504,7 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 19,
+    "version": 20,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3016,7 +3634,104 @@
       ],
       "script": "foodscene/margherita/Margherita.gd",
       "manifest": "foodscene/margherita/margherita-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            15,
+            16,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ]
+        },
+        {
+          "hash": "5b3a7132b2c07a26b551adb36489ce6081d2af87201b952fffb9a7f0bece59a2",
+          "bytes": 4907945,
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            18,
+            20,
+            22,
+            23,
+            25,
+            27,
+            29,
+            31,
+            33,
+            35,
+            37,
+            39,
+            41,
+            42,
+            43,
+            45,
+            46,
+            48,
+            50,
+            52,
+            54,
+            56,
+            58
+          ]
+        },
+        {
+          "hash": "6c18dda9c0453b6c5fbc23782dacdc2440e47dc8bb1dbb60c7531bbb7e2199cd",
+          "bytes": 6831623,
+          "indices": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            11,
+            17,
+            19,
+            21,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36,
+            38,
+            40,
+            44,
+            47,
+            49,
+            51,
+            53,
+            55,
+            57
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/BreadPeel.glb": [
@@ -3343,7 +4058,7 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 19,
+    "version": 20,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3482,7 +4197,103 @@
       ],
       "script": "foodscene/vegetable_pizza/VegetablePizza.gd",
       "manifest": "foodscene/vegetable_pizza/vegetable_pizza-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            19,
+            20,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "hash": "6c18dda9c0453b6c5fbc23782dacdc2440e47dc8bb1dbb60c7531bbb7e2199cd",
+          "bytes": 6831623,
+          "indices": [
+            1,
+            4,
+            6,
+            9,
+            10,
+            14,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "hash": "22aa07ec15fa76a1144fa4c9421e82954155d87580206887fc6366b350b966cb",
+          "bytes": 5558347,
+          "indices": [
+            0,
+            2,
+            3,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/BreadPeel.glb": [
@@ -3806,7 +4617,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 20,
+    "version": 21,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3932,7 +4743,96 @@
       ],
       "script": "foodscene/mortadella_pizza/MortadellaPizza.gd",
       "manifest": "foodscene/mortadella_pizza/mortadella_pizza-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            17,
+            18,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67
+          ]
+        },
+        {
+          "hash": "6c18dda9c0453b6c5fbc23782dacdc2440e47dc8bb1dbb60c7531bbb7e2199cd",
+          "bytes": 6831623,
+          "indices": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            12,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "hash": "12d06871928b8c0a0555ace6e13d4888e39e3ff3be417b0e1427a1ea930598e5",
+          "bytes": 3674880,
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            68
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/BreadPeel.glb": [
@@ -4228,7 +5128,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 22,
+    "version": 23,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4370,7 +5270,112 @@
       ],
       "script": "foodscene/sausage_pizza/SausagePizza.gd",
       "manifest": "foodscene/sausage_pizza/sausage_pizza-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            17,
+            18,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        {
+          "hash": "6c18dda9c0453b6c5fbc23782dacdc2440e47dc8bb1dbb60c7531bbb7e2199cd",
+          "bytes": 6831623,
+          "indices": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            11,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "hash": "af9f7daeab9cac0f9d5cee66d4affd387e455c6709d633495e110e46c7da7082",
+          "bytes": 3635613,
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            84
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/BreadPeel.glb": [
@@ -4730,7 +5735,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 22,
+    "version": 23,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4863,7 +5868,106 @@
       ],
       "script": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
       "manifest": "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            16,
+            17,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "hash": "6c18dda9c0453b6c5fbc23782dacdc2440e47dc8bb1dbb60c7531bbb7e2199cd",
+          "bytes": 6831623,
+          "indices": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            11,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "hash": "1aeec24c234362f24216e0dc37e19443780a7d3ad3a0df635ef4e241169392eb",
+          "bytes": 3045646,
+          "indices": [
+            0,
+            2,
+            4,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            78
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/BreadPeel.glb": [
@@ -5271,7 +6375,7 @@
     "Name": "کیک شکلاتی",
     "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
     "category": "شیرینی",
-    "version": 25,
+    "version": 26,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -5387,7 +6491,87 @@
       ],
       "script": "foodscene/chocolate_cake/ChocolateCake.gd",
       "manifest": "foodscene/chocolate_cake/chocolate_cake-plan.txt",
-      "pay": "free"
+      "pay": "free",
+      "packs": [
+        {
+          "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
+          "bytes": 737235,
+          "indices": [
+            2,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "hash": "c9a45dd47ac0e07cbd83c88785e9c5472aa6e871695c79ecd39a95245134546a",
+          "bytes": 9036245,
+          "indices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        }
+      ]
     },
     "checksums": {
       "foodmodels/Tools/CakeTray.glb": [
