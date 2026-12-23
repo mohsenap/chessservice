@@ -1,0 +1,616 @@
+{
+  "Steps": [
+    {
+      "Action": "collect",
+      "Item": "LambShoulder",
+      "Title": "برداشت سردست گوسفندی",
+      "Prompt": "از یخچال گوشت سردست رو بردار. پایهٔ کبابمون همینه.",
+      "Step": 1
+    },
+    {
+      "Action": "collect",
+      "Item": "KebabButter",
+      "Title": "برداشت کره",
+      "Prompt": "کره رو از یخچال بیار، آخر کار یه غافلگیری خوش‌عطر داریم!",
+      "Step": 2
+    },
+    {
+      "Action": "collect",
+      "Item": "Onion",
+      "Title": "برداشت چهار پیاز",
+      "Prompt": "چهار تا پیاز از سبد بردار. اشکت درنیاد سرآشپز!",
+      "Step": 3
+    },
+    {
+      "Action": "collect",
+      "Item": "MeatGrinder",
+      "Title": "برداشت چرخ گوشت",
+      "Prompt": "چرخ گوشت توی کابینت پایینه. بیارش روی میز.",
+      "Step": 4
+    },
+    {
+      "Action": "collect",
+      "Item": "BoxGrater",
+      "Title": "برداشت رنده",
+      "Prompt": "رنده رو از کابینت بردار. امروز با قسمت ریزش کار داریم.",
+      "Step": 5
+    },
+    {
+      "Action": "collect",
+      "Item": "OnionCloth",
+      "Title": "برداشت پارچهٔ آبگیری",
+      "Prompt": "پارچهٔ تمیز رو هم بیار تا آب پیازها رو بگیریم.",
+      "Step": 6
+    },
+    {
+      "Action": "collect",
+      "Item": "KebabTray",
+      "Title": "برداشت سینی سیخ‌ها",
+      "Prompt": "سینی مخصوص کباب رو از کابینت دربیار.",
+      "Step": 7
+    },
+    {
+      "Action": "collect",
+      "Item": "Paprika",
+      "Title": "برداشت پاپریکا",
+      "Prompt": "برای رنگ و عطر مایه کمی پاپریکا لازم داریم.",
+      "Step": 8
+    },
+    {
+      "Action": "collect",
+      "Item": "Sumac",
+      "Title": "برداشت سماق",
+      "Prompt": "سماق رو یادت نره، ترشی ملایمش به کباب میاد.",
+      "Step": 9
+    },
+    {
+      "Step": 10,
+      "Action": "collect",
+      "Item": "CuttingBoard",
+      "Title": "برداشت تختهٔ برش",
+      "Prompt": "تختهٔ برش رو بردار.",
+      "Review": "اقلام این برداشت (CuttingBoard) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 11,
+      "Action": "collect",
+      "Item": "TableKnife",
+      "Title": "برداشت چاقو",
+      "Prompt": "چاقو رو بردار.",
+      "Review": "اقلام این برداشت (TableKnife) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 12,
+      "Action": "collect",
+      "Item": "MarinadeBowl",
+      "Title": "برداشت کاسهٔ مرینت",
+      "Prompt": "کاسهٔ استیل مخصوص مرینت را بردار.",
+      "Review": "اقلام این برداشت (MarinadeBowl) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 13,
+      "Action": "collect",
+      "Item": "Oil",
+      "Title": "برداشت روغن",
+      "Prompt": "روغن رو بردار.",
+      "Review": "اقلام این برداشت (Oil چهار قاشق غذاخوری کابینت روغن) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 14,
+      "Action": "collect",
+      "Item": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک رو بردار.",
+      "Review": "اقلام این برداشت (Salt به میزان لازم کابینت ادویه) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 15,
+      "Action": "collect",
+      "Item": "BlackPepper",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه رو بردار.",
+      "Review": "اقلام این برداشت (BlackPepper نصف قاشق چای‌خوری کابینت ادویه) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 16,
+      "Action": "collect",
+      "Item": "Teaspoon",
+      "Title": "برداشت قاشق",
+      "Prompt": "قاشق رو بردار.",
+      "Review": "اقلام این برداشت (Teaspoon) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 17,
+      "Action": "collect",
+      "Item": "StockPot",
+      "Title": "برداشت قابلمه",
+      "Prompt": "قابلمه رو بردار.",
+      "Review": "اقلام این برداشت (StockPot) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 18,
+      "Action": "collect",
+      "Item": "RiceCup",
+      "Title": "برداشت پیمانه",
+      "Prompt": "پیمانه رو بردار.",
+      "Review": "اقلام این برداشت (RiceCup) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 19,
+      "Action": "collect",
+      "Item": "RiceBag",
+      "Title": "برداشت کیسهٔ برنج",
+      "Prompt": "کیسهٔ برنج رو بردار.",
+      "Review": "اقلام این برداشت (RiceBag سه پیمانهٔ ۲۴۰ میلی‌لیتری کابینت مواد غذایی) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 20,
+      "Action": "collect",
+      "Item": "SautePan",
+      "Title": "برداشت ظرف شستن برنج",
+      "Prompt": "ظرف شستن برنج رو بردار.",
+      "Review": "اقلام این برداشت (SautePan) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 21,
+      "Action": "collect",
+      "Item": "PotLid",
+      "Title": "برداشت در قابلمه",
+      "Prompt": "در قابلمه رو بردار.",
+      "Review": "اقلام این برداشت (PotLid) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 22,
+      "Action": "collect",
+      "Item": "Colander",
+      "Title": "برداشت آبکش",
+      "Prompt": "آبکش رو بردار.",
+      "Review": "اقلام این برداشت (Colander) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 23,
+      "Action": "collect",
+      "Item": "Potato",
+      "Title": "برداشت سیب‌زمینی",
+      "Prompt": "سیب‌زمینی رو بردار.",
+      "Review": "اقلام این برداشت (Potato یک عدد بزرگ سبد سبزیجات) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 24,
+      "Action": "collect",
+      "Item": "Platter",
+      "Title": "برداشت دیس",
+      "Prompt": "دیس رو بردار.",
+      "Review": "اقلام این برداشت (Platter) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Step": 25,
+      "Action": "collect",
+      "Item": "Tomatoes",
+      "Title": "برداشت گوجه‌فرنگی",
+      "Prompt": "گوجه‌فرنگی رو بردار.",
+      "Review": "اقلام این برداشت (Tomatoes چهار عدد کوچک یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Action": "collect",
+      "Item": "Narenj",
+      "Step": 26,
+      "Title": "برداشت دو نارنج",
+      "Prompt": "دو تا نارنج از یخچال بردار و روی میز کار بذار."
+    },
+    {
+      "Step": 27,
+      "Action": "collect",
+      "Item": "Platter",
+      "Title": "برداشت دیس",
+      "Prompt": "دیس رو بردار.",
+      "Review": "اقلام این برداشت (Platter) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+    },
+    {
+      "Action": "grate",
+      "Title": "رنده کردن پیازهای درسته",
+      "Prompt": "هر چهار پیاز رو درسته توی کاسه رنده کن و بعد همه رو روی دستمال بریز.",
+      "Target": "BoxGrater",
+      "Step": 28
+    },
+    {
+      "Action": "squeeze",
+      "Title": "آبگیری پیاز با پارچه",
+      "Prompt": "گوشه‌های پارچه رو جمع کن و خوب بفشار. برای کباب، تفالهٔ نرم پیاز رو نگه می‌داریم.",
+      "Target": "OnionCloth",
+      "Step": 29
+    },
+    {
+      "Action": "grind",
+      "Title": "برش سردست و چرخ اول",
+      "Prompt": "از سردست، گوشت و قسمت‌های چربش رو روی تخته تکه کن و با هم چرخ کن.",
+      "Target": "MeatGrinder",
+      "Step": 30
+    },
+    {
+      "Action": "regrind",
+      "Title": "چرخ دوم گوشت",
+      "Prompt": "یه دور دیگه چرخش کن. ببین بافت گوشت چقدر یکدست‌تر شد!",
+      "Target": "MeatGrinder",
+      "Step": 31
+    },
+    {
+      "Action": "knead",
+      "Title": "ادویه و ورز دادن",
+      "Prompt": "پیاز، نمک، فلفل سیاه، پاپریکا و کمی سماق! مایه رو تا بزن و حسابی ورز بده تا چسبنده بشه.",
+      "Target": "MarinadeBowl",
+      "Step": 32
+    },
+    {
+      "Action": "rest",
+      "Title": "استراحت مایه در یخچال",
+      "Prompt": "روی کاسه رو بپوشون و بذارش توی یخچال. دو ساعت فرصت داریم به پلومون برسیم.",
+      "Target": "MarinadeBowl",
+      "Step": 33
+    },
+    {
+      "Action": "measure",
+      "Title": "سه پیمانه برنج",
+      "Prompt": "برای چهار نفر سه پیمانه برنج بردار. حواست به پیمانهٔ سوم هست؟",
+      "Target": "RiceBag",
+      "Step": 34
+    },
+    {
+      "Action": "wash",
+      "Title": "شستن و خیساندن برنج",
+      "Prompt": "برنج رو آروم بشور تا آبش زلال بشه، بعد با نمک بذار خیس بخوره.",
+      "Target": "SautePan",
+      "Step": 35
+    },
+    {
+      "Action": "boil",
+      "Title": "جوشاندن برنج",
+      "Prompt": "آب که جوش اومد برنج رو بریز توی قابلمه. دونه‌ها که قد کشیدن آمادهٔ آبکشن.",
+      "Target": "StockPot",
+      "Step": 36
+    },
+    {
+      "Action": "drain",
+      "Title": "آبکش کردن",
+      "Prompt": "وقت آبکشه! آب برنج رو خالی کن و یه آب ملایم روش بگیر.",
+      "Target": "Colander",
+      "Step": 37
+    },
+    {
+      "Action": "tahdig",
+      "Title": "چیدن ته‌دیگ سیب‌زمینی",
+      "Prompt": "سیب‌زمینی‌ها رو حلقه کن و کف قابلمهٔ روغنی بچین. سر این ته‌دیگ دعوا می‌شه!",
+      "Target": "Potato",
+      "Step": 38
+    },
+    {
+      "Action": "steam",
+      "Title": "دم گذاشتن پلو",
+      "Prompt": "برنج رو روی سیب‌زمینی‌ها بریز، چند راه برای بخار باز کن و در قابلمه رو بذار.",
+      "Target": "StockPot",
+      "Step": 39
+    },
+    {
+      "Action": "retrieve",
+      "Title": "دو ساعت بعد",
+      "Prompt": "دو ساعت گذشت! کاسه رو از یخچال بیار. ببین مایه چطور خودش رو گرفته!",
+      "Target": "MarinadeBowl",
+      "Step": 40
+    },
+    {
+      "Action": "thread",
+      "Title": "چهار سیخ کوبیده و یک سیخ گوجه",
+      "Prompt": "چهار چونه بگیر، گوشت رو دور سیخ پهن کن و با انگشت شیار بنداز. گوجه‌ها رو هم بشور و سیخ کن.",
+      "Target": "MarinadeBowl",
+      "Step": 41
+    },
+    {
+      "Action": "grill",
+      "Title": "کباب کردن و برگرداندن سیخ‌ها",
+      "Prompt": "صدای جلز و ولز رو می‌شنوی؟ سیخ‌ها رو به نوبت بچرخون تا دو طرف کباب‌ها برشته بشه.",
+      "Target": "KebabTray",
+      "Step": 42
+    },
+    {
+      "Action": "butter",
+      "Title": "چیدن سیخ‌ها و آب کردن کره",
+      "Prompt": "سیخ‌های پخته رو کنار هم روی سینی بچین و کره رو توی قابلمهٔ کوچک گرم کن.",
+      "Target": "KebabButter",
+      "Step": 43
+    },
+    {
+      "Action": "plate",
+      "Title": "کشیدن چلو و ریختن کره",
+      "Prompt": "چلو و ته‌دیگ رو بکش، کباب و گوجه رو توی دیس بذار و کرهٔ داغ رو روی کباب بریز.",
+      "Target": "StockPot",
+      "Step": 44
+    },
+    {
+      "Action": "halve",
+      "Target": "Narenj",
+      "Step": 45,
+      "Title": "نصف کردن نارنج‌ها",
+      "Prompt": "هر نارنج رو از وسط نصف کن و کنار کباب‌های هر دیس دو نیمه بذار."
+    },
+    {
+      "Action": "drinks",
+      "Step": 46,
+      "Title": "چیدن نوشیدنی‌ها در سینی",
+      "Prompt": "دو لیوان دوغ و دو لیوان نوشابه پر کن و روی سینی جدا بچین."
+    },
+    {
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Prompt": "چرخ پذیرایی رو بیار، مهمون‌ها منتظرن!",
+      "Step": 47
+    },
+    {
+      "Action": "load_cart",
+      "Title": "چیدن دو طبقهٔ چرخ",
+      "Prompt": "دیس‌ها رو روی طبقهٔ بالا و سینی نوشیدنی‌ها رو روی طبقهٔ پایین چرخ بذار.",
+      "Target": "Platter",
+      "Step": 48
+    },
+    {
+      "Action": "push_cart",
+      "Title": "حرکت به سالن",
+      "Prompt": "بریم سمت سالن. بوی کباب تا اون سر رستوران پیچیده!",
+      "TableSeats": 4,
+      "Step": 49
+    },
+    {
+      "Action": "deliver_table",
+      "Title": "سرو برای چهار مهمان",
+      "Prompt": "اینم دو دیس چلوکباب کوبیده، با ته‌دیگ ترد و گوجهٔ کبابی. نوش جان!",
+      "Target": "Platter",
+      "TableSeats": 4,
+      "Step": 50
+    }
+  ],
+  "Materials": {
+    "Onion": {
+      "Units": 4,
+      "Amount": "چهار عدد",
+      "Source": "سبد سبزیجات"
+    },
+    "Oil": {
+      "Units": 1,
+      "Amount": "چهار قاشق غذاخوری",
+      "Source": "کابینت روغن"
+    },
+    "BlackPepper": {
+      "Units": 1,
+      "Amount": "نصف قاشق چای‌خوری",
+      "Source": "کابینت ادویه"
+    },
+    "Salt": {
+      "Units": 1,
+      "Amount": "برای مایه و پلو",
+      "Source": "کابینت ادویه"
+    },
+    "RiceBag": {
+      "Units": 1,
+      "Amount": "سه پیمانهٔ ۲۴۰ میلی‌لیتری",
+      "Source": "کابینت مواد غذایی"
+    },
+    "Potato": {
+      "Units": 1,
+      "Amount": "یک عدد بزرگ",
+      "Source": "سبد سبزیجات"
+    },
+    "Tomatoes": {
+      "Units": 1,
+      "Amount": "چهار عدد کوچک",
+      "Source": "یخچال"
+    },
+    "LambShoulder": {
+      "Units": 1,
+      "Amount": "۶۰۰ گرم گوشت و ۲۰۰ گرم قسمت چرب سردست",
+      "Source": "یخچال"
+    },
+    "KebabButter": {
+      "Units": 1,
+      "Amount": "۵۰ گرم کره",
+      "Source": "یخچال"
+    },
+    "Sumac": {
+      "Units": 1,
+      "Amount": "یک قاشق چای‌خوری",
+      "Source": "کابینت ادویه"
+    },
+    "Paprika": {
+      "Units": 1,
+      "Amount": "نصف قاشق چای‌خوری",
+      "Source": "کابینت ادویه"
+    },
+    "Narenj": {
+      "Units": 2,
+      "Amount": "دو عدد نارنج",
+      "Source": "یخچال"
+    }
+  },
+  "Voices": {
+    "Recordings": {
+      "foodscene/koobideh/sound/order.mp3": {
+        "Text": "[warm] [excited] سلام سرآشپز! امشب چهار نفریم. دو دیس چلوکباب کوبیده با گوجه و ته‌دیگ برامون می‌فرستین؟ ☎️"
+      },
+      "foodscene/koobideh/sound/welcome.mp3": {
+        "Text": "[cheerful] بوی کباب که بلند بشه، خود مهمونا راه میز رو پیدا می‌کنن! آماده‌ای چهار سیخ کوبیده بزنیم؟ 👨‍🍳"
+      },
+      "foodscene/koobideh/sound/deliver.mp3": {
+        "Text": "[encouraging] عالیه، حالا ببرش روی میز کار. 🙌"
+      },
+      "foodscene/koobideh/sound/finished.mp3": {
+        "Text": "[proud] دو دیس داغ، چهار تا کوبیده و یه میز پر از لبخند! دستت طلا، سرآشپز. 🌟"
+      },
+      "foodscene/koobideh/sound/LambShoulder.mp3": {
+        "Text": "[friendly] از یخچال گوشت سردست رو بردار. پایهٔ کبابمون همینه. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/KebabButter.mp3": {
+        "Text": "[friendly] کره رو از یخچال بیار، آخر کار یه غافلگیری خوش‌عطر داریم! 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Onion.mp3": {
+        "Text": "[playful] چهار تا پیاز از سبد بردار. اشکت درنیاد سرآشپز! 🧅"
+      },
+      "foodscene/koobideh/sound/MeatGrinder.mp3": {
+        "Text": "[friendly] چرخ گوشت توی کابینت پایینه. بیارش روی میز. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/BoxGrater.mp3": {
+        "Text": "[friendly] رنده رو از کابینت بردار. امروز با قسمت ریزش کار داریم. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/OnionCloth.mp3": {
+        "Text": "[friendly] پارچهٔ تمیز رو هم بیار تا آب پیازها رو بگیریم. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/KebabTray.mp3": {
+        "Text": "[friendly] سینی مخصوص کباب رو از کابینت دربیار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Paprika.mp3": {
+        "Text": "[friendly] برای رنگ و عطر مایه کمی پاپریکا لازم داریم. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Sumac.mp3": {
+        "Text": "[friendly] سماق رو یادت نره، ترشی ملایمش به کباب میاد. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/CuttingBoard.mp3": {
+        "Text": "[guiding] تختهٔ برش رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/TableKnife.mp3": {
+        "Text": "[guiding] چاقو رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/MarinadeBowl.mp3": {
+        "Text": "[guiding] کاسهٔ استیل مخصوص مرینت را بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Oil.mp3": {
+        "Text": "[guiding] روغن رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Salt.mp3": {
+        "Text": "[guiding] نمک رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/BlackPepper.mp3": {
+        "Text": "[guiding] فلفل سیاه رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Teaspoon.mp3": {
+        "Text": "[guiding] قاشق رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/StockPot.mp3": {
+        "Text": "[guiding] قابلمه رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/RiceCup.mp3": {
+        "Text": "[guiding] پیمانه رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/RiceBag.mp3": {
+        "Text": "[guiding] کیسهٔ برنج رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/SautePan.mp3": {
+        "Text": "[guiding] ظرف شستن برنج رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/PotLid.mp3": {
+        "Text": "[guiding] در قابلمه رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Colander.mp3": {
+        "Text": "[guiding] آبکش رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Potato.mp3": {
+        "Text": "[guiding] سیب‌زمینی رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Platter.mp3": {
+        "Text": "[guiding] دیس رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/Tomatoes.mp3": {
+        "Text": "[guiding] گوجه‌فرنگی رو بردار. 👩‍🍳"
+      },
+      "foodscene/koobideh/sound/grate.mp3": {
+        "Text": "هر چهار پیاز رو درسته توی کاسه رنده کن و بعد همه رو روی دستمال بریز."
+      },
+      "foodscene/koobideh/sound/squeeze.mp3": {
+        "Text": "[focused] گوشه‌های پارچه رو جمع کن و خوب بفشار. برای کباب، تفالهٔ نرم پیاز رو نگه می‌داریم. 💧"
+      },
+      "foodscene/koobideh/sound/grind.mp3": {
+        "Text": "از سردست، گوشت و قسمت‌های چربش رو روی تخته تکه کن و با هم چرخ کن."
+      },
+      "foodscene/koobideh/sound/regrind.mp3": {
+        "Text": "[encouraging] یه دور دیگه چرخش کن. ببین بافت گوشت چقدر یکدست‌تر شد! ✨"
+      },
+      "foodscene/koobideh/sound/knead.mp3": {
+        "Text": "[energetic] پیاز، نمک، فلفل سیاه، پاپریکا و کمی سماق! مایه رو تا بزن و حسابی ورز بده تا چسبنده بشه. 💪"
+      },
+      "foodscene/koobideh/sound/rest.mp3": {
+        "Text": "[gentle] روی کاسه رو بپوشون و بذارش توی یخچال. دو ساعت فرصت داریم به پلومون برسیم. ❄️"
+      },
+      "foodscene/koobideh/sound/measure.mp3": {
+        "Text": "[cheerful] برای چهار نفر سه پیمانه برنج بردار. حواست به پیمانهٔ سوم هست؟ 🍚"
+      },
+      "foodscene/koobideh/sound/wash.mp3": {
+        "Text": "[calm] برنج رو آروم بشور تا آبش زلال بشه، بعد با نمک بذار خیس بخوره. 💦"
+      },
+      "foodscene/koobideh/sound/boil.mp3": {
+        "Text": "[guiding] آب که جوش اومد برنج رو بریز توی قابلمه. دونه‌ها که قد کشیدن آمادهٔ آبکشن. 🍲"
+      },
+      "foodscene/koobideh/sound/drain.mp3": {
+        "Text": "[focused] وقت آبکشه! آب برنج رو خالی کن و یه آب ملایم روش بگیر. 💧"
+      },
+      "foodscene/koobideh/sound/tahdig.mp3": {
+        "Text": "[playful] سیب‌زمینی‌ها رو حلقه کن و کف قابلمهٔ روغنی بچین. سر این ته‌دیگ دعوا می‌شه! 🥔"
+      },
+      "foodscene/koobideh/sound/steam.mp3": {
+        "Text": "[warm] برنج رو روی سیب‌زمینی‌ها بریز، چند راه برای بخار باز کن و در قابلمه رو بذار. 🍚"
+      },
+      "foodscene/koobideh/sound/retrieve.mp3": {
+        "Text": "[delighted] دو ساعت گذشت! کاسه رو از یخچال بیار. ببین مایه چطور خودش رو گرفته! ⏳"
+      },
+      "foodscene/koobideh/sound/thread.mp3": {
+        "Text": "[focused] چهار چونه بگیر، گوشت رو دور سیخ پهن کن و با انگشت شیار بنداز. گوجه‌ها رو هم بشور و سیخ کن. 🍅"
+      },
+      "foodscene/koobideh/sound/grill.mp3": {
+        "Text": "[excited] صدای جلز و ولز رو می‌شنوی؟ سیخ‌ها رو به نوبت بچرخون تا دو طرف کباب‌ها برشته بشه. 🔥"
+      },
+      "foodscene/koobideh/sound/butter.mp3": {
+        "Text": "سیخ‌های پخته رو کنار هم روی سینی بچین و کره رو توی قابلمهٔ کوچک گرم کن."
+      },
+      "foodscene/koobideh/sound/plate.mp3": {
+        "Text": "چلو و ته‌دیگ رو بکش، کباب و گوجه رو توی دیس بذار و کرهٔ داغ رو روی کباب بریز."
+      },
+      "foodscene/koobideh/sound/bring_cart.mp3": {
+        "Text": "[upbeat] چرخ پذیرایی رو بیار، مهمون‌ها منتظرن! 🛒"
+      },
+      "foodscene/koobideh/sound/load_cart.mp3": {
+        "Text": "دیس‌ها رو روی طبقهٔ بالا و سینی نوشیدنی‌ها رو روی طبقهٔ پایین چرخ بذار."
+      },
+      "foodscene/koobideh/sound/push_cart.mp3": {
+        "Text": "[happy] بریم سمت سالن. بوی کباب تا اون سر رستوران پیچیده! 🛎️"
+      },
+      "foodscene/koobideh/sound/deliver_table.mp3": {
+        "Text": "[warm] اینم دو دیس چلوکباب کوبیده، با ته‌دیگ ترد و گوجهٔ کبابی. نوش جان! 😋"
+      },
+      "foodscene/koobideh/sound/drinks.mp3": {
+        "Text": "دو لیوان دوغ و دو لیوان نوشابه پر کن و روی سینی جدا بچین."
+      },
+      "foodscene/koobideh/sound/Narenj.mp3": {
+        "Text": "دو تا نارنج از یخچال بردار و روی میز کار بذار."
+      },
+      "foodscene/koobideh/sound/halve.mp3": {
+        "Text": "هر نارنج رو از وسط نصف کن و کنار کباب‌های هر دیس دو نیمه بذار."
+      }
+    },
+    "Policy": "Play local MP3 when available, otherwise use checklist prompts."
+  },
+  "Description": {
+    "RequiredPay": "professional",
+    "Tools": [
+      "MeatGrinder",
+      "BoxGrater",
+      "OnionCloth",
+      "KebabTray",
+      "MarinadeBowl",
+      "CuttingBoard",
+      "TableKnife",
+      "Teaspoon",
+      "StockPot",
+      "PotLid",
+      "Colander",
+      "SautePan",
+      "RiceCup",
+      "Platter"
+    ],
+    "Description": "چهار سیخ کوبیدهٔ گوسفندی با کره، گوجهٔ کبابی، چلو و ته‌دیگ سیب‌زمینی در دو دیس برای چهار نفر. زمان‌ها در بازی کوتاه شده‌اند. همراه دو لیوان دوغ و دو لیوان نوشابه. کنار هر دیس دو نیمهٔ نارنج قرار می‌گیرد."
+  }
+}

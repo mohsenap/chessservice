@@ -1,0 +1,102 @@
+FILE: res://Audio/Margherita/Mozzarella.wav
+موتزارلای تازه رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/PizzaSauce.wav
+مواد از یخچال رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/TableKnife.wav
+چاقو رو از دسته بگیر و کنار تخته بذار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/bake.wav
+پاروی چوبی را از کنار تنور بردار، به میز ببر و پیتزا را با پارو روی سنگ تنور بگذار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/cheese.wav
+تکه‌های موتزارلا را روی سس بچین. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/deliver.wav
+گرفتیش! حالا آروم بذارش روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/dispatch.wav
+پیتزا، بسته‌های سس و سه بطری فشاری را با چرخ سرو به میز دو نفره ببر. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/drawer_open.wav
+کشو رو به طرف خودت بکش تا بتونی وسیله رو برداری. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/finished.wav
+وااای، چه مارگاریتا خوش‌رنگی! آفرین سرآشپز! سفارش مهمون آماده‌ست! 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/get_box.wav
+جعبه و بسته‌های کوچک سس گوجه، مایونز و فرانسوی را از کابینت بالا بردار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/open.wav
+دستگیره رو بگیر و در رو باز کن! 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/open_table.wav
+در جعبه را باز کن تا مهمان‌ها پیتزا را ببینند. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/pack.wav
+برش‌ها را در جعبه بچین، در آن را ببند و بسته‌های سس را روی جعبه بگذار. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/sauce.wav
+سس گوجه را تا نزدیک لبهٔ خمیر پخش کن. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/serve.wav
+پیتزا را از تنور بیرون بیاور و برگ‌های ریحان را روی آن بچین. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/shape.wav
+خمیر را روی میز با وردنه گرد و نازک کن. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/slice.wav
+با تیغهٔ هلالی پیتزا سه برش از مرکز بزن تا شش برش پیتزا داشته باشی. 👩‍🍳
+
+
+
+FILE: res://Audio/Margherita/welcome.wav
+سلااام سرآشپز! امروز مهمونمون مارگاریتا سفارش داده. آماده‌ای؟ بزن بریم! 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/answer.mp3
+سلام، آشپزخونه‌ست. چی میل دارید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/margherita.mp3
+سلام سرآشپز! لطفاً پیتزای مارگاریتا برام آماده می‌کنید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/accept.mp3
+با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. 👩‍🍳

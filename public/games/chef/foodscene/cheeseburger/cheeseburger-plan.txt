@@ -1,0 +1,510 @@
+{
+  "Steps": [
+    {
+      "Action": "collect",
+      "Item": "LambShoulder",
+      "Target": "LambShoulder",
+      "Title": "برداشت سردست گوسفندی",
+      "Prompt": "سردست گوسفندی را از یخچال بردار.",
+      "Step": 1
+    },
+    {
+      "Action": "collect",
+      "Item": "GrillTurner",
+      "Target": "GrillTurner",
+      "Title": "برداشت کاردک گریل",
+      "Prompt": "کاردک گریل را از کشو بردار.",
+      "Step": 2
+    },
+    {
+      "Action": "collect",
+      "Item": "CuttingBoard",
+      "Target": "CuttingBoard",
+      "Title": "برداشت تختهٔ برش",
+      "Prompt": "تختهٔ برش را از کابینت ظروف بردار.",
+      "Step": 3
+    },
+    {
+      "Action": "collect",
+      "Item": "TableKnife",
+      "Target": "TableKnife",
+      "Title": "برداشت چاقو",
+      "Prompt": "چاقو را از کشو بردار.",
+      "Step": 4
+    },
+    {
+      "Action": "collect",
+      "Item": "MeatGrinder",
+      "Target": "MeatGrinder",
+      "Title": "برداشت چرخ گوشت",
+      "Prompt": "چرخ گوشت را از کابینت زیر ادویه‌ها بردار.",
+      "Step": 5
+    },
+    {
+      "Action": "collect",
+      "Item": "MarinadeBowl",
+      "Target": "MarinadeBowl",
+      "Title": "برداشت کاسهٔ مرینت",
+      "Prompt": "کاسهٔ مرینت را از کابینت ظروف بردار.",
+      "Step": 6
+    },
+    {
+      "Action": "grind",
+      "Title": "برش و چرخ کردن سردست",
+      "Target": "MeatGrinder",
+      "TableSeats": 2,
+      "Prompt": "یه تکه از سردست ببر، خردش کن و توی کاسه چرخش کن.",
+      "Step": 7
+    },
+    {
+      "Action": "collect",
+      "Item": "Salt",
+      "Target": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک را از کابینت ادویه‌ها بردار.",
+      "Step": 8
+    },
+    {
+      "Action": "collect",
+      "Item": "BlackPepper",
+      "Target": "BlackPepper",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه را از کابینت ادویه‌ها بردار.",
+      "Step": 9
+    },
+    {
+      "Action": "collect",
+      "Item": "Paprika",
+      "Target": "Paprika",
+      "Title": "برداشت پاپریکا",
+      "Prompt": "پاپریکا را از کابینت ادویه‌ها بردار.",
+      "Step": 10
+    },
+    {
+      "Action": "mix",
+      "Title": "مخلوط کردن گوشت و ادویه",
+      "Target": "MarinadeBowl",
+      "TableSeats": 2,
+      "Prompt": "یه کم نمک و فلفلِ سیاه و پاپریکا بزن. گوشت رو توی کاسه به‌آرومی مخلوط کن.",
+      "Step": 11
+    },
+    {
+      "Action": "collect",
+      "Item": "Tomatoes",
+      "Target": "Tomatoes",
+      "Title": "برداشت گوجه‌فرنگی",
+      "Prompt": "گوجه‌فرنگی را از یخچال بردار.",
+      "Step": 12
+    },
+    {
+      "Action": "collect",
+      "Item": "DillPickle",
+      "Target": "DillPickle",
+      "Title": "برداشت خیارشور",
+      "Prompt": "خیارشور را از یخچال بردار.",
+      "Step": 13
+    },
+    {
+      "Action": "slice",
+      "Title": "برش گوجه و خیارشور",
+      "Target": "CuttingBoard",
+      "TableSeats": 2,
+      "Prompt": "گوجه رو نصف کن و نیم‌حلقه ببر. خیارشور رو از طول، خلالی و باریک ببر و بذار کنار.",
+      "Step": 14
+    },
+    {
+      "Action": "collect",
+      "Item": "BurgerPress",
+      "Target": "BurgerPress",
+      "Title": "برداشت پرس همبرگر",
+      "Prompt": "پرس همبرگر را از کابینت زیر ادویه‌ها بردار.",
+      "Step": 15
+    },
+    {
+      "Action": "press",
+      "Title": "قالب زدن همبرگر",
+      "Target": "BurgerPress",
+      "TableSeats": 2,
+      "Prompt": "گوشت رو وسطِ قالب بذار و دسته رو فشار بده. بعد همبرگر رو بذار روی تخته‌ی برش.",
+      "Step": 16
+    },
+    {
+      "Action": "collect",
+      "Item": "Oil",
+      "Target": "Oil",
+      "Title": "برداشت روغن",
+      "Prompt": "روغن را از کابینت روغن‌ها بردار.",
+      "Step": 17
+    },
+    {
+      "Action": "collect",
+      "Item": "Mushrooms",
+      "Target": "Mushrooms",
+      "Title": "برداشت قارچ ورقه‌شده",
+      "Prompt": "قارچ ورقه‌شده را از یخچال بردار.",
+      "Step": 18
+    },
+    {
+      "Action": "collect",
+      "Item": "GoudaBox",
+      "Target": "GoudaBox",
+      "Title": "برداشت جعبهٔ پنیر گودا",
+      "Prompt": "جعبهٔ پنیر گودا را از یخچال بردار.",
+      "Step": 19
+    },
+    {
+      "Action": "griddle",
+      "Title": "پخت همبرگر و قارچ روی گریل تخت",
+      "Target": "Mushrooms",
+      "TableSeats": 2,
+      "Prompt": "گریلِ تخت رو گرم کن و یه کم روغن بریز. همبرگر رو بذار روی صفحه و قارچ‌ها رو کنارش بچین.",
+      "Step": 20
+    },
+    {
+      "Action": "flip",
+      "Title": "برگرداندن همبرگر و تفت دادن قارچ",
+      "Target": "GrillTurner",
+      "TableSeats": 2,
+      "Prompt": "با کاردک همبرگر رو برگردون و قارچ‌ها رو هم بزن. صبر کن تا گوشت کاملاً مغزپخت بشه.",
+      "Step": 21
+    },
+    {
+      "Action": "unwrap_gouda",
+      "Title": "باز کردن هر ورق و گذاشتن مستقیم روی گوشت",
+      "Target": "GoudaBox",
+      "TableSeats": 2,
+      "Prompt": "ورق‌های گودا رو یکی‌یکی باز کن. هر ورق رو از روکش دربیار و مستقیم روی گوشتِ داغ بذار.",
+      "Step": 22
+    },
+    {
+      "Action": "warm_gouda",
+      "Title": "گرم کردن گودا روی گریل",
+      "Target": "GrillTurner",
+      "TableSeats": 2,
+      "Prompt": "صبر کن پنیرها روی گوشت نرم بشن، بعد گریل رو خاموش کن.",
+      "Step": 23
+    },
+    {
+      "Action": "collect",
+      "Item": "BurgerBun",
+      "Target": "BurgerBun",
+      "Title": "برداشت نان کنجدی همبرگر",
+      "Prompt": "نان کنجدی همبرگر را از کمد نان بردار.",
+      "Step": 24
+    },
+    {
+      "Action": "collect",
+      "Item": "ServingTray",
+      "Target": "ServingTray",
+      "Title": "برداشت سینی",
+      "Prompt": "سینی را از کابینت ظروف بردار.",
+      "Step": 25
+    },
+    {
+      "Action": "assemble",
+      "Title": "چیدن چیز برگر",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "کاغذِ ساندویچ رو کفِ سینی بذار. گوشت و پنیرِ گرم رو با قارچ، گوجه و خیارشور داخل نون بچین.",
+      "Step": 26
+    },
+    {
+      "Action": "soda",
+      "Title": "پر کردن لیوان نوشابه",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "یه لیوان نوشابه هم پر کن و کنار همبرگر بذار.",
+      "Step": 27
+    },
+    {
+      "Action": "collect",
+      "Item": "KetchupBottle",
+      "Target": "KetchupBottle",
+      "Title": "برداشت بطری کچاپ",
+      "Prompt": "بطری کچاپ را از کابینت سس‌ها بردار.",
+      "Step": 28
+    },
+    {
+      "Action": "collect",
+      "Item": "FrenchBottle",
+      "Target": "FrenchBottle",
+      "Title": "برداشت بطری سس فرانسوی",
+      "Prompt": "بطری سس فرانسوی را از کابینت سس‌ها بردار.",
+      "Step": 29
+    },
+    {
+      "Action": "collect",
+      "Item": "MustardBottle",
+      "Target": "MustardBottle",
+      "Title": "برداشت بطری خردل",
+      "Prompt": "بطری خردل را از کابینت سس‌ها بردار.",
+      "Step": 30
+    },
+    {
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "چرخِ پذیرایی رو بیار کنار میز.",
+      "Step": 31
+    },
+    {
+      "Action": "load_cart",
+      "Title": "گذاشتن سینی روی چرخ",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "سینی رو روی چرخ بذار.",
+      "Step": 32
+    },
+    {
+      "Action": "cart_sauces",
+      "Title": "چیدن سه بطری سس روی چرخ",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "هر سه بطری رو روی سینیِ روی چرخ، کنار ساندویچ بذار.",
+      "Step": 33
+    },
+    {
+      "Action": "push_cart",
+      "Title": "بردن سفارش به سالن",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "چرخ رو ببر کنار میزِ مهمون.",
+      "Step": 34
+    },
+    {
+      "Action": "deliver_table",
+      "Title": "سرو چیز برگر و نوشابه",
+      "Target": "ServingTray",
+      "TableSeats": 2,
+      "Prompt": "چیز برگر و نوشابه رو روی میز بذار. نوشِ جان!",
+      "Step": 35
+    }
+  ],
+  "Materials": {
+    "LambShoulder": {
+      "Source": "یخچال",
+      "Amount": "۱۵۰ گرم",
+      "Units": 1
+    },
+    "Salt": {
+      "Source": "کابینت ادویه‌ها",
+      "Amount": "کمی",
+      "Units": 1
+    },
+    "BlackPepper": {
+      "Source": "کابینت ادویه‌ها",
+      "Amount": "کمی",
+      "Units": 1
+    },
+    "Paprika": {
+      "Source": "کابینت ادویه‌ها",
+      "Amount": "کمی",
+      "Units": 1
+    },
+    "Tomatoes": {
+      "Source": "یخچال",
+      "Amount": "یک عدد",
+      "Units": 1
+    },
+    "DillPickle": {
+      "Source": "یخچال",
+      "Amount": "یک عدد",
+      "Units": 1
+    },
+    "Oil": {
+      "Source": "کابینت روغن‌ها",
+      "Amount": "یک قاشق چای‌خوری",
+      "Units": 1
+    },
+    "Mushrooms": {
+      "Source": "یخچال",
+      "Amount": "۵۰ گرم",
+      "Units": 1
+    },
+    "GoudaBox": {
+      "Source": "یخچال",
+      "Amount": "دو ورق",
+      "Units": 1
+    },
+    "BurgerBun": {
+      "Source": "کمد نان",
+      "Amount": "یک عدد",
+      "Units": 1
+    },
+    "KetchupBottle": {
+      "Source": "کابینت سس‌ها",
+      "Amount": "یک بطری",
+      "Units": 1
+    },
+    "FrenchBottle": {
+      "Source": "کابینت سس‌ها",
+      "Amount": "یک بطری",
+      "Units": 1
+    },
+    "MustardBottle": {
+      "Source": "کابینت سس‌ها",
+      "Amount": "یک بطری",
+      "Units": 1
+    }
+  },
+  "Voices": {
+    "Voice": "fa-IR-DilaraNeural",
+    "Recordings": {
+      "foodscene/cheeseburger/sound/order.mp3": {
+        "Text": "[friendly] سلام! یه چیز برگر با نوشابه لطفاً.",
+        "Spoken": "سلام! یه چیز برگر با نوشابه لطفاً."
+      },
+      "foodscene/cheeseburger/sound/welcome.mp3": {
+        "Text": "[excited] سلام سرآشپز! امروز سفارشِ چیز برگر داریم. بریم سراغِ سردست!",
+        "Spoken": "سلام سرآشپز! امروز سفارشِ چیز برگر داریم. بریم سراغِ سردست!"
+      },
+      "foodscene/cheeseburger/sound/CuttingBoard.mp3": {
+        "Text": "[guiding] تخته‌ی برش رو از کابینت بیار.",
+        "Spoken": "تخته‌ی برش رو از کابینت بیار."
+      },
+      "foodscene/cheeseburger/sound/TableKnife.mp3": {
+        "Text": "[guiding] چاقو رو از کشو بردار.",
+        "Spoken": "چاقو رو از کشو بردار."
+      },
+      "foodscene/cheeseburger/sound/Tomatoes.mp3": {
+        "Text": "[guiding] از یخچال یه گوجه‌ی رسیده بردار.",
+        "Spoken": "از یخچال یه گوجه‌ی رسیده بردار."
+      },
+      "foodscene/cheeseburger/sound/DillPickle.mp3": {
+        "Text": "[guiding] شیشه‌ی خیارشور رو هم از یخچال بیار.",
+        "Spoken": "شیشه‌ی خیارشور رو هم از یخچال بیار."
+      },
+      "foodscene/cheeseburger/sound/slice.mp3": {
+        "Text": "[guiding] گوجه رو نصف کن و نیم‌حلقه ببر. خیارشور رو از طول، خلالی و باریک ببر و بذار کنار.",
+        "Spoken": "گوجه رو نصف کن و نیم‌حلقه ببر. خیارشور رو از طول، خلالی و باریک ببر و بذار کنار."
+      },
+      "foodscene/cheeseburger/sound/LambShoulder.mp3": {
+        "Text": "[guiding] سردستِ گوسفندی رو از یخچال بردار.",
+        "Spoken": "سردستِ گوسفندی رو از یخچال بردار."
+      },
+      "foodscene/cheeseburger/sound/MeatGrinder.mp3": {
+        "Text": "[upbeat] چرخِ گوشت رو از کابینتِ زیر ادویه‌ها بیار.",
+        "Spoken": "چرخِ گوشت رو از کابینتِ زیر ادویه‌ها بیار."
+      },
+      "foodscene/cheeseburger/sound/MarinadeBowl.mp3": {
+        "Text": "[guiding] کاسه‌ی بزرگ رو برای مخلوط کردنِ گوشت بردار.",
+        "Spoken": "کاسه‌ی بزرگ رو برای مخلوط کردنِ گوشت بردار."
+      },
+      "foodscene/cheeseburger/sound/grind.mp3": {
+        "Text": "[guiding] یه تکه از سردست ببر، خردش کن و توی کاسه چرخش کن.",
+        "Spoken": "یه تکه از سردست ببر، خردش کن و توی کاسه چرخش کن."
+      },
+      "foodscene/cheeseburger/sound/Salt.mp3": {
+        "Text": "[guiding] نمک، فلفلِ سیاه و پاپریکا رو از کابینتِ ادویه بیار.",
+        "Spoken": "نمک، فلفلِ سیاه و پاپریکا رو از کابینتِ ادویه بیار."
+      },
+      "foodscene/cheeseburger/sound/mix.mp3": {
+        "Text": "[warm] یه کم نمک و فلفلِ سیاه و پاپریکا بزن. گوشت رو توی کاسه به‌آرومی مخلوط کن.",
+        "Spoken": "یه کم نمک و فلفلِ سیاه و پاپریکا بزن. گوشت رو توی کاسه به‌آرومی مخلوط کن."
+      },
+      "foodscene/cheeseburger/sound/BurgerPress.mp3": {
+        "Text": "[upbeat] حالا دستگاهِ پرسِ همبرگر رو بیار.",
+        "Spoken": "حالا دستگاهِ پرسِ همبرگر رو بیار."
+      },
+      "foodscene/cheeseburger/sound/press.mp3": {
+        "Text": "[guiding] گوشت رو وسطِ قالب بذار و دسته رو فشار بده. بعد همبرگر رو بذار روی تخته‌ی برش.",
+        "Spoken": "گوشت رو وسطِ قالب بذار و دسته رو فشار بده. بعد همبرگر رو بذار روی تخته‌ی برش."
+      },
+      "foodscene/cheeseburger/sound/Oil.mp3": {
+        "Text": "[guiding] بطریِ روغن رو بیار. یه قاشقِ چای‌خوری برای چرب کردنِ گریل کافیه.",
+        "Spoken": "بطریِ روغن رو بیار. یه قاشقِ چای‌خوری برای چرب کردنِ گریل کافیه."
+      },
+      "foodscene/cheeseburger/sound/Mushrooms.mp3": {
+        "Text": "[guiding] قارچ‌های ورقه‌شده رو از یخچال بیار.",
+        "Spoken": "قارچ‌های ورقه‌شده رو از یخچال بیار."
+      },
+      "foodscene/cheeseburger/sound/griddle.mp3": {
+        "Text": "[excited] گریلِ تخت رو گرم کن و یه کم روغن بریز. همبرگر رو بذار روی صفحه و قارچ‌ها رو کنارش بچین.",
+        "Spoken": "گریلِ تخت رو گرم کن و یه کم روغن بریز. همبرگر رو بذار روی صفحه و قارچ‌ها رو کنارش بچین."
+      },
+      "foodscene/cheeseburger/sound/GrillTurner.mp3": {
+        "Text": "[guiding] کاردکِ پهنِ گریل رو بردار.",
+        "Spoken": "کاردکِ پهنِ گریل رو بردار."
+      },
+      "foodscene/cheeseburger/sound/flip.mp3": {
+        "Text": "[guiding] با کاردک همبرگر رو برگردون و قارچ‌ها رو هم بزن. صبر کن تا گوشت کاملاً مغزپخت بشه.",
+        "Spoken": "با کاردک همبرگر رو برگردون و قارچ‌ها رو هم بزن. صبر کن تا گوشت کاملاً مغزپخت بشه."
+      },
+      "foodscene/cheeseburger/sound/BurgerBun.mp3": {
+        "Text": "[pleased] یه نونِ همبرگرِ کنجدی از کمد نون بردار.",
+        "Spoken": "یه نونِ همبرگرِ کنجدی از کمد نون بردار."
+      },
+      "foodscene/cheeseburger/sound/ServingTray.mp3": {
+        "Text": "[guiding] سینیِ سرو رو بیار.",
+        "Spoken": "سینیِ سرو رو بیار."
+      },
+      "foodscene/cheeseburger/sound/assemble.mp3": {
+        "Text": "[pleased] کاغذِ ساندویچ رو کفِ سینی بذار. گوشت و پنیرِ گرم رو با قارچ، گوجه و خیارشور داخل نون بچین.",
+        "Spoken": "کاغذِ ساندویچ رو کفِ سینی بذار. گوشت و پنیرِ گرم رو با قارچ، گوجه و خیارشور داخل نون بچین."
+      },
+      "foodscene/cheeseburger/sound/soda.mp3": {
+        "Text": "[pleased] یه لیوان نوشابه هم پر کن و کنار همبرگر بذار.",
+        "Spoken": "یه لیوان نوشابه هم پر کن و کنار همبرگر بذار."
+      },
+      "foodscene/cheeseburger/sound/bring_cart.mp3": {
+        "Text": "[guiding] چرخِ پذیرایی رو بیار کنار میز.",
+        "Spoken": "چرخِ پذیرایی رو بیار کنار میز."
+      },
+      "foodscene/cheeseburger/sound/load_cart.mp3": {
+        "Text": "[guiding] سینی رو روی چرخ بذار.",
+        "Spoken": "سینی رو روی چرخ بذار."
+      },
+      "foodscene/cheeseburger/sound/KetchupBottle.mp3": {
+        "Text": "[guiding] از کابینتِ سس‌ها، سه بطریِ کچاپ، خردل و سسِ فرانسوی رو بردار.",
+        "Spoken": "از کابینتِ سس‌ها، سه بطریِ کچاپ، خردل و سسِ فرانسوی رو بردار."
+      },
+      "foodscene/cheeseburger/sound/cart_sauces.mp3": {
+        "Text": "[warm] هر سه بطری رو روی سینیِ روی چرخ، کنار ساندویچ بذار.",
+        "Spoken": "هر سه بطری رو روی سینیِ روی چرخ، کنار ساندویچ بذار."
+      },
+      "foodscene/cheeseburger/sound/push_cart.mp3": {
+        "Text": "[friendly] چرخ رو ببر کنار میزِ مهمون.",
+        "Spoken": "چرخ رو ببر کنار میزِ مهمون."
+      },
+      "foodscene/cheeseburger/sound/deliver_table.mp3": {
+        "Text": "[pleased] چیز برگر و نوشابه رو روی میز بذار. نوشِ جان!",
+        "Spoken": "چیز برگر و نوشابه رو روی میز بذار. نوشِ جان!"
+      },
+      "foodscene/cheeseburger/sound/deliver.mp3": {
+        "Text": "[guiding] روی میزِ کار بذار.",
+        "Spoken": "روی میزِ کار بذار."
+      },
+      "foodscene/cheeseburger/sound/finished.mp3": {
+        "Text": "[happy] خسته نباشی سرآشپز! سفارشِ چیز برگر تحویل شد.",
+        "Spoken": "خسته نباشی سرآشپز! سفارشِ چیز برگر تحویل شد."
+      },
+      "foodscene/cheeseburger/sound/GoudaBox.mp3": {
+        "Text": "[guiding] جعبه‌ی مقواییِ پنیرِ گودا رو از یخچال بیار.",
+        "Spoken": "جعبه‌ی مقواییِ پنیرِ گودا رو از یخچال بیار."
+      },
+      "foodscene/cheeseburger/sound/unwrap_gouda.mp3": {
+        "Text": "[guiding] ورق‌های گودا رو یکی‌یکی باز کن. هر ورق رو از روکش دربیار و مستقیم روی گوشتِ داغ بذار.",
+        "Spoken": "ورق‌های گودا رو یکی‌یکی باز کن. هر ورق رو از روکش دربیار و مستقیم روی گوشتِ داغ بذار."
+      },
+      "foodscene/cheeseburger/sound/warm_gouda.mp3": {
+        "Text": "[warm] صبر کن پنیرها روی گوشت نرم بشن، بعد گریل رو خاموش کن.",
+        "Spoken": "صبر کن پنیرها روی گوشت نرم بشن، بعد گریل رو خاموش کن."
+      }
+    }
+  },
+  "Description": {
+    "PhasedCollection": true,
+    "RequiredPay": "professional",
+    "Tools": [
+      "GrillTurner",
+      "CuttingBoard",
+      "TableKnife",
+      "MeatGrinder",
+      "MarinadeBowl",
+      "BurgerPress",
+      "ServingTray"
+    ],
+    "Description": "چیز برگر دست‌ساز با دو ورق پنیر گودا، قارچ گریل‌شده، گوجه، خیارشور، نان کنجدی و یک لیوان نوشابه"
+  }
+}

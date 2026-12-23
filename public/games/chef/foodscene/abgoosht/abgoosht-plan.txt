@@ -1,0 +1,682 @@
+{
+  "Steps": [
+    {
+      "Action": "collect",
+      "Title": "برداشت سردست گوسفندی",
+      "Prompt": "سردست گوسفندی را از یخچال بردار و روی میز بگذار.",
+      "Target": "LambShoulder",
+      "Item": "LambShoulder",
+      "Step": 1
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ نخود",
+      "Prompt": "شیشهٔ نخود را از کابینت مواد غذایی بردار و روی میز بگذار.",
+      "Target": "Chickpeas",
+      "Item": "Chickpeas",
+      "Step": 2
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ لوبیا سفید",
+      "Prompt": "شیشهٔ لوبیا سفید را از کابینت مواد غذایی بردار و روی میز بگذار.",
+      "Target": "WhiteBeans",
+      "Item": "WhiteBeans",
+      "Step": 3
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت سه سیب‌زمینی",
+      "Prompt": "سه سیب‌زمینی را از جعبهٔ سیب‌زمینی بردار و روی میز بگذار.",
+      "Target": "Potato",
+      "Item": "Potato",
+      "Step": 4
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت رب گوجه",
+      "Prompt": "رب گوجه را از کابینت مواد غذایی بردار و روی میز بگذار.",
+      "Target": "TomatoPaste",
+      "Item": "TomatoPaste",
+      "Step": 5
+    },
+    {
+      "Step": 6,
+      "Action": "collect",
+      "Title": "برداشت سه پیاز",
+      "Prompt": "سه پیاز را از سبد سبزیجات بردار و روی میز کار بگذار.",
+      "Target": "Onion",
+      "Item": "Onion"
+    },
+    {
+      "Step": 7,
+      "Action": "collect",
+      "Title": "برداشت زردچوبه",
+      "Prompt": "زردچوبه را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Turmeric",
+      "Item": "Turmeric"
+    },
+    {
+      "Step": 8,
+      "Action": "collect",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "BlackPepper",
+      "Item": "BlackPepper"
+    },
+    {
+      "Step": 9,
+      "Action": "collect",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Salt",
+      "Item": "Salt"
+    },
+    {
+      "Step": 10,
+      "Action": "collect",
+      "Title": "برداشت زودپز",
+      "Prompt": "زودپز را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "PressureCooker",
+      "Item": "PressureCooker"
+    },
+    {
+      "Step": 11,
+      "Action": "collect",
+      "Title": "برداشت تختهٔ برش",
+      "Prompt": "تختهٔ برش را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "CuttingBoard",
+      "Item": "CuttingBoard"
+    },
+    {
+      "Step": 12,
+      "Action": "collect",
+      "Title": "برداشت چاقو",
+      "Prompt": "چاقو را از کشوی چاقوها بردار و روی میز کار بگذار.",
+      "Target": "TableKnife",
+      "Item": "TableKnife"
+    },
+    {
+      "Step": 13,
+      "Action": "collect",
+      "Title": "برداشت ملاقه",
+      "Prompt": "ملاقه را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "Ladle",
+      "Item": "Ladle"
+    },
+    {
+      "Step": 14,
+      "Action": "fill",
+      "Title": "افزودن آب سرد",
+      "Prompt": "در زودپز را کنار بگذار و از شیر سینک به زودپز آب سرد اضافه کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Action": "wash",
+      "Title": "شستن سیب‌زمینی‌ها",
+      "Prompt": "سه سیب‌زمینی را بشوی و با پوست در زودپز بگذار.",
+      "Target": "PressureCooker",
+      "Step": 15
+    },
+    {
+      "Action": "slice",
+      "Title": "برش سردست",
+      "Prompt": "نیم کیلو سردست با استخوان ببر و در زودپز بگذار.",
+      "Target": "CuttingBoard",
+      "Step": 16
+    },
+    {
+      "Action": "load",
+      "Title": "افزودن حبوبات",
+      "Prompt": "از هر شیشه یک پیمانه بریز و زودپز را روی اجاق بگذار.",
+      "Target": "PressureCooker",
+      "Step": 17
+    },
+    {
+      "Step": 18,
+      "Action": "onions",
+      "Title": "آماده‌سازی پیاز",
+      "Prompt": "دو پیاز را پوست بگیر و روی تخته چهارقاچ کن. قاچ‌ها را داخل زودپز بریز.",
+      "Target": "CuttingBoard"
+    },
+    {
+      "Step": 19,
+      "Action": "spice",
+      "Title": "افزودن ادویه",
+      "Prompt": "یک قاشق چای‌خوری زردچوبه، نصف قاشق فلفل سیاه اضافه کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Action": "paste",
+      "Title": "افزودن رب",
+      "Prompt": "دو قاشق رب گوجه به زودپز اضافه کن.",
+      "Target": "PressureCooker",
+      "Step": 20
+    },
+    {
+      "Step": 21,
+      "Action": "pressure",
+      "Title": "پخت تحت فشار",
+      "Prompt": "در زودپز را قفل کن و پس از بالا رفتن فشار، شعله را کم کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 22,
+      "Action": "rest",
+      "Title": "افت کامل فشار",
+      "Prompt": "شعله را خاموش کن. پس از افت طبیعی و کامل فشار، قفل را باز کن و در را بردار.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 23,
+      "Action": "collect",
+      "Title": "برداشت چهار سینی",
+      "Prompt": "چهار سینی را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "ServingTray",
+      "Item": "ServingTray"
+    },
+    {
+      "Step": 24,
+      "Action": "collect",
+      "Title": "برداشت چهار کاسهٔ آبگوشت",
+      "Prompt": "چهار کاسهٔ آبگوشت را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "BrothBowl",
+      "Item": "BrothBowl"
+    },
+    {
+      "Step": 25,
+      "Action": "collect",
+      "Title": "برداشت پیش‌دستی پیاز",
+      "Prompt": "پیش‌دستی پیاز را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "OnionPlate",
+      "Item": "OnionPlate"
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت گوشت‌کوب",
+      "Prompt": "گوشت‌کوب را از کابینت ظروف بردار و روی میز بگذار.",
+      "Target": "Masher",
+      "Item": "Masher",
+      "Step": 26
+    },
+    {
+      "Step": 27,
+      "Action": "collect",
+      "Title": "برداشت سبد سبزی خوردن",
+      "Prompt": "سبد سبزی خوردن را از یخچال بردار و روی میز کار بگذار.",
+      "Target": "Sabzi",
+      "Item": "Sabzi"
+    },
+    {
+      "Step": 28,
+      "Action": "move_pot",
+      "Title": "انتقال زودپز به میز کار",
+      "Prompt": "زودپز را از روی اجاق بردار و روی میز کار بگذار.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Action": "soup",
+      "Title": "کشیدن آبگوشت",
+      "Prompt": "آب آبگوشت را در چهار کاسه بکش.",
+      "Target": "PressureCooker",
+      "Step": 29
+    },
+    {
+      "Action": "garnish",
+      "Title": "پیاز و سبزی خوردن",
+      "Prompt": "پیاز سوم را چهارقاچ کن و با سبزی کنار غذا بچین.",
+      "Target": "CuttingBoard",
+      "Step": 30
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت کاسهٔ بزرگ",
+      "Prompt": "کاسهٔ بزرگ را از کابینت ظروف آشپزخانه بردار و روی میز بگذار.",
+      "Target": "MarinadeBowl",
+      "Item": "MarinadeBowl",
+      "Step": 31
+    },
+    {
+      "Action": "peel",
+      "Title": "پوست گرفتن سیب‌زمینی‌ها",
+      "Prompt": "سه سیب‌زمینی پخته را پوست بگیر و در کاسهٔ بزرگ بگذار.",
+      "Target": "CuttingBoard",
+      "Step": 32
+    },
+    {
+      "Action": "drain",
+      "Title": "جدا کردن مواد پخته",
+      "Prompt": "گوشت و حبوبات را کنار سیب‌زمینی‌ها بگذار.",
+      "Target": "PressureCooker",
+      "Step": 33
+    },
+    {
+      "Action": "debone",
+      "Title": "جدا کردن استخوان‌ها",
+      "Prompt": "همهٔ استخوان‌ها را بیرون بیاور.",
+      "Target": "MarinadeBowl",
+      "Step": 34
+    },
+    {
+      "Action": "mash",
+      "Title": "کوبیدن گوشت",
+      "Prompt": "مواد را در کاسهٔ بزرگ بکوب.",
+      "Target": "Masher",
+      "Step": 35
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار پیش‌دستی",
+      "Prompt": "چهار پیش‌دستی را از کابینت ظروف بردار و روی میز بگذار.",
+      "Target": "MashPlate",
+      "Item": "MashPlate",
+      "Step": 36
+    },
+    {
+      "Action": "portion",
+      "Title": "تقسیم گوشت کوبیده",
+      "Prompt": "گوشت کوبیده را بین چهار پیش‌دستی تقسیم کن.",
+      "Target": "MarinadeBowl",
+      "Step": 37
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ سیرترشی",
+      "Prompt": "شیشهٔ سیرترشی را از یخچال بردار و روی میز بگذار.",
+      "Target": "SirTorshi",
+      "Item": "SirTorshi",
+      "Step": 38
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار ماست‌خوری کوچک",
+      "Prompt": "چهار ماست‌خوری کوچک را از کابینت ظروف بردار و روی میز بگذار.",
+      "Target": "PickleDish",
+      "Item": "PickleDish",
+      "Step": 39
+    },
+    {
+      "Action": "pickles",
+      "Title": "تقسیم سیرترشی",
+      "Prompt": "در شیشه را باز کن و در هر ظرف یک بوته سیرترشی بگذار.",
+      "Target": "SirTorshi",
+      "Step": 40
+    },
+    {
+      "Step": 41,
+      "Action": "collect",
+      "Title": "برداشت چهار نان",
+      "Prompt": "چهار نان را از کمد نان بردار و روی میز کار بگذار.",
+      "Target": "Bread",
+      "Item": "Bread"
+    },
+    {
+      "Action": "stack_bread",
+      "Title": "چیدن چهار نان",
+      "Prompt": "چهار نان را روی هم در یک سینی بگذار.",
+      "Target": "Bread",
+      "Step": 42
+    },
+    {
+      "Step": 43,
+      "Action": "drinks",
+      "Title": "پر کردن چهار لیوان دوغ",
+      "Prompt": "چهار لیوان دوغ پر کن و در دو سینی اول بچین.",
+      "Target": "Doogh"
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار ماست تک‌نفره",
+      "Prompt": "چهار ماست تک‌نفره را از یخچال نوشابه کنار تنور بردار و روی میز بگذار.",
+      "Target": "Yogurt",
+      "Item": "Yogurt",
+      "Step": 44
+    },
+    {
+      "Action": "yogurts",
+      "Title": "چیدن ماست‌ها",
+      "Prompt": "چهار ماست را کنار غذا بگذار.",
+      "Target": "Yogurt",
+      "Step": 45
+    },
+    {
+      "Step": 46,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Prompt": "چرخ را کنار میز کار بیاور.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 47,
+      "Action": "load_cart",
+      "Title": "بارگیری سینی‌ها",
+      "Prompt": "روی هر طبقه یک سینی بگذار.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 48,
+      "Action": "push_cart",
+      "Title": "رفتن به سالن",
+      "Prompt": "چرخ را تا میز چهار نفره ببر.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 49,
+      "Action": "deliver_table",
+      "Title": "سرو آبگوشت",
+      "Prompt": "چهار کاسه آبگوشت، چهار پیش‌دستی گوشت کوبیده، چهار ماست، پیاز، سبزی، چهار ماست‌خوری سیرترشی، چهار نان و چهار دوغ را برای مهمان‌ها بچین.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    }
+  ],
+  "Materials": {
+    "LambShoulder": {
+      "Source": "یخچال",
+      "Amount": "۵۰۰ گرم",
+      "Units": 1
+    },
+    "Chickpeas": {
+      "Source": "کابینت مواد غذایی",
+      "Amount": "یک پیمانه",
+      "Units": 1
+    },
+    "WhiteBeans": {
+      "Source": "کابینت مواد غذایی",
+      "Amount": "یک پیمانه",
+      "Units": 1
+    },
+    "Potato": {
+      "Source": "جعبهٔ سیب‌زمینی",
+      "Amount": "سه عدد",
+      "Units": 3
+    },
+    "TomatoPaste": {
+      "Source": "کابینت مواد غذایی",
+      "Amount": "دو قاشق",
+      "Units": 1
+    },
+    "Onion": {
+      "Units": 3,
+      "Source": "سبد سبزیجات",
+      "Amount": "دو عدد برای پخت و یک عدد برای سرو"
+    },
+    "Turmeric": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "یک قاشق چای‌خوری"
+    },
+    "BlackPepper": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "نصف قاشق چای‌خوری"
+    },
+    "Salt": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "به میزان لازم"
+    },
+    "ServingTray": {
+      "Units": 4,
+      "Source": "کابینت ظروف",
+      "Amount": "چهار سینی"
+    },
+    "BrothBowl": {
+      "Units": 4,
+      "Source": "کابینت زیر ادویه‌ها",
+      "Amount": "چهار کاسهٔ آبگوشت"
+    },
+    "Sabzi": {
+      "Units": 1,
+      "Source": "یخچال",
+      "Amount": "یک سبد ریحان، تره، پیازچه، نعناع و تربچهٔ بدون برگ"
+    },
+    "MashPlate": {
+      "Source": "کابینت ظروف",
+      "Amount": "چهار پیش‌دستی",
+      "Units": 4
+    },
+    "SirTorshi": {
+      "Source": "یخچال",
+      "Amount": "چهار بوته",
+      "Units": 1
+    },
+    "PickleDish": {
+      "Source": "کابینت ظروف",
+      "Amount": "چهار ماست‌خوری کوچک",
+      "Units": 4
+    },
+    "Bread": {
+      "Units": 4,
+      "Source": "کمد نان",
+      "Amount": "چهار عدد"
+    },
+    "Yogurt": {
+      "Source": "یخچال نوشابه کنار تنور",
+      "Amount": "چهار بسته",
+      "Units": 4
+    },
+    "Doogh": {
+      "Units": 4,
+      "Amount": "چهار لیوان",
+      "Source": "دستگاه دوغ"
+    }
+  },
+  "Voices": {
+    "Recordings": {
+      "foodscene/abgoosht/sound/order.mp3": {
+        "Text": "[friendly] سلام! لطفاً برای چهار نفر آبگوشت می‌خوایم.",
+        "Spoken": "سلام! لطفاً برای چهار نفر آبگوشت می‌خوایم."
+      },
+      "foodscene/abgoosht/sound/welcome.mp3": {
+        "Text": "[excited] سلام سرآشپز! امروز آبگوشتِ خونگی داریم، با گوشتِ کوبیده و سیرترشی.",
+        "Spoken": "سلام سرآشپز! امروز آبگوشتِ خونگی داریم، با گوشتِ کوبیده و سیرترشی."
+      },
+      "foodscene/abgoosht/sound/LambShoulder.mp3": {
+        "Text": "[guiding] سردستِ گوسفندی رو از یخچال بیار.",
+        "Spoken": "سردستِ گوسفندی رو از یخچال بیار."
+      },
+      "foodscene/abgoosht/sound/Chickpeas.mp3": {
+        "Text": "[guiding] شیشه‌های نخود و لوبیا سفید رو از کابینت بردار.",
+        "Spoken": "شیشه‌های نخود و لوبیا سفید رو از کابینت بردار."
+      },
+      "foodscene/abgoosht/sound/Potato.mp3": {
+        "Text": "[warm] سه تا سیب‌زمینی از جعبه بردار و سه تا پیاز هم از سبد کناری بیار.",
+        "Spoken": "سه تا سیب‌زمینی از جعبه بردار و سه تا پیاز هم از سبد کناری بیار."
+      },
+      "foodscene/abgoosht/sound/TomatoPaste.mp3": {
+        "Text": "[guiding] ربِ گوجه‌فرنگی رو هم بیار.",
+        "Spoken": "ربِ گوجه‌فرنگی رو هم بیار."
+      },
+      "foodscene/abgoosht/sound/Onion.mp3": {
+        "Text": "[guiding] سه تا پیاز لازم داریم. یکی رو برای کنار غذا نگه دار.",
+        "Spoken": "سه تا پیاز لازم داریم. یکی رو برای کنار غذا نگه دار."
+      },
+      "foodscene/abgoosht/sound/Turmeric.mp3": {
+        "Text": "[guiding] زردچوبه، فلفل سیاه و نمک رو بیار.",
+        "Spoken": "زردچوبه، فلفل سیاه و نمک رو بیار."
+      },
+      "foodscene/abgoosht/sound/PressureCooker.mp3": {
+        "Text": "[guiding] زودپز و ملاقه رو از کابینتِ پایین بردار.",
+        "Spoken": "زودپز و ملاقه رو از کابینتِ پایین بردار."
+      },
+      "foodscene/abgoosht/sound/CuttingBoard.mp3": {
+        "Text": "[guiding] تخته‌ی برش رو بیار.",
+        "Spoken": "تخته‌ی برش رو بیار."
+      },
+      "foodscene/abgoosht/sound/TableKnife.mp3": {
+        "Text": "[guiding] چاقو رو از کشو بردار.",
+        "Spoken": "چاقو رو از کشو بردار."
+      },
+      "foodscene/abgoosht/sound/fill.mp3": {
+        "Text": "[calm] درِ زودپز رو کنار بذار و توش آبِ سرد بریز.",
+        "Spoken": "درِ زودپز رو کنار بذار و توش آبِ سرد بریز."
+      },
+      "foodscene/abgoosht/sound/wash.mp3": {
+        "Text": "[guiding] هر سه تا سیب‌زمینی رو زیرِ شیر آب خوب بشور و با پوست بنداز توی زودپز.",
+        "Spoken": "هر سه تا سیب‌زمینی رو زیرِ شیر آب خوب بشور و با پوست بنداز توی زودپز."
+      },
+      "foodscene/abgoosht/sound/slice.mp3": {
+        "Text": "[guiding] از سردست یه تکه‌ی استخون‌دار، حدودِ نیم کیلو، ببر و بذار توی زودپز.",
+        "Spoken": "از سردست یه تکه‌ی استخون‌دار، حدودِ نیم کیلو، ببر و بذار توی زودپز."
+      },
+      "foodscene/abgoosht/sound/load.mp3": {
+        "Text": "[upbeat] از هر شیشه یه پیمانه نخود و لوبیا بریز. حالا زودپز رو بذار روی اجاق.",
+        "Spoken": "از هر شیشه یه پیمانه نخود و لوبیا بریز. حالا زودپز رو بذار روی اجاق."
+      },
+      "foodscene/abgoosht/sound/onions.mp3": {
+        "Text": "[guiding] دو تا پیاز رو پوست بگیر، چهار قاچ کن و به گوشت اضافه کن.",
+        "Spoken": "دو تا پیاز رو پوست بگیر، چهار قاچ کن و به گوشت اضافه کن."
+      },
+      "foodscene/abgoosht/sound/spice.mp3": {
+        "Text": "[guiding] حالا زردچوبه و فلفل سیاه بزن.",
+        "Spoken": "حالا زردچوبه و فلفل سیاه بزن."
+      },
+      "foodscene/abgoosht/sound/paste.mp3": {
+        "Text": "[pleased] دو قاشق ربِ گوجه‌فرنگی بریز توی زودپز. چه رنگی گرفت!",
+        "Spoken": "دو قاشق ربِ گوجه‌فرنگی بریز توی زودپز. چه رنگی گرفت!"
+      },
+      "foodscene/abgoosht/sound/pressure.mp3": {
+        "Text": "[calm] درِ زودپز رو قفل کن. وقتی فشار بالا رفت، شعله رو کم کن.",
+        "Spoken": "درِ زودپز رو قفل کن. وقتی فشار بالا رفت، شعله رو کم کن."
+      },
+      "foodscene/abgoosht/sound/rest.mp3": {
+        "Text": "[calm] شعله رو خاموش کن. وقتی فشار کاملاً افتاد، در رو باز کن و نمک بزن.",
+        "Spoken": "شعله رو خاموش کن. وقتی فشار کاملاً افتاد، در رو باز کن و نمک بزن."
+      },
+      "foodscene/abgoosht/sound/ServingTray.mp3": {
+        "Text": "[guiding] چهار تا سینی بیار.",
+        "Spoken": "چهار تا سینی بیار."
+      },
+      "foodscene/abgoosht/sound/BrothBowl.mp3": {
+        "Text": "[guiding] چهار تا کاسه برای آبِ آبگوشت بردار.",
+        "Spoken": "چهار تا کاسه برای آبِ آبگوشت بردار."
+      },
+      "foodscene/abgoosht/sound/OnionPlate.mp3": {
+        "Text": "[guiding] بشقابِ پیاز و گوشت‌کوب رو با هم بیار.",
+        "Spoken": "بشقابِ پیاز و گوشت‌کوب رو با هم بیار."
+      },
+      "foodscene/abgoosht/sound/Sabzi.mp3": {
+        "Text": "[warm] سبزی خوردن رو از یخچال بردار.",
+        "Spoken": "سبزی خوردن رو از یخچال بردار."
+      },
+      "foodscene/abgoosht/sound/move_pot.mp3": {
+        "Text": "[calm] زودپز رو با احتیاط بیار روی میز.",
+        "Spoken": "زودپز رو با احتیاط بیار روی میز."
+      },
+      "foodscene/abgoosht/sound/soup.mp3": {
+        "Text": "[pleased] آبِ آبگوشت رو با ملاقه توی چهار تا کاسه تقسیم کن.",
+        "Spoken": "آبِ آبگوشت رو با ملاقه توی چهار تا کاسه تقسیم کن."
+      },
+      "foodscene/abgoosht/sound/garnish.mp3": {
+        "Text": "[guiding] پیازِ سوم رو چهار قاچ کن و کنار سبزی بچین.",
+        "Spoken": "پیازِ سوم رو چهار قاچ کن و کنار سبزی بچین."
+      },
+      "foodscene/abgoosht/sound/MarinadeBowl.mp3": {
+        "Text": "[guiding] کاسه‌ی بزرگ رو برای کوبیدن گوشت بیار.",
+        "Spoken": "کاسه‌ی بزرگ رو برای کوبیدن گوشت بیار."
+      },
+      "foodscene/abgoosht/sound/peel.mp3": {
+        "Text": "[guiding] پوستِ هر سه تا سیب‌زمینیِ پخته رو بگیر و توی کاسه‌ی بزرگ بذار.",
+        "Spoken": "پوستِ هر سه تا سیب‌زمینیِ پخته رو بگیر و توی کاسه‌ی بزرگ بذار."
+      },
+      "foodscene/abgoosht/sound/drain.mp3": {
+        "Text": "[guiding] گوشت و حبوبات رو از آب جدا کن و بریز توی همون کاسه.",
+        "Spoken": "گوشت و حبوبات رو از آب جدا کن و بریز توی همون کاسه."
+      },
+      "foodscene/abgoosht/sound/debone.mp3": {
+        "Text": "[calm] قبل از کوبیدن، همه‌ی استخون‌ها رو از گوشت جدا کن.",
+        "Spoken": "قبل از کوبیدن، همه‌ی استخون‌ها رو از گوشت جدا کن."
+      },
+      "foodscene/abgoosht/sound/mash.mp3": {
+        "Text": "[encouraging] حالا گوشت و حبوبات و سیب‌زمینی رو خوب بکوب تا یکدست بشن.",
+        "Spoken": "حالا گوشت و حبوبات و سیب‌زمینی رو خوب بکوب تا یکدست بشن."
+      },
+      "foodscene/abgoosht/sound/MashPlate.mp3": {
+        "Text": "[guiding] چهار تا پیش‌دستی برای گوشتِ کوبیده بردار.",
+        "Spoken": "چهار تا پیش‌دستی برای گوشتِ کوبیده بردار."
+      },
+      "foodscene/abgoosht/sound/portion.mp3": {
+        "Text": "[guiding] گوشتِ کوبیده رو به چهار قسمتِ مساوی تقسیم کن.",
+        "Spoken": "گوشتِ کوبیده رو به چهار قسمتِ مساوی تقسیم کن."
+      },
+      "foodscene/abgoosht/sound/SirTorshi.mp3": {
+        "Text": "[warm] شیشه‌ی سیرترشی رو بیار.",
+        "Spoken": "شیشه‌ی سیرترشی رو بیار."
+      },
+      "foodscene/abgoosht/sound/PickleDish.mp3": {
+        "Text": "[guiding] چهار تا ظرفِ کوچیک برای سیرترشی بردار.",
+        "Spoken": "چهار تا ظرفِ کوچیک برای سیرترشی بردار."
+      },
+      "foodscene/abgoosht/sound/pickles.mp3": {
+        "Text": "[guiding] توی هر ظرف فقط یه بوته سیرترشی بذار.",
+        "Spoken": "توی هر ظرف فقط یه بوته سیرترشی بذار."
+      },
+      "foodscene/abgoosht/sound/Bread.mp3": {
+        "Text": "[pleased] چهار تا نونِ تازه بیار.",
+        "Spoken": "چهار تا نونِ تازه بیار."
+      },
+      "foodscene/abgoosht/sound/stack_bread.mp3": {
+        "Text": "[guiding] چهار تا نون رو توی یه سینی روی هم بچین.",
+        "Spoken": "چهار تا نون رو توی یه سینی روی هم بچین."
+      },
+      "foodscene/abgoosht/sound/drinks.mp3": {
+        "Text": "[guiding] چهار لیوان دوغ بریز.",
+        "Spoken": "چهار لیوان دوغ بریز."
+      },
+      "foodscene/abgoosht/sound/Yogurt.mp3": {
+        "Text": "[upbeat] از یخچالِ نوشابه کنار تنور، چهار تا ماستِ تک‌نفره بردار.",
+        "Spoken": "از یخچالِ نوشابه کنار تنور، چهار تا ماستِ تک‌نفره بردار."
+      },
+      "foodscene/abgoosht/sound/yogurts.mp3": {
+        "Text": "[guiding] ماست‌ها رو کنار غذا بچین.",
+        "Spoken": "ماست‌ها رو کنار غذا بچین."
+      },
+      "foodscene/abgoosht/sound/bring_cart.mp3": {
+        "Text": "[guiding] چرخِ پذیرایی رو بیار کنار میز.",
+        "Spoken": "چرخِ پذیرایی رو بیار کنار میز."
+      },
+      "foodscene/abgoosht/sound/load_cart.mp3": {
+        "Text": "[guiding] سینی‌ها رو روی طبقه‌های چرخ بذار.",
+        "Spoken": "سینی‌ها رو روی طبقه‌های چرخ بذار."
+      },
+      "foodscene/abgoosht/sound/push_cart.mp3": {
+        "Text": "[warm] چرخ رو ببر کنار میزِ مهمون‌ها.",
+        "Spoken": "چرخ رو ببر کنار میزِ مهمون‌ها."
+      },
+      "foodscene/abgoosht/sound/deliver_table.mp3": {
+        "Text": "[pleased] سینی‌ها رو روی میز بچین. نوشِ جان!",
+        "Spoken": "سینی‌ها رو روی میز بچین. نوشِ جان!"
+      },
+      "foodscene/abgoosht/sound/deliver.mp3": {
+        "Text": "[guiding] بذارش روی میزِ کار.",
+        "Spoken": "بذارش روی میزِ کار."
+      },
+      "foodscene/abgoosht/sound/finished.mp3": {
+        "Text": "[happy] دستت درد نکنه سرآشپز! آبگوشت آماده‌ست.",
+        "Spoken": "دستت درد نکنه سرآشپز! آبگوشت آماده‌ست."
+      }
+    },
+    "Voice": "fa-IR-DilaraNeural"
+  },
+  "Description": {
+    "PhasedCollection": true,
+    "RequiredPay": "free",
+    "Tools": [
+      "PressureCooker",
+      "CuttingBoard",
+      "TableKnife",
+      "Ladle",
+      "ServingTray",
+      "BrothBowl",
+      "OnionPlate",
+      "Masher",
+      "MarinadeBowl",
+      "MashPlate",
+      "PickleDish"
+    ],
+    "Description": "آبگوشت و گوشت کوبیده با پیاز، سبزی خوردن، سیرترشی، نان، ماست و دوغ برای چهار نفر"
+  }
+}

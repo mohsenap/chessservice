@@ -4,7 +4,7 @@ const Props := preload("user://foodscene/chocolate_cake/PastryProps.gd")
 const BENCH := Vector3(17.8,.905,-10.95)
 const OVEN := Vector3(22.96,.996,-11.595)
 const VOICES := "user://foodscene/chocolate_cake/sound/"
-const COLORS := {"CakeFlour":Color("#eee1c8"),"CasterSugar":Color("#faf7eb"),"NaturalCocoa":Color("#704735"),"BakingSoda":Color("#e6ebe7"),"FineSalt":Color("#fffdf4"),"Water":Color(.65,.86,.96,.58),"WhiteVinegar":Color(.93,.91,.72,.68),"CakeOil":Color(.96,.75,.26,.85)}
+const COLORS := {"CakeFlour":Color("#eee1c8"),"CasterSugar":Color("#faf7eb"),"NaturalCocoa":Color("#704735"),"BakingSoda":Color("#e6ebe7"),"FineSalt":Color("#fffdf4"),"Water":Color(.65,.86,.96,.58),"WhiteVinegar":Color(.93,.91,.72,.68),"CakeOil":COOKING_OIL}
 var layers: Array[MeshInstance3D] = []
 var bottles: Array[Node3D] = []
 var caption := Label.new()
@@ -133,6 +133,7 @@ func portion(kind: String, bowl: Node3D) -> void:
 		await pour_ingredient(kind,mouth,landing,.95,tint)
 	if bowl == picked.MixBowl.node:
 		var layer := Props.ring(bowl,.074,.078,(.069 if mixture else .043)+.002*layers.size(),.005,Props.finish(tint))
+		if kind=="CakeOil": layer.mesh.material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 		layers.append(layer)
 	await slide(jar,"rotation:z",0.,.20)
 	await slide(jar,"global_position",origin,.24)

@@ -1,5 +1,7 @@
 extends Node3D
 
+const COOKING_OIL := Color("f6b72d6b")
+
 const AudioDirector = preload("res://Scripts/GameAudio.gd")
 @onready var game_audio: AudioDirector = get_node("/root/GameAudio")
 
@@ -542,6 +544,9 @@ func pour_ingredient(kind: String, mouth: Vector3, landing: Vector3, seconds: fl
 	grain.rings = 3
 	var mat := StandardMaterial3D.new()
 	mat.albedo_color = ingredient_color if ingredient_color.a > 0 else Color("#ad3822" if paste else Inventory.SPICES[kind])
+	if kind == "Oil":
+		mat.albedo_color = COOKING_OIL
+		mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	mat.roughness = .36 if paste else .85
 	grain.material = mat
 	var stream := MultiMesh.new()

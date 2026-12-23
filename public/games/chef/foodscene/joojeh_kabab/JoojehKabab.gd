@@ -198,7 +198,7 @@ func cook(action_id: String) -> void:
 			await slide(cup,"rotation:z",0.,.23)
 			await return_item("RiceCup")
 			marinade = surface_disc(bowl,Vector3.UP*.034,.074,.009,Color("#d69b24"))
-			for ingredient in [["Yogurt","#f4efdf"],["LemonJuice","#dfd295"],["Oil","#ddbb53"],["Salt","#eee9d9"],["BlackPepper","#514036"]]:
+			for ingredient in [["Yogurt","#f4efdf"],["LemonJuice","#dfd295"],["Oil",COOKING_OIL],["Salt","#eee9d9"],["BlackPepper","#514036"]]:
 				await add_to_bowl(ingredient[0],Color(ingredient[1]),ingredient[0] in ["Salt","BlackPepper"])
 			await stir_marinade()
 			marinade.material_override = Props.finish(Color("#e8b44e"))

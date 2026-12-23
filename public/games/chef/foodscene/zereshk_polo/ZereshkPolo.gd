@@ -298,10 +298,10 @@ func pan_oil(pan: Node3D, center: Vector3, radius: float) -> void:
 	if cap: cap.hide()
 	await slide(oil,"rotation:z",tilt,.32)
 	await close_up(end)
-	var pool := surface_disc(pan,bottom,radius,.0018,Color("#ebbd47"))
+	var pool := surface_disc(pan,bottom,radius,.0018,COOKING_OIL)
 	pool.scale = Vector3(.04,1,.04)
 	create_tween().tween_property(pool,"scale",Vector3.ONE,.67)
-	await stream_between(oil.to_global(Vector3.UP*.29),end,Color("#ebbd47"),.7)
+	await stream_between(oil.to_global(Vector3.UP*.29),end,COOKING_OIL,.7)
 	frying_active = true
 	await slide(oil,"rotation:z",0.,.26)
 	if cap: cap.show()

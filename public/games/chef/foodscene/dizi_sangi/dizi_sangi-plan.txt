@@ -1,0 +1,691 @@
+{
+  "Steps": [
+    {
+      "Action": "collect",
+      "Title": "برداشت سردست گوسفندی",
+      "Prompt": "سردست گوسفندی را از یخچال بردار و روی میز بگذار.",
+      "Target": "LambShoulder",
+      "Item": "LambShoulder",
+      "Step": 1
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ نخود",
+      "Prompt": "شیشهٔ نخود را از کابینت مواد غذایی بردار و روی میز بگذار.",
+      "Target": "Chickpeas",
+      "Item": "Chickpeas",
+      "Step": 2
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ لوبیا سفید",
+      "Prompt": "شیشهٔ لوبیا سفید را از کابینت مواد غذایی بردار و روی میز بگذار.",
+      "Target": "WhiteBeans",
+      "Item": "WhiteBeans",
+      "Step": 3
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار سیب‌زمینی",
+      "Prompt": "چهار سیب‌زمینی را از جعبهٔ سیب‌زمینی بردار و روی میز بگذار.",
+      "Target": "Potato",
+      "Item": "Potato",
+      "Step": 4
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت رب گوجه",
+      "Prompt": "رب گوجه را از کابینت مواد غذایی بردار و روی میز بگذار.",
+      "Target": "TomatoPaste",
+      "Item": "TomatoPaste",
+      "Step": 5
+    },
+    {
+      "Step": 6,
+      "Action": "collect",
+      "Title": "برداشت سه پیاز",
+      "Prompt": "سه پیاز را از سبد سبزیجات بردار و روی میز کار بگذار.",
+      "Target": "Onion",
+      "Item": "Onion"
+    },
+    {
+      "Step": 7,
+      "Action": "collect",
+      "Title": "برداشت زردچوبه",
+      "Prompt": "زردچوبه را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Turmeric",
+      "Item": "Turmeric"
+    },
+    {
+      "Step": 8,
+      "Action": "collect",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "BlackPepper",
+      "Item": "BlackPepper"
+    },
+    {
+      "Step": 9,
+      "Action": "collect",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Salt",
+      "Item": "Salt"
+    },
+    {
+      "Action": "collect",
+      "Item": "DiziPot",
+      "Target": "DiziPot",
+      "Title": "برداشت چهار دیزی دردار",
+      "Prompt": "چهار دیزی دردار را از کابینت اختصاصی دیزی سنگی بردار.",
+      "Step": 10
+    },
+    {
+      "Action": "collect",
+      "Item": "FoilRoll",
+      "Target": "FoilRoll",
+      "Title": "برداشت رول فویل",
+      "Prompt": "رول فویل را از کابینت آشپزخانه بردار.",
+      "Step": 11
+    },
+    {
+      "Step": 12,
+      "Action": "collect",
+      "Title": "برداشت تختهٔ برش",
+      "Prompt": "تختهٔ برش را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "CuttingBoard",
+      "Item": "CuttingBoard"
+    },
+    {
+      "Step": 13,
+      "Action": "collect",
+      "Title": "برداشت چاقو",
+      "Prompt": "چاقو را از کشوی چاقوها بردار و روی میز کار بگذار.",
+      "Target": "TableKnife",
+      "Item": "TableKnife"
+    },
+    {
+      "Action": "fill",
+      "Title": "آب ریختن",
+      "Prompt": "درها را بردار و در هر دیزی آب بریز.",
+      "Target": "DiziPot",
+      "Step": 14
+    },
+    {
+      "Action": "wash",
+      "Title": "شستن سیب‌زمینی‌ها",
+      "Prompt": "چهار سیب‌زمینی را با پوست بشوی و هرکدام را در یک دیزی بگذار.",
+      "Target": "CuttingBoard",
+      "Step": 15
+    },
+    {
+      "Action": "slice",
+      "Title": "برش سردست",
+      "Prompt": "برای هر دیزی یک تکه سردست با استخوان ببر.",
+      "Target": "CuttingBoard",
+      "Step": 16
+    },
+    {
+      "Action": "load",
+      "Title": "افزودن حبوبات",
+      "Prompt": "شیشهٔ نخود و لوبیا را بالای هر دیزی بگیر و حبوبات را آرام داخلش بپاش.",
+      "Target": "DiziPot",
+      "Step": 17
+    },
+    {
+      "Action": "onions",
+      "Title": "برش پیاز",
+      "Prompt": "دو پیاز را چهارقاچ کن و بین دیزی‌ها تقسیم کن.",
+      "Target": "CuttingBoard",
+      "Step": 18
+    },
+    {
+      "Action": "spice",
+      "Title": "ادویه",
+      "Prompt": "به هر دیزی زردچوبه، فلفل سیاه و نمک بزن.",
+      "Target": "DiziPot",
+      "Step": 19
+    },
+    {
+      "Action": "paste",
+      "Title": "افزودن رب",
+      "Prompt": "در هر دیزی نصف قاشق رب گوجه بریز.",
+      "Target": "DiziPot",
+      "Step": 20
+    },
+    {
+      "Action": "wrap",
+      "Title": "بستن درها",
+      "Prompt": "دور لبه و در هر دیزی فویل بپیچ تا بخار خارج نشود.",
+      "Target": "DiziPot",
+      "Step": 21
+    },
+    {
+      "Action": "bake",
+      "Title": "پخت در تنور نانوایی",
+      "Prompt": "با پاروی نان چهار دیزی را داخل تنور نانوایی بگذار تا آرام بپزند؛ پس از پخت با پارو بیرون بیاور.",
+      "Target": "DiziPot",
+      "Step": 22
+    },
+    {
+      "Action": "unwrap",
+      "Title": "باز کردن فویل",
+      "Prompt": "فویل‌های دور دیزی‌ها را پس از پخت جدا کن.",
+      "Target": "DiziPot",
+      "Step": 23
+    },
+    {
+      "Step": 24,
+      "Action": "collect",
+      "Title": "برداشت چهار سینی",
+      "Prompt": "چهار سینی را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "ServingTray",
+      "Item": "ServingTray"
+    },
+    {
+      "Step": 25,
+      "Action": "collect",
+      "Title": "برداشت چهار کاسهٔ آبگوشت",
+      "Prompt": "چهار کاسهٔ آبگوشت را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "BrothBowl",
+      "Item": "BrothBowl"
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار پیش‌دستی",
+      "Prompt": "چهار پیش‌دستی را از کابینت ظروف بردار و روی میز بگذار.",
+      "Target": "MashPlate",
+      "Item": "MashPlate",
+      "Step": 26
+    },
+    {
+      "Step": 27,
+      "Action": "collect",
+      "Title": "برداشت پیش‌دستی پیاز",
+      "Prompt": "پیش‌دستی پیاز را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "OnionPlate",
+      "Item": "OnionPlate"
+    },
+    {
+      "Action": "collect",
+      "Item": "Masher",
+      "Target": "Masher",
+      "Title": "برداشت چهار گوشت‌کوب",
+      "Prompt": "چهار گوشت‌کوب را از کابینت آشپزخانه بردار.",
+      "Step": 28
+    },
+    {
+      "Action": "settings",
+      "Title": "چیدن سینی‌ها",
+      "Prompt": "روی هر سینی یک دیزی و یک گوشت‌کوب بگذار. چهار کاسه را روی سینی اول و چهار پیش‌دستی را روی سینی دوم روی هم بچین.",
+      "Target": "DiziPot",
+      "Step": 29
+    },
+    {
+      "Step": 30,
+      "Action": "collect",
+      "Title": "برداشت ملاقه",
+      "Prompt": "ملاقه را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "Ladle",
+      "Item": "Ladle"
+    },
+    {
+      "Step": 31,
+      "Action": "collect",
+      "Title": "برداشت سبد سبزی خوردن",
+      "Prompt": "سبد سبزی خوردن را از یخچال بردار و روی میز کار بگذار.",
+      "Target": "Sabzi",
+      "Item": "Sabzi"
+    },
+    {
+      "Action": "garnish",
+      "Title": "وسایل مشترک",
+      "Prompt": "پیاز سوم را چهارقاچ کن. پیش‌دستی پیاز را روی سینی بگذار.",
+      "Target": "CuttingBoard",
+      "Step": 32
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ سیرترشی",
+      "Prompt": "شیشهٔ سیرترشی را از یخچال بردار و روی میز بگذار.",
+      "Target": "SirTorshi",
+      "Item": "SirTorshi",
+      "Step": 33
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار ماست‌خوری کوچک",
+      "Prompt": "چهار ماست‌خوری کوچک را از کابینت ظروف بردار و روی میز بگذار.",
+      "Target": "PickleDish",
+      "Item": "PickleDish",
+      "Step": 34
+    },
+    {
+      "Action": "pickles",
+      "Title": "تقسیم سیرترشی",
+      "Prompt": "در شیشه را باز کن و در هر ظرف یک بوته سیرترشی بگذار.",
+      "Target": "SirTorshi",
+      "Step": 35
+    },
+    {
+      "Step": 36,
+      "Action": "collect",
+      "Title": "برداشت چهار نان",
+      "Prompt": "چهار نان را از کمد نان بردار و روی میز کار بگذار.",
+      "Target": "Bread",
+      "Item": "Bread"
+    },
+    {
+      "Action": "stack_bread",
+      "Title": "چیدن نان روی سینی",
+      "Prompt": "چهار نان را روی سینی سوم بچین و ملاقه را کنار نان‌ها بخوابان.",
+      "Target": "Bread",
+      "Step": 37
+    },
+    {
+      "Action": "collect",
+      "Title": "برداشت چهار ماست تک‌نفره",
+      "Prompt": "چهار ماست تک‌نفره را از یخچال نوشابه کنار تنور بردار و روی میز بگذار.",
+      "Target": "Yogurt",
+      "Item": "Yogurt",
+      "Step": 38
+    },
+    {
+      "Action": "yogurts",
+      "Title": "چیدن ماست‌ها",
+      "Prompt": "چهار ماست را کنار غذا بگذار.",
+      "Target": "Yogurt",
+      "Step": 39
+    },
+    {
+      "Action": "drinks",
+      "Title": "چهار دوغ",
+      "Prompt": "چهار لیوان را پر کن، با هم به میز کار ببر و روی هر سینی یک لیوان بگذار.",
+      "Target": "Doogh",
+      "Step": 40
+    },
+    {
+      "Step": 41,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Prompt": "چرخ را کنار میز کار بیاور.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 42,
+      "Action": "load_cart",
+      "Title": "بارگیری سینی‌ها",
+      "Prompt": "چهار سینی را روی چرخ بگذار و سبد سبزی خوردن را روی طبقهٔ بالا بچین.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 43,
+      "Action": "push_cart",
+      "Title": "رفتن به سالن",
+      "Prompt": "چرخ را تا میز چهار نفره ببر.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 44,
+      "Action": "deliver_table",
+      "Title": "چیدن میز",
+      "Prompt": "چهار سینی را از جلوی چرخ بیرون بیاور و وسایل مشترک را وسط میز بگذار.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Action": "soup",
+      "Title": "کشیدن آب دیزی",
+      "Prompt": "درهای دیزی را روی چرخ بگذار، آب هر چهار دیزی را پشت سر هم در کاسه‌ها بکش و در پایان ملاقه را روی چرخ بگذار.",
+      "Target": "DiziPot",
+      "Step": 45
+    },
+    {
+      "Action": "debone",
+      "Title": "پاک کردن گوشت",
+      "Prompt": "استخوان‌ها و پوست سیب‌زمینی‌ها را جدا کن.",
+      "Target": "DiziPot",
+      "Step": 46
+    },
+    {
+      "Action": "mash",
+      "Title": "کوبیدن",
+      "Prompt": "با چهار گوشت‌کوب مواد هر دیزی را جداگانه بکوب.",
+      "Target": "DiziPot",
+      "Step": 47
+    },
+    {
+      "Action": "portion",
+      "Title": "سرو گوشت کوبیده",
+      "Prompt": "گوشت کوبیده را در چهار پیش‌دستی بکش.",
+      "Target": "DiziPot",
+      "Step": 48
+    }
+  ],
+  "Materials": {
+    "LambShoulder": {
+      "Source": "یخچال",
+      "Amount": "۵۰۰ گرم",
+      "Units": 1
+    },
+    "Chickpeas": {
+      "Source": "کابینت مواد غذایی",
+      "Amount": "یک پیمانه",
+      "Units": 1
+    },
+    "WhiteBeans": {
+      "Source": "کابینت مواد غذایی",
+      "Amount": "یک پیمانه",
+      "Units": 1
+    },
+    "Potato": {
+      "Source": "جعبهٔ سیب‌زمینی",
+      "Amount": "چهار عدد",
+      "Units": 4
+    },
+    "TomatoPaste": {
+      "Source": "کابینت مواد غذایی",
+      "Amount": "دو قاشق",
+      "Units": 1
+    },
+    "Onion": {
+      "Units": 3,
+      "Source": "سبد سبزیجات",
+      "Amount": "دو عدد برای پخت و یک عدد برای سرو"
+    },
+    "Turmeric": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "یک قاشق چای‌خوری"
+    },
+    "BlackPepper": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "نصف قاشق چای‌خوری"
+    },
+    "Salt": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "به میزان لازم"
+    },
+    "DiziPot": {
+      "Source": "کابینت اختصاصی دیزی سنگی",
+      "Amount": "چهار دیزی دردار",
+      "Units": 4
+    },
+    "ServingTray": {
+      "Units": 4,
+      "Source": "کابینت ظروف",
+      "Amount": "چهار سینی"
+    },
+    "BrothBowl": {
+      "Units": 4,
+      "Source": "کابینت زیر ادویه‌ها",
+      "Amount": "چهار کاسهٔ آبگوشت"
+    },
+    "MashPlate": {
+      "Source": "کابینت ظروف",
+      "Amount": "چهار پیش‌دستی",
+      "Units": 4
+    },
+    "Masher": {
+      "Source": "کابینت آشپزخانه",
+      "Amount": "چهار گوشت‌کوب",
+      "Units": 4
+    },
+    "Sabzi": {
+      "Units": 1,
+      "Source": "یخچال",
+      "Amount": "یک سبد ریحان، تره، پیازچه، نعناع و تربچهٔ بدون برگ"
+    },
+    "SirTorshi": {
+      "Source": "یخچال",
+      "Amount": "چهار بوته",
+      "Units": 1
+    },
+    "PickleDish": {
+      "Source": "کابینت ظروف",
+      "Amount": "چهار ماست‌خوری کوچک",
+      "Units": 4
+    },
+    "Bread": {
+      "Units": 4,
+      "Source": "کمد نان",
+      "Amount": "چهار عدد"
+    },
+    "Yogurt": {
+      "Source": "یخچال نوشابه کنار تنور",
+      "Amount": "چهار بسته",
+      "Units": 4
+    },
+    "Doogh": {
+      "Units": 4,
+      "Amount": "چهار لیوان",
+      "Source": "دستگاه دوغ"
+    }
+  },
+  "Voices": {
+    "Voice": "fa-IR-DilaraNeural",
+    "Recordings": {
+      "foodscene/dizi_sangi/sound/LambShoulder.mp3": {
+        "Text": "[guiding] سردستِ گوسفندی رو از یخچال بیار.",
+        "Spoken": "سردستِ گوسفندی رو از یخچال بیار."
+      },
+      "foodscene/dizi_sangi/sound/Chickpeas.mp3": {
+        "Text": "[guiding] شیشه‌های نخود و لوبیا سفید رو از کابینت بردار.",
+        "Spoken": "شیشه‌های نخود و لوبیا سفید رو از کابینت بردار."
+      },
+      "foodscene/dizi_sangi/sound/Potato.mp3": {
+        "Text": "[guiding] چهار تا سیب‌زمینی بیار.",
+        "Spoken": "چهار تا سیب‌زمینی بیار."
+      },
+      "foodscene/dizi_sangi/sound/TomatoPaste.mp3": {
+        "Text": "[guiding] ربِ گوجه‌فرنگی رو هم بیار.",
+        "Spoken": "ربِ گوجه‌فرنگی رو هم بیار."
+      },
+      "foodscene/dizi_sangi/sound/Onion.mp3": {
+        "Text": "[guiding] سه تا پیاز لازم داریم. یکی رو برای کنار غذا نگه دار.",
+        "Spoken": "سه تا پیاز لازم داریم. یکی رو برای کنار غذا نگه دار."
+      },
+      "foodscene/dizi_sangi/sound/Turmeric.mp3": {
+        "Text": "[guiding] زردچوبه، فلفل سیاه و نمک رو بیار.",
+        "Spoken": "زردچوبه، فلفل سیاه و نمک رو بیار."
+      },
+      "foodscene/dizi_sangi/sound/CuttingBoard.mp3": {
+        "Text": "[guiding] تخته‌ی برش رو بیار.",
+        "Spoken": "تخته‌ی برش رو بیار."
+      },
+      "foodscene/dizi_sangi/sound/TableKnife.mp3": {
+        "Text": "[guiding] چاقو رو از کشو بردار.",
+        "Spoken": "چاقو رو از کشو بردار."
+      },
+      "foodscene/dizi_sangi/sound/ServingTray.mp3": {
+        "Text": "[guiding] چهار تا سینی بیار.",
+        "Spoken": "چهار تا سینی بیار."
+      },
+      "foodscene/dizi_sangi/sound/BrothBowl.mp3": {
+        "Text": "[guiding] چهار تا کاسه برای آبِ آبگوشت بردار.",
+        "Spoken": "چهار تا کاسه برای آبِ آبگوشت بردار."
+      },
+      "foodscene/dizi_sangi/sound/MashPlate.mp3": {
+        "Text": "[guiding] چهار تا پیش‌دستی برای گوشتِ کوبیده بردار.",
+        "Spoken": "چهار تا پیش‌دستی برای گوشتِ کوبیده بردار."
+      },
+      "foodscene/dizi_sangi/sound/SirTorshi.mp3": {
+        "Text": "[warm] شیشه‌ی سیرترشی رو بیار.",
+        "Spoken": "شیشه‌ی سیرترشی رو بیار."
+      },
+      "foodscene/dizi_sangi/sound/pickles.mp3": {
+        "Text": "[guiding] توی هر ظرف فقط یه بوته سیرترشی بذار.",
+        "Spoken": "توی هر ظرف فقط یه بوته سیرترشی بذار."
+      },
+      "foodscene/dizi_sangi/sound/Bread.mp3": {
+        "Text": "[pleased] چهار تا نونِ تازه بیار.",
+        "Spoken": "چهار تا نونِ تازه بیار."
+      },
+      "foodscene/dizi_sangi/sound/drinks.mp3": {
+        "Text": "[guiding] چهار لیوان دوغ بریز.",
+        "Spoken": "چهار لیوان دوغ بریز."
+      },
+      "foodscene/dizi_sangi/sound/Yogurt.mp3": {
+        "Text": "[upbeat] از یخچالِ نوشابه کنار تنور، چهار تا ماستِ تک‌نفره بردار.",
+        "Spoken": "از یخچالِ نوشابه کنار تنور، چهار تا ماستِ تک‌نفره بردار."
+      },
+      "foodscene/dizi_sangi/sound/yogurts.mp3": {
+        "Text": "[guiding] ماست‌ها رو کنار غذا بچین.",
+        "Spoken": "ماست‌ها رو کنار غذا بچین."
+      },
+      "foodscene/dizi_sangi/sound/bring_cart.mp3": {
+        "Text": "[guiding] چرخِ پذیرایی رو بیار کنار میز.",
+        "Spoken": "چرخِ پذیرایی رو بیار کنار میز."
+      },
+      "foodscene/dizi_sangi/sound/load_cart.mp3": {
+        "Text": "[guiding] سینی‌ها رو روی طبقه‌های چرخ بذار.",
+        "Spoken": "سینی‌ها رو روی طبقه‌های چرخ بذار."
+      },
+      "foodscene/dizi_sangi/sound/push_cart.mp3": {
+        "Text": "[warm] چرخ رو ببر کنار میزِ مهمون‌ها.",
+        "Spoken": "چرخ رو ببر کنار میزِ مهمون‌ها."
+      },
+      "foodscene/dizi_sangi/sound/deliver.mp3": {
+        "Text": "[guiding] بذارش روی میزِ کار.",
+        "Spoken": "بذارش روی میزِ کار."
+      },
+      "foodscene/dizi_sangi/sound/order.mp3": {
+        "Text": "[friendly] سلام! چهار تا دیزی سنگی با ماست و دوغ لطفاً.",
+        "Spoken": "سلام! چهار تا دیزی سنگی با ماست و دوغ لطفاً."
+      },
+      "foodscene/dizi_sangi/sound/welcome.mp3": {
+        "Text": "[warm] سلام سرآشپز! امروز دیزی رو توی تنور می‌پزیم و گوشت رو سرِ میز می‌کوبیم.",
+        "Spoken": "سلام سرآشپز! امروز دیزی رو توی تنور می‌پزیم و گوشت رو سرِ میز می‌کوبیم."
+      },
+      "foodscene/dizi_sangi/sound/DiziPot.mp3": {
+        "Text": "[guiding] چهار تا دیزیِ دردار رو از کابینتِ مخصوصِ خودشون بیار.",
+        "Spoken": "چهار تا دیزیِ دردار رو از کابینتِ مخصوصِ خودشون بیار."
+      },
+      "foodscene/dizi_sangi/sound/FoilRoll.mp3": {
+        "Text": "[guiding] رولِ فویل آلومینیومی رو بردار.",
+        "Spoken": "رولِ فویل آلومینیومی رو بردار."
+      },
+      "foodscene/dizi_sangi/sound/fill.mp3": {
+        "Text": "[guiding] درِ دیزی‌ها رو بردار و توی هر کدوم آب بریز.",
+        "Spoken": "درِ دیزی‌ها رو بردار و توی هر کدوم آب بریز."
+      },
+      "foodscene/dizi_sangi/sound/wash.mp3": {
+        "Text": "[guiding] چهار تا سیب‌زمینی رو با پوست بشور و هر کدوم رو توی یک دیزی بذار.",
+        "Spoken": "چهار تا سیب‌زمینی رو با پوست بشور و هر کدوم رو توی یک دیزی بذار."
+      },
+      "foodscene/dizi_sangi/sound/slice.mp3": {
+        "Text": "[guiding] از سردست چهار تکه گوشتِ استخون‌دار ببر و توی دیزی‌ها بذار.",
+        "Spoken": "از سردست چهار تکه گوشتِ استخون‌دار ببر و توی دیزی‌ها بذار."
+      },
+      "foodscene/dizi_sangi/sound/load.mp3": {
+        "Text": "[guiding] شیشهٔ نخود و لوبیا رو بالای هر دیزی بگیر و حبوبات رو آروم داخلش بپاش.",
+        "Spoken": "شیشهٔ نخود و لوبیا رو بالای هر دیزی بگیر و حبوبات رو آروم داخلش بپاش."
+      },
+      "foodscene/dizi_sangi/sound/onions.mp3": {
+        "Text": "[guiding] دو تا پیاز رو چهار قاچ کن و به دیزی‌ها اضافه کن.",
+        "Spoken": "دو تا پیاز رو چهار قاچ کن و به دیزی‌ها اضافه کن."
+      },
+      "foodscene/dizi_sangi/sound/spice.mp3": {
+        "Text": "[guiding] زردچوبه، فلفل سیاه و نمک رو اضافه کن.",
+        "Spoken": "زردچوبه، فلفل سیاه و نمک رو اضافه کن."
+      },
+      "foodscene/dizi_sangi/sound/paste.mp3": {
+        "Text": "[guiding] توی هر دیزی نصف قاشق ربِ گوجه بریز.",
+        "Spoken": "توی هر دیزی نصف قاشق ربِ گوجه بریز."
+      },
+      "foodscene/dizi_sangi/sound/wrap.mp3": {
+        "Text": "[guiding] درها رو بذار و فویل رو دورِ لبهٔ هر دیزی بپیچ تا بخار توش بمونه.",
+        "Spoken": "درها رو بذار و فویل رو دورِ لبهٔ هر دیزی بپیچ تا بخار توش بمونه."
+      },
+      "foodscene/dizi_sangi/sound/bake.mp3": {
+        "Text": "[guiding] با پاروی نان هر چهار دیزی رو توی تنور نانوایی بذار و بعد از پخت با پارو بیرون بیار.",
+        "Spoken": "با پاروی نان هر چهار دیزی رو توی تنور نانوایی بذار و بعد از پخت با پارو بیرون بیار."
+      },
+      "foodscene/dizi_sangi/sound/unwrap.mp3": {
+        "Text": "[guiding] بعد از پخت فویل‌های دورِ دیزی‌ها رو جدا کن.",
+        "Spoken": "بعد از پخت فویل‌های دورِ دیزی‌ها رو جدا کن."
+      },
+      "foodscene/dizi_sangi/sound/OnionPlate.mp3": {
+        "Text": "[guiding] پیش‌دستیِ پیاز و چهار تا گوشت‌کوب رو بیار.",
+        "Spoken": "پیش‌دستیِ پیاز و چهار تا گوشت‌کوب رو بیار."
+      },
+      "foodscene/dizi_sangi/sound/Masher.mp3": {
+        "Text": "[guiding] چهار تا گوشت‌کوب بردار.",
+        "Spoken": "چهار تا گوشت‌کوب بردار."
+      },
+      "foodscene/dizi_sangi/sound/Ladle.mp3": {
+        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن! 👩‍🍳",
+        "Spoken": "دستگیره رو بگیر و در رو باز کن!"
+      },
+      "foodscene/dizi_sangi/sound/Sabzi.mp3": {
+        "Text": "[warm] سبزی خوردن رو از یخچال بردار.",
+        "Spoken": "سبزی خوردن رو از یخچال بردار."
+      },
+      "foodscene/dizi_sangi/sound/PickleDish.mp3": {
+        "Text": "[guiding] چهار ظرفِ کوچک برای سیرترشی بیار.",
+        "Spoken": "چهار ظرفِ کوچک برای سیرترشی بیار."
+      },
+      "foodscene/dizi_sangi/sound/settings.mp3": {
+        "Text": "[guiding] دیزی رو گوشهٔ طولیِ هر سینی بذار و کاسه، پیش‌دستی و گوشت‌کوب رو مرتب بچین.",
+        "Spoken": "دیزی رو گوشهٔ طولیِ هر سینی بذار و کاسه، پیش‌دستی و گوشت‌کوب رو مرتب بچین."
+      },
+      "foodscene/dizi_sangi/sound/garnish.mp3": {
+        "Text": "[guiding] پیازِ سوم رو چهار قاچ کن و کنار سبزی بچین.",
+        "Spoken": "پیازِ سوم رو چهار قاچ کن و کنار سبزی بچین."
+      },
+      "foodscene/dizi_sangi/sound/stack_bread.mp3": {
+        "Text": "[guiding] چهار تا نون رو توی یه سینی روی هم بچین.",
+        "Spoken": "چهار تا نون رو توی یه سینی روی هم بچین."
+      },
+      "foodscene/dizi_sangi/sound/deliver_table.mp3": {
+        "Text": "[warm] سینی‌ها رو از جلوی چرخ بیرون بیار و روی میزِ مهمون‌ها بچین.",
+        "Spoken": "سینی‌ها رو از جلوی چرخ بیرون بیار و روی میزِ مهمون‌ها بچین."
+      },
+      "foodscene/dizi_sangi/sound/soup.mp3": {
+        "Text": "[guiding] درِ دیزی‌ها رو بردار و با ملاقه آبِ هر دیزی رو توی کاسه‌ش بریز.",
+        "Spoken": "درِ دیزی‌ها رو بردار و با ملاقه آبِ هر دیزی رو توی کاسه‌ش بریز."
+      },
+      "foodscene/dizi_sangi/sound/debone.mp3": {
+        "Text": "[calm] قبل از کوبیدن، همه‌ی استخون‌ها رو از گوشت جدا کن.",
+        "Spoken": "قبل از کوبیدن، همه‌ی استخون‌ها رو از گوشت جدا کن."
+      },
+      "foodscene/dizi_sangi/sound/mash.mp3": {
+        "Text": "[guiding] با گوشت‌کوبِ هر نفر، گوشت و حبوبات و سیب‌زمینی رو خوب بکوب.",
+        "Spoken": "با گوشت‌کوبِ هر نفر، گوشت و حبوبات و سیب‌زمینی رو خوب بکوب."
+      },
+      "foodscene/dizi_sangi/sound/portion.mp3": {
+        "Text": "[pleased] گوشتِ کوبیده رو توی چهار پیش‌دستی بکش.",
+        "Spoken": "گوشتِ کوبیده رو توی چهار پیش‌دستی بکش."
+      },
+      "foodscene/dizi_sangi/sound/finished.mp3": {
+        "Text": "[happy] دیزی سنگی با ماست و دوغ آماده‌ست. نوشِ جان!",
+        "Spoken": "دیزی سنگی با ماست و دوغ آماده‌ست. نوشِ جان!"
+      }
+    }
+  },
+  "Description": {
+    "PhasedCollection": true,
+    "RequiredPay": "professional",
+    "Tools": [
+      "DiziPot",
+      "FoilRoll",
+      "CuttingBoard",
+      "TableKnife",
+      "BreadPeel",
+      "PizzaPeel",
+      "ServingTray",
+      "BrothBowl",
+      "MashPlate",
+      "OnionPlate",
+      "Masher",
+      "Ladle",
+      "PickleDish"
+    ],
+    "Description": "چهار دیزی سنگی تنوری با نان، پیاز، سبزی خوردن، سیرترشی، ماست و دوغ؛ کوبیدن گوشت سر میز مهمان"
+  }
+}

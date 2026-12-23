@@ -59,9 +59,9 @@ func season(kind: String, point: Vector3, tilt: float) -> void:
 		var bottom := Vector3(0,.0145,0) if pot_oil else Vector3(-.096,.009,0)
 		var mouth := unit.to_global(Vector3.UP*height)
 		var end := vessel.to_global(bottom)
-		var stream := surface_disc(self,to_local((mouth+end)*.5),.004,mouth.distance_to(end),Color("#e6b753"))
+		var stream := surface_disc(self,to_local((mouth+end)*.5),.004,mouth.distance_to(end),COOKING_OIL)
 		stream.global_basis = Basis(Quaternion(Vector3.UP,end.direction_to(mouth)))
-		var pool := surface_disc(vessel,bottom,.115 if pot_oil else .094,.0015,Color("#edc448"))
+		var pool := surface_disc(vessel,bottom,.115 if pot_oil else .094,.0015,COOKING_OIL)
 		pool.scale = Vector3(.06,1,.06)
 		if not pot_oil: frying_active = service.burner.visible
 		await slide(pool,"scale",Vector3.ONE,.85)
@@ -87,6 +87,9 @@ func surface_disc(parent: Node3D, at: Vector3, radius: float, height: float, tin
 	mesh.height = height
 	var mat := StandardMaterial3D.new()
 	mat.albedo_color = tint
+	if tint.a < 1.:
+		mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		mat.roughness = .16
 	mesh.material = mat
 	var node := MeshInstance3D.new()
 	node.mesh = mesh

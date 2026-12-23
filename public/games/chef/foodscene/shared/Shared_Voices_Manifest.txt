@@ -1,0 +1,81 @@
+{
+  "Voices": {
+    "Recordings": {
+      "res://Audio/Shared/Voice/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": {
+        "Text": "[guiding] نمک، فلفل سیاه، زیره، پاپریکا و زردچوبه رو بردار. چه عطری قراره بلند بشه! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/close.mp3": {
+        "Text": "[guiding] برداشتیمش! حالا در رو آروم ببند. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/Colander_CuttingBoard_Plate_ServingTray.mp3": {
+        "Text": "[guiding] آبکش، تختهٔ برش، بشقاب و سینی سرو رو بردار. همه رو روی میز کار لازم داریم. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/drawer_close.mp3": {
+        "Text": "[guiding] عالیه! کشو رو آروم سر جاش برگردون. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/drawer_open.mp3": {
+        "Text": "[guiding] کشو رو به طرف خودت بکش تا بتونی وسیله رو برداری. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/FryingPan_PotLid_StockPot.mp3": {
+        "Text": "[guiding] قابلمه، درِ قابلمه و تابه رو بردار. دسته‌هاشون رو محکم بگیر! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/kitchen.mp3": {
+        "Text": "[guiding] به آشپزخونه خوش اومدی! ببینیم امروز مهمونمون چی سفارش می‌ده. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/menu.mp3": {
+        "Text": "[guiding] منو رو باز کن. دلت می‌خواد این بار کدوم غذا رو درست کنی؟ 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/Oil_Spaghetti_TomatoPaste.mp3": {
+        "Text": "[guiding] رشتهٔ ماکارونی، رب و روغن رو پیدا کردی؟ هر سه رو بیار روی میز. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/Onion_Potato.mp3": {
+        "Text": "[guiding] یه پیاز و یه سیب‌زمینی بردار و کنار تخته بذار. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/open.mp3": {
+        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/pan_down.mp3": {
+        "Text": "[guiding] دستهٔ تابه رو بگیر و تابه رو صاف روی شعله بذار. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/Plate_ServingTray.mp3": {
+        "Text": "[guiding] بشقاب و سینی سرو رو بردار. وقتشه سفارش رو آمادهٔ بردن کنیم! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/pour.mp3": {
+        "Text": "[guiding] آروم بریز... همین‌قدر خوبه! ظرف رو صاف کن. 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      },
+      "res://Audio/Shared/Voice/welcome.mp3": {
+        "Text": "[guiding] سلااام سرآشپز! پیش‌بندت رو ببند، بریم آشپزخونه! 👩‍🍳",
+        "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
+        "Source": "New remake script"
+      }
+    }
+  }
+}

@@ -113,7 +113,8 @@ func cook(action: String) -> void:
 			disk.bottom_radius = .084
 			disk.height = .002
 			var oil := StandardMaterial3D.new()
-			oil.albedo_color = Color(.92,.69,.19)
+			oil.albedo_color = COOKING_OIL
+			oil.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 			oil.roughness = .18
 			disk.material = oil
 			film.mesh = disk

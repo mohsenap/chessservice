@@ -1,0 +1,47 @@
+FILE: res://Audio/VegetablePizza/PizzaSauce.wav
+مواد از یخچال رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/VegetablePizza/ShreddedMozzarella.wav
+موتزارلای رشته‌ای رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/VegetablePizza/cheese.wav
+موتزارلای رشته‌ای و گودا را روی سس پخش کن. 👩‍🍳
+
+
+
+FILE: res://Audio/VegetablePizza/finished.wav
+وااای، چه پیتزای سبزیجات خوش‌رنگی! آفرین سرآشپز! سفارش مهمون آماده‌ست! 👩‍🍳
+
+
+
+FILE: res://Audio/VegetablePizza/serve.wav
+با پارو پیتزا را از تنور بیرون بیاور و روی تخته بگذار. 👩‍🍳
+
+
+
+FILE: res://Audio/VegetablePizza/vegetables.wav
+قارچ، حلقه‌های زیتون و دانه‌های ذرت را روی پنیر پخش کن. 👩‍🍳
+
+
+
+FILE: res://Audio/VegetablePizza/welcome.wav
+سلااام سرآشپز! امروز مهمونمون پیتزای سبزیجات سفارش داده. آماده‌ای؟ بزن بریم! 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/answer.mp3
+سلام، آشپزخونه‌ست. چی میل دارید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/vegetable_pizza.mp3
+سلام سرآشپز! لطفاً پیتزای سبزیجات برام آماده می‌کنید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/accept.mp3
+با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. 👩‍🍳

@@ -1,0 +1,222 @@
+FILE: res://Audio/JoojehKabab/BlackPepper.mp3
+فلفل سیاه رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Chicken.mp3
+مرغ کامل رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Colander.mp3
+آبکش رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/CuttingBoard.mp3
+تختهٔ برش رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/LemonJuice.mp3
+آب‌لیمو رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/MarinadeBowl.mp3
+کاسهٔ مرینت رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/MixBowl.mp3
+کاسهٔ مخلوط‌کن رو بردار و روی میز کارت بذار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Oil.mp3
+روغن رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Onion.mp3
+پیاز رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Platter.mp3
+دیس رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/PotLid.mp3
+در قابلمه رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Potato.mp3
+سیب‌زمینی رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/RiceBag.mp3
+کیسهٔ برنج رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/RiceCup.mp3
+پیمانه رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Saffron.mp3
+زعفران رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Salt.mp3
+نمک رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/SautePan.mp3
+ظرف شستن برنج رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/ServingTray.mp3
+سینی مرغ رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/StockPot.mp3
+قابلمه رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/TableKnife.mp3
+چاقو رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Teaspoon.mp3
+قاشق رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Tomatoes.mp3
+گوجه‌فرنگی رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/Yogurt.mp3
+ماست رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/boil.mp3
+آب و نمک را در قابلمه به جوش بیاور. آب خیساندن را خالی کن و برنج را اضافه کن. وقتی بیرون دانه نرم و مغزش کمی سفت بود، آبکش کن. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/bring_cart.mp3
+چرخ سرو رو بیار کنار میز. حواست به سفارش خوشمزه‌مون باشه! 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/cut.mp3
+همهٔ مواد و وسایل آماده است. مرغ را روی تخته بگذار و گوشت ران و سینه را به تکه‌های هم‌اندازه برش بزن. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/deliver.mp3
+گرفتیش! حالا آروم بذارش روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/deliver_table.mp3
+رسیدیم! سفارش رو از روی چرخ بردار و آروم روی میز مهمون بذار. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/drain.mp3
+برنج نیم‌پز را در آبکش بریز و کمی آب روی آن بگیر. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/finished.mp3
+وااای، چه جوجه کباب با پلو خوش‌رنگی! آفرین سرآشپز! سفارش مهمون آماده‌ست! 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/grill.mp3
+سیخ‌ها را روی کباب‌پز داغ بچین. چند بار بچرخان تا جوجه‌ها یکدست طلایی و گوجه‌ها برشته شوند. دمای مرکز مرغ باید به ۷۴ درجه برسد. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/load_cart.mp3
+سفارش آماده‌ست! آروم بذارش روی طبقهٔ بالای چرخ. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/marinade.mp3
+تکه‌های مرغ را از تخته به سینی منتقل کن. تخته و چاقو را بشوی و پیاز را هلالی ببر. زعفران دم‌کرده، ماست، آب‌لیمو، روغن، نمک و فلفل را با پیاز در کاسهٔ مخصوص مرینت مخلوط کن. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/measure.mp3
+برای چهار نفر سه پیمانه برنج از کیسه بردار و در ظرف بریز. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/plate.mp3
+پلو و ته‌دیگ را در یک دیس بکش. جوجه‌ها و گوجه‌های کبابی را در دیس دوم بچین. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/push_cart.mp3
+دست‌هات رو روی دسته بذار و چرخ رو تا کنار میز مهمون ببر. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/rest.mp3
+تکه‌های مرغ را به مایه اضافه کن، زیر و رو کن و در ظرف پوشیده دو ساعت در یخچال استراحت بده. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/steam.mp3
+برنج آبکش را روی سیب‌زمینی‌ها به شکل تپه بریز. چند سوراخ برای بخار ایجاد کن، در قابلمه را بگذار و روی شعلهٔ کم دم کن. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/tahdig.mp3
+سیب‌زمینی را حلقه کن. دو قاشق روغن کف قابلمه بریز و حلقه‌ها را در یک لایه بچین. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/thread.mp3
+حالا که پلو دم می‌کشد، پنج سیخ بردار. جوجه‌ها را روی چهار سیخ و چهار گوجه را جداگانه روی سیخ پنجم بکش. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/wash.mp3
+برنج را چند بار با آب سرد آرام بشور تا آبش روشن شود. بعد در آب و کمی نمک نیم ساعت بخیسان. 👩‍🍳
+
+
+
+FILE: res://Audio/JoojehKabab/welcome.mp3
+سلااام سرآشپز! امروز مهمونمون جوجه کباب با پلو سفارش داده. آماده‌ای؟ بزن بریم! 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/answer.mp3
+سلام، آشپزخونه‌ست. چی میل دارید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/joojeh_kabab.mp3
+سلام سرآشپز! لطفاً جوجه کباب با پلو برام آماده می‌کنید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/accept.mp3
+با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. 👩‍🍳

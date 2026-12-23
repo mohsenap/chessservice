@@ -1,0 +1,578 @@
+{
+  "Steps": [
+    {
+      "Step": 1,
+      "Action": "collect",
+      "Title": "برداشت بستهٔ کله و چهار پاچهٔ پاک‌شده",
+      "Prompt": "بستهٔ کله و چهار پاچهٔ پاک‌شده را از طبقهٔ پایین یخچال بردار و روی میز کار بگذار.",
+      "Target": "SheepPack",
+      "Item": "SheepPack"
+    },
+    {
+      "Step": 2,
+      "Action": "collect",
+      "Title": "برداشت سه پیاز",
+      "Prompt": "سه پیاز را از سبد سبزیجات بردار و روی میز کار بگذار.",
+      "Target": "Onion",
+      "Item": "Onion"
+    },
+    {
+      "Step": 3,
+      "Action": "collect",
+      "Title": "برداشت زردچوبه",
+      "Prompt": "زردچوبه را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Turmeric",
+      "Item": "Turmeric"
+    },
+    {
+      "Step": 4,
+      "Action": "collect",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "BlackPepper",
+      "Item": "BlackPepper"
+    },
+    {
+      "Step": 5,
+      "Action": "collect",
+      "Title": "برداشت شیشهٔ دارچین",
+      "Prompt": "شیشهٔ دارچین را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Cinnamon",
+      "Item": "Cinnamon"
+    },
+    {
+      "Step": 6,
+      "Action": "collect",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک را از کابینت ادویه بردار و روی میز کار بگذار.",
+      "Target": "Salt",
+      "Item": "Salt"
+    },
+    {
+      "Step": 7,
+      "Action": "collect",
+      "Title": "برداشت زودپز",
+      "Prompt": "زودپز را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "PressureCooker",
+      "Item": "PressureCooker"
+    },
+    {
+      "Step": 8,
+      "Action": "collect",
+      "Title": "برداشت تختهٔ برش",
+      "Prompt": "تختهٔ برش را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "CuttingBoard",
+      "Item": "CuttingBoard"
+    },
+    {
+      "Step": 9,
+      "Action": "collect",
+      "Title": "برداشت چاقو",
+      "Prompt": "چاقو را از کشوی چاقوها بردار و روی میز کار بگذار.",
+      "Target": "TableKnife",
+      "Item": "TableKnife"
+    },
+    {
+      "Step": 10,
+      "Action": "collect",
+      "Title": "برداشت ملاقه",
+      "Prompt": "ملاقه را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "Ladle",
+      "Item": "Ladle"
+    },
+    {
+      "Step": 11,
+      "Action": "unwrap",
+      "Title": "باز کردن سلفون",
+      "Prompt": "سلفون بسته را از روی کله و چهار پاچه جدا کن.",
+      "Target": "SheepPack"
+    },
+    {
+      "Step": 12,
+      "Action": "fill",
+      "Title": "افزودن آب سرد",
+      "Prompt": "در زودپز را کنار بگذار و از شیر سینک به زودپز آب سرد اضافه کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 13,
+      "Action": "boil",
+      "Title": "جوش اول بدون در",
+      "Prompt": "کله و چهار پاچه را در آب بگذار و زودپز باز را روی شعله به جوش بیاور.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 14,
+      "Action": "skim",
+      "Title": "کف‌گیری",
+      "Prompt": "با ملاقه کف روی آب را جمع کن و در سینک خالی کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 15,
+      "Action": "onions",
+      "Title": "آماده‌سازی پیاز",
+      "Prompt": "دو پیاز را پوست بگیر و روی تخته چهارقاچ کن. قاچ‌ها را داخل زودپز بریز.",
+      "Target": "CuttingBoard"
+    },
+    {
+      "Step": 16,
+      "Action": "spice",
+      "Title": "افزودن ادویه",
+      "Prompt": "یک قاشق چای‌خوری زردچوبه، نصف قاشق فلفل سیاه اضافه کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 17,
+      "Action": "cinnamon",
+      "Title": "باز کردن شیشهٔ دارچین",
+      "Prompt": "در شیشه را باز کن، یک چوب دارچین داخل زودپز بگذار و در شیشه را ببند.",
+      "Target": "Cinnamon"
+    },
+    {
+      "Step": 18,
+      "Action": "pressure",
+      "Title": "پخت تحت فشار",
+      "Prompt": "در زودپز را قفل کن و پس از بالا رفتن فشار، شعله را کم کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 19,
+      "Action": "rest",
+      "Title": "افت کامل فشار",
+      "Prompt": "شعله را خاموش کن. پس از افت طبیعی و کامل فشار، قفل را باز کن و در را بردار.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 20,
+      "Action": "finish",
+      "Title": "تنظیم نمک",
+      "Prompt": "چوب دارچین را خارج کن، نمک بزن و بگذار چند دقیقه بدون در قل بزند.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 21,
+      "Action": "collect",
+      "Title": "برداشت سینی بزرگ پاک‌کردن کله",
+      "Prompt": "سینی بزرگ پاک‌کردن کله را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "CarvingTray",
+      "Item": "CarvingTray"
+    },
+    {
+      "Step": 22,
+      "Action": "lift_head",
+      "Title": "انتقال کلهٔ پخته",
+      "Prompt": "کله را از زودپز روی سینی بزرگ بگذار.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 23,
+      "Action": "debone",
+      "Title": "جدا کردن استخوان‌ها",
+      "Prompt": "با چاقو گوشت را آزاد کن و استخوان‌ها را کنار سینی بگذار.",
+      "Target": "CarvingTray"
+    },
+    {
+      "Step": 24,
+      "Action": "tongue",
+      "Title": "جدا کردن زبان",
+      "Prompt": "زبان پخته را از فک جدا کن.",
+      "Target": "CarvingTray"
+    },
+    {
+      "Step": 25,
+      "Action": "cheeks",
+      "Title": "جدا کردن بناگوش",
+      "Prompt": "گوشت بناگوش دو طرف کله را جدا کن.",
+      "Target": "CarvingTray"
+    },
+    {
+      "Step": 26,
+      "Action": "eyes",
+      "Title": "پاک کردن دور چشم",
+      "Prompt": "گوشت دور هر دو چشم را نگه دار و کره‌های چشم را کنار استخوان‌ها بگذار.",
+      "Target": "CarvingTray"
+    },
+    {
+      "Step": 27,
+      "Action": "brain",
+      "Title": "جدا کردن مغز",
+      "Prompt": "مغز را از جمجمه جدا کن و در قسمت تمیز سینی بگذار.",
+      "Target": "CarvingTray"
+    },
+    {
+      "Step": 28,
+      "Action": "collect",
+      "Title": "برداشت دو دیس",
+      "Prompt": "دو دیس را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "Platter",
+      "Item": "Platter"
+    },
+    {
+      "Step": 29,
+      "Action": "collect",
+      "Title": "برداشت چهار سینی",
+      "Prompt": "چهار سینی را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "ServingTray",
+      "Item": "ServingTray"
+    },
+    {
+      "Step": 30,
+      "Action": "collect",
+      "Title": "برداشت چهار کاسهٔ آبگوشت",
+      "Prompt": "چهار کاسهٔ آبگوشت را از کابینت زیر ادویه‌ها بردار و روی میز کار بگذار.",
+      "Target": "BrothBowl",
+      "Item": "BrothBowl"
+    },
+    {
+      "Step": 31,
+      "Action": "plate",
+      "Title": "کشیدن کله و پاچه‌ها",
+      "Prompt": "در هر دیس دو پاچه، یک بناگوش و گوشت دور چشم بگذار. زبان و مغز را بین دیس‌ها تقسیم کن.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 32,
+      "Action": "move_pot",
+      "Title": "انتقال زودپز به میز کار",
+      "Prompt": "پس از خاموش شدن شعله، زودپز را از روی اجاق بردار و کنار دیس‌ها روی میز بگذار.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 33,
+      "Action": "glaze",
+      "Title": "آب دادن به دیس‌ها",
+      "Prompt": "از زودپز روی میز، روی هر دیس یک ملاقه آب طلایی کله‌پاچه بریز.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 34,
+      "Action": "soup",
+      "Title": "کشیدن آب کله‌پاچه",
+      "Prompt": "با ملاقه چهار کاسه آبگوشت بکش و روی دو سینی دیگر هر کدام دو کاسه بگذار.",
+      "Target": "PressureCooker"
+    },
+    {
+      "Step": 35,
+      "Action": "collect",
+      "Title": "برداشت چهار نان",
+      "Prompt": "چهار نان را از کمد نان بردار و روی میز کار بگذار.",
+      "Target": "Bread",
+      "Item": "Bread"
+    },
+    {
+      "Step": 36,
+      "Action": "collect",
+      "Title": "برداشت سبد سبزی خوردن",
+      "Prompt": "سبد سبزی خوردن را از یخچال بردار و روی میز کار بگذار.",
+      "Target": "Sabzi",
+      "Item": "Sabzi"
+    },
+    {
+      "Step": 37,
+      "Action": "collect",
+      "Title": "برداشت پیش‌دستی پیاز",
+      "Prompt": "پیش‌دستی پیاز را از کابینت ظروف بردار و روی میز کار بگذار.",
+      "Target": "OnionPlate",
+      "Item": "OnionPlate"
+    },
+    {
+      "Step": 38,
+      "Action": "side",
+      "Title": "چیدن مخلفات",
+      "Prompt": "سبزی شسته را کنار نان بگذار و آخرین پیاز را پوست بگیر و چهارقاچ کن. هر چهار قاچ را در پیش‌دستی بچین.",
+      "Target": "CuttingBoard"
+    },
+    {
+      "Step": 39,
+      "Action": "drinks",
+      "Title": "پر کردن چهار لیوان دوغ",
+      "Prompt": "از دستگاه دوغ چهار لیوان پر کن و کنار هر دیس دو لیوان بگذار.",
+      "Target": "Doogh"
+    },
+    {
+      "Step": 40,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Prompt": "چرخ را کنار میز کار بیاور.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 41,
+      "Action": "load_cart",
+      "Title": "بارگیری سینی‌ها",
+      "Prompt": "روی هر طبقه یک سینی بگذار.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 42,
+      "Action": "push_cart",
+      "Title": "رفتن به سالن",
+      "Prompt": "چرخ را تا میز چهار نفره ببر.",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    },
+    {
+      "Step": 43,
+      "Action": "deliver_table",
+      "Title": "سرو کله‌پاچه",
+      "Prompt": "چهار سینی را بچین و همان سبد سبزی را وسط میز بگذار. نوش جان!",
+      "Target": "ServingTray",
+      "TableSeats": 4
+    }
+  ],
+  "Materials": {
+    "SheepPack": {
+      "Units": 1,
+      "Source": "طبقهٔ پایین یخچال",
+      "Amount": "یک بسته"
+    },
+    "Onion": {
+      "Units": 3,
+      "Source": "سبد سبزیجات",
+      "Amount": "دو عدد برای پخت و یک عدد برای سرو"
+    },
+    "Turmeric": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "یک قاشق چای‌خوری"
+    },
+    "BlackPepper": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "نصف قاشق چای‌خوری"
+    },
+    "Cinnamon": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "یک چوب از شیشهٔ هفت‌تایی"
+    },
+    "Salt": {
+      "Units": 1,
+      "Source": "کابینت ادویه",
+      "Amount": "به میزان لازم"
+    },
+    "Platter": {
+      "Units": 2,
+      "Source": "کابینت ظروف",
+      "Amount": "دو دیس"
+    },
+    "ServingTray": {
+      "Units": 4,
+      "Source": "کابینت ظروف",
+      "Amount": "چهار سینی"
+    },
+    "BrothBowl": {
+      "Units": 4,
+      "Source": "کابینت زیر ادویه‌ها",
+      "Amount": "چهار کاسهٔ آبگوشت"
+    },
+    "Bread": {
+      "Units": 4,
+      "Source": "کمد نان",
+      "Amount": "چهار عدد"
+    },
+    "Sabzi": {
+      "Units": 1,
+      "Source": "یخچال",
+      "Amount": "یک سبد ریحان، تره، پیازچه، نعناع و تربچهٔ بدون برگ"
+    },
+    "Doogh": {
+      "Units": 4,
+      "Amount": "چهار لیوان",
+      "Source": "دستگاه دوغ"
+    }
+  },
+  "Description": {
+    "RequiredPay": "professional",
+    "PhasedCollection": true,
+    "Tools": [
+      "PressureCooker",
+      "CuttingBoard",
+      "TableKnife",
+      "Ladle",
+      "CarvingTray",
+      "Platter",
+      "ServingTray",
+      "BrothBowl",
+      "OnionPlate"
+    ],
+    "Description": "کله‌پاچهٔ گوسفندی با آبگوشت طلایی، نان، پیاز، سبزی خوردن و دوغ برای چهار نفر. زمان پخت در بازی کوتاه شده است."
+  },
+  "Voices": {
+    "Recordings": {
+      "foodscene/kalle_pache/sound/order.mp3": {
+        "Text": "[friendly] سلام سرآشپز! لطفاً کله پاچه برام آماده می‌کنید؟",
+        "Spoken": "سلام سرآشپز! لطفاً کله پاچه برام آماده می‌کنید؟"
+      },
+      "foodscene/kalle_pache/sound/welcome.mp3": {
+        "Text": "[excited] سلام سرآشپز 👩‍🍳!!! امروز یه دست کله‌پاچه بار می‌ذاریم، برای چهار نفر!",
+        "Spoken": "سلام سرآشپز! امروز یه دست کله‌پاچه بار می‌ذاریم، برای چهار نفر!"
+      },
+      "foodscene/kalle_pache/sound/SheepPack.mp3": {
+        "Text": "[upbeat] از طبقه‌ی پایین یخچال، بسته‌ی کَلّه و چهار تا پاچه رو بردار.",
+        "Spoken": "از طبقه‌ی پایین یخچال، بسته‌ی کَلّه و چهار تا پاچه رو بردار."
+      },
+      "foodscene/kalle_pache/sound/Onion.mp3": {
+        "Text": "[playful] سه تا پیاز می‌خوایم. دو تا واسه پخت، یکی هم واسه اشکِ شوقِ مشتری!",
+        "Spoken": "سه تا پیاز می‌خوایم. دو تا واسه پخت، یکی هم واسه اشکِ شوقِ مشتری!"
+      },
+      "foodscene/kalle_pache/sound/Turmeric.mp3": {
+        "Text": "[guiding] زردچوبه، فلفل سیاه، شیشه‌ی دارچین و نمک رو از کمد ادویه بردار.",
+        "Spoken": "زردچوبه، فلفل سیاه، شیشه‌ی دارچین و نمک رو از کمد ادویه بردار."
+      },
+      "foodscene/kalle_pache/sound/PressureCooker.mp3": {
+        "Text": "[upbeat] زودپز و ملاقه رو از کابینت پایینی بیار.",
+        "Spoken": "زودپز و ملاقه رو از کابینت پایینی بیار."
+      },
+      "foodscene/kalle_pache/sound/CuttingBoard.mp3": {
+        "Text": "[guiding] تخته‌ی برش رو از کابینت ظرف‌ها بردار.",
+        "Spoken": "تخته‌ی برش رو از کابینت ظرف‌ها بردار."
+      },
+      "foodscene/kalle_pache/sound/TableKnife.mp3": {
+        "Text": "[guiding] از کشو یه چاقوی تیز بردار.",
+        "Spoken": "از کشو یه چاقوی تیز بردار."
+      },
+      "foodscene/kalle_pache/sound/unwrap.mp3": {
+        "Text": "[curious] سلفون رو آروم بردار. [pleased] ببین چه خوب پاکش کردن!",
+        "Spoken": "سلفون رو آروم بردار. ببین چه خوب پاکش کردن!"
+      },
+      "foodscene/kalle_pache/sound/fill.mp3": {
+        "Text": "[guiding] درِ زودپز رو بذار کنار. از شیر آب سرد توش آب بریز.",
+        "Spoken": "درِ زودپز رو بذار کنار. از شیر آب سرد توش آب بریز."
+      },
+      "foodscene/kalle_pache/sound/boil.mp3": {
+        "Text": "[upbeat] کَلّه و پاچه‌ها رو بذار توی آب. جوشِ اول رو بدونِ در می‌گیریم.",
+        "Spoken": "کَلّه و پاچه‌ها رو بذار توی آب. جوشِ اول رو بدونِ در می‌گیریم."
+      },
+      "foodscene/kalle_pache/sound/skim.mp3": {
+        "Text": "[encouraging] آفرین! با ملاقه کفِ روی آب رو بگیر، تا آبگوشت شفاف بشه.",
+        "Spoken": "آفرین! با ملاقه کفِ روی آب رو بگیر، تا آبگوشت شفاف بشه."
+      },
+      "foodscene/kalle_pache/sound/onions.mp3": {
+        "Text": "[guiding] دو تا پیاز رو پوست بگیر و چهار قاچ کن. حالا بریزشون توی زودپز.",
+        "Spoken": "دو تا پیاز رو پوست بگیر و چهار قاچ کن. حالا بریزشون توی زودپز."
+      },
+      "foodscene/kalle_pache/sound/spice.mp3": {
+        "Text": "[animated] یه قاشق چای‌خوری زردچوبه و نصفِ اون فلفل سیاه. [pleased] چه رنگی گرفت!!!",
+        "Spoken": "یه قاشق چای‌خوری زردچوبه و نصفِ اون فلفل سیاه. چه رنگی گرفت!"
+      },
+      "foodscene/kalle_pache/sound/cinnamon.mp3": {
+        "Text": "[warm] درِ شیشه رو باز کن. یه چوب دارچین کافیه. درش رو هم ببند.",
+        "Spoken": "درِ شیشه رو باز کن. یه چوب دارچین کافیه. درش رو هم ببند."
+      },
+      "foodscene/kalle_pache/sound/pressure.mp3": {
+        "Text": "[guiding] درِ زودپز رو قفل کن. وقتی فشار بالا رفت، شعله رو کم کن.",
+        "Spoken": "درِ زودپز رو قفل کن. وقتی فشار بالا رفت، شعله رو کم کن."
+      },
+      "foodscene/kalle_pache/sound/rest.mp3": {
+        "Text": "[calm] شعله رو خاموش کن. صبر کن فشار کاملاً پایین بیاد، بعد در رو باز کن.",
+        "Spoken": "شعله رو خاموش کن. صبر کن فشار کاملاً پایین بیاد، بعد در رو باز کن."
+      },
+      "foodscene/kalle_pache/sound/finish.mp3": {
+        "Text": "[pleased] چوب دارچین رو بردار، نمک بزن و بذار چند تا قُل بزنه. بعد شعله رو خاموش کن.",
+        "Spoken": "چوب دارچین رو بردار، نمک بزن و بذار چند تا قُل بزنه. بعد شعله رو خاموش کن."
+      },
+      "foodscene/kalle_pache/sound/CarvingTray.mp3": {
+        "Text": "[guiding] سینی بزرگ رو از کابینت ظرف‌ها بیار، برای جدا کردن گوشت.",
+        "Spoken": "سینی بزرگ رو از کابینت ظرف‌ها بیار، برای جدا کردن گوشت."
+      },
+      "foodscene/kalle_pache/sound/lift_head.mp3": {
+        "Text": "[excited] به‌به، چه عطری!!! کَلّه رو آروم بذار روی سینی بزرگ.",
+        "Spoken": "به‌به، چه عطری! کَلّه رو آروم بذار روی سینی بزرگ."
+      },
+      "foodscene/kalle_pache/sound/debone.mp3": {
+        "Text": "[guiding] با چاقو گوشت رو از استخون جدا کن. استخون‌ها همین‌جا می‌مونن.",
+        "Spoken": "با چاقو گوشت رو از استخون جدا کن. استخون‌ها همین‌جا می‌مونن."
+      },
+      "foodscene/kalle_pache/sound/tongue.mp3": {
+        "Text": "[playful] زبون رو دربیار. [smiling] این یکی که دیگه حرف نداره!",
+        "Spoken": "زبون رو دربیار. این یکی که دیگه حرف نداره!"
+      },
+      "foodscene/kalle_pache/sound/cheeks.mp3": {
+        "Text": "[delighted] ببین بُناگوش چقدر نرم شده! هر دو طرف رو سالم جدا کن.",
+        "Spoken": "ببین بُناگوش چقدر نرم شده! هر دو طرف رو سالم جدا کن."
+      },
+      "foodscene/kalle_pache/sound/eyes.mp3": {
+        "Text": "[guiding] گوشتِ دور چشم‌ها رو جدا کن. خودِ چشم‌ها رو بذار کنار استخون‌ها.",
+        "Spoken": "گوشتِ دور چشم‌ها رو جدا کن. خودِ چشم‌ها رو بذار کنار استخون‌ها."
+      },
+      "foodscene/kalle_pache/sound/brain.mp3": {
+        "Text": "[gentle] مغز رو آروم بردار که سالم بمونه. بذارش سمتِ تمیزِ سینی.",
+        "Spoken": "مغز رو آروم بردار که سالم بمونه. بذارش سمتِ تمیزِ سینی."
+      },
+      "foodscene/kalle_pache/sound/Platter.mp3": {
+        "Text": "[upbeat] دو تا دیس و چهار تا سینی از کابینت ظرف‌ها بردار.",
+        "Spoken": "دو تا دیس و چهار تا سینی از کابینت ظرف‌ها بردار."
+      },
+      "foodscene/kalle_pache/sound/BrothBowl.mp3": {
+        "Text": "[guiding] چهار تا کاسه‌ی آبگوشت‌خوری هم از کابینت زیر ادویه‌ها بیار.",
+        "Spoken": "چهار تا کاسه‌ی آبگوشت‌خوری هم از کابینت زیر ادویه‌ها بیار."
+      },
+      "foodscene/kalle_pache/sound/plate.mp3": {
+        "Text": "[enthusiastic] توی هر دیس دو تا پاچه، بُناگوش و گوشتِ دور چشم بچین. زبون و مغز هم یادت نره!",
+        "Spoken": "توی هر دیس دو تا پاچه، بُناگوش و گوشتِ دور چشم بچین. زبون و مغز هم یادت نره!"
+      },
+      "foodscene/kalle_pache/sound/move_pot.mp3": {
+        "Text": "[guiding] شعله خاموشه. زودپز رو با دو تا دسته‌ش بردار و بذار روی میز کار.",
+        "Spoken": "شعله خاموشه. زودپز رو با دو تا دسته‌ش بردار و بذار روی میز کار."
+      },
+      "foodscene/kalle_pache/sound/glaze.mp3": {
+        "Text": "[pleased] یه ملاقه از این آبِ طلایی روی هر دیس بریز. [excited] چه برقی افتاد!!!",
+        "Spoken": "یه ملاقه از این آبِ طلایی روی هر دیس بریز. چه برقی افتاد!"
+      },
+      "foodscene/kalle_pache/sound/soup.mp3": {
+        "Text": "[warm] چهار کاسه آبگوشت بکش. توی هر سینیِ خالی دو تا کاسه بذار.",
+        "Spoken": "چهار کاسه آبگوشت بکش. توی هر سینیِ خالی دو تا کاسه بذار."
+      },
+      "foodscene/kalle_pache/sound/Bread.mp3": {
+        "Text": "[playful] چهار تا نون از کمد بیار. [smiling] این آبگوشت که بی‌تِلیت نمی‌شه!",
+        "Spoken": "چهار تا نون از کمد بیار. این آبگوشت که بی‌تِلیت نمی‌شه!"
+      },
+      "foodscene/kalle_pache/sound/Sabzi.mp3": {
+        "Text": "[upbeat] سبدِ سبزی خوردن رو از یخچال بردار. همین سبد رو می‌بریم سر میز.",
+        "Spoken": "سبدِ سبزی خوردن رو از یخچال بردار. همین سبد رو می‌بریم سر میز."
+      },
+      "foodscene/kalle_pache/sound/OnionPlate.mp3": {
+        "Text": "[guiding] یه پیش‌دستی از کابینت بردار، برای پیازِ کنار غذا.",
+        "Spoken": "یه پیش‌دستی از کابینت بردار، برای پیازِ کنار غذا."
+      },
+      "foodscene/kalle_pache/sound/side.mp3": {
+        "Text": "[guiding] نون و سبزی رو بچین. پیازِ آخر رو پوست بگیر و چهار قاچش رو بذار توی پیش‌دستی.",
+        "Spoken": "نون و سبزی رو بچین. پیازِ آخر رو پوست بگیر و چهار قاچش رو بذار توی پیش‌دستی."
+      },
+      "foodscene/kalle_pache/sound/drinks.mp3": {
+        "Text": "[upbeat] چهار لیوان دوغِ خنک بریز. کنار هر دیس دو تا لیوان بذار.",
+        "Spoken": "چهار لیوان دوغِ خنک بریز. کنار هر دیس دو تا لیوان بذار."
+      },
+      "foodscene/kalle_pache/sound/bring_cart.mp3": {
+        "Text": "[animated] بریم سراغ چرخِ چهار طبقه! از تنور فاصله بگیر و چرخ رو بیار کنار میز.",
+        "Spoken": "بریم سراغ چرخِ چهار طبقه! از تنور فاصله بگیر و چرخ رو بیار کنار میز."
+      },
+      "foodscene/kalle_pache/sound/load_cart.mp3": {
+        "Text": "[guiding] هر سینی رو روی یه طبقه بذار. حواست به کاسه‌های داغ باشه.",
+        "Spoken": "هر سینی رو روی یه طبقه بذار. حواست به کاسه‌های داغ باشه."
+      },
+      "foodscene/kalle_pache/sound/push_cart.mp3": {
+        "Text": "[smiling] آروم بریم سمت سالن. [playful] بوی کَلّه‌پاچه زودتر از ما رسیده!",
+        "Spoken": "آروم بریم سمت سالن. بوی کَلّه‌پاچه زودتر از ما رسیده!"
+      },
+      "foodscene/kalle_pache/sound/deliver_table.mp3": {
+        "Text": "[warm] چهار سینی رو روی میز بچین و سبد سبزی رو بذار وسط.",
+        "Spoken": "چهار سینی رو روی میز بچین و سبد سبزی رو بذار وسط."
+      },
+      "foodscene/kalle_pache/sound/finished.mp3": {
+        "Text": "[excited] دستت طلا، سرآشپز 👩‍🍳!!! [warm] کله‌پاچه‌ی چهارنفره آماده‌ست. نوشِ جان!",
+        "Spoken": "دستت طلا، سرآشپز! کله‌پاچه‌ی چهارنفره آماده‌ست. نوشِ جان!"
+      },
+      "foodscene/kalle_pache/sound/deliver.mp3": {
+        "Text": "[encouraging] حالا ببرش روی میز کار.",
+        "Spoken": "حالا ببرش روی میز کار."
+      }
+    },
+    "Voice": "fa-IR-DilaraNeural",
+    "Policy": "Text retains ElevenLabs directions. Spoken is the plain Microsoft TTS script. Play one cue per grouped pickup or cooking action."
+  }
+}

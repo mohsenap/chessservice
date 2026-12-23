@@ -1,0 +1,181 @@
+Makaroni voice prompts (36 entries)
+Copy only the text after each FILE line; every prompt ends with the chef and smile emojis.
+The existing order.mp3 has no transcript in the recipe plan and is not included.
+
+FILE: res://Audio/Makaroni/BlackPepper.mp3
+فلفل سیاه رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Colander.mp3
+آبکش رو بردار و بیار روی میز کار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Cumin.mp3
+زیره رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/CuttingBoard.mp3
+تختهٔ برش رو بردار و بیار روی میز کار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/GroundBeef.mp3
+گوشت چرخ‌کرده رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Oil.mp3
+روغن رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Onion.mp3
+پیاز رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Paprika.mp3
+پاپریکا رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Plate.mp3
+یه بشقاب تمیز بردار و روی میز بذار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/PotLid.mp3
+درِ قابلمه رو بردار و بیار روی میز کار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Potato.mp3
+سیب‌زمینی رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Salt.mp3
+نمک رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/ServingTray.mp3
+سینی سرو رو بردار و بیار روی میز کار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Spaghetti.mp3
+ماکارانی رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Spatula.mp3
+کفگیر رو از دسته بگیر و بیار کنار تابه. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/StockPot.mp3
+قابلمه رو بردار و بیار روی میز کار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/TableKnife.mp3
+چاقو رو بردار و بیار روی میز کار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/TomatoPaste.mp3
+رب گوجه‌فرنگی رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/Turmeric.mp3
+زردچوبه رو بردار. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/boil.mp3
+قابلمه را کنار سینک از آب پر کن. روی اجاق بگذار، نمک اضافه کن و آب را به جوش بیاور. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/brown.mp3
+گوشت را اضافه کن و تابه را تکان بده تا گوشت تفت بخورد. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/chop.mp3
+روی تخته پیاز را نگینی خرد کن و سیب‌زمینی را برای ته‌دیگ حلقه کن. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/dish.mp3
+قابلمه را بالای دیس برگردان تا ماکارونی و ته‌دیگ روی دیس قرار بگیرند. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/drain.mp3
+آبکش را در سینک بگذار و رشته‌ها را داخل آن خالی کن. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/finished.mp3
+وااای، چه ماکارانی خوش‌رنگی! آفرین سرآشپز! سفارش مهمون آماده‌ست! 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/layer.mp3
+رشته و مایهٔ گوشتی را لایه‌لایه روی سیب‌زمینی‌ها بریز. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/pasta.mp3
+رشته‌ها را در آب جوش بریز و هم بزن. وقتی هنوز مغز رشته کمی سفت است، وقت آبکش کردن است. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/sauce.mp3
+زردچوبه، فلفل سیاه، پاپریکا و کمی زیره بریز. رب را تفت بده، کمی آب اضافه کن و بگذار مایه غلیظ شود. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/saute.mp3
+ماهیتابه را روی شعله بگذار. پیاز را با کمی روغن تفت بده تا طلایی شود. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/serve.mp3
+سفارش رو بچین و آمادهٔ سرو کن. چه عطر خوبی! 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/steam.mp3
+در قابلمه را بگذار. روی شعلهٔ کم دم بده تا رشته‌ها مزه بگیرند و ته‌دیگ طلایی شود. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/tahdig.mp3
+کف قابلمه کمی روغن بریز و حلقه‌های سیب‌زمینی را کنار هم بچین. 👩‍🍳 
+
+
+
+FILE: res://Audio/Makaroni/welcome.mp3
+سلااام سرآشپز! امروز مهمونمون ماکارانی سفارش داده. آماده‌ای؟ بزن بریم! 👩‍🍳 
+
+
+
+FILE: res://Audio/OrderCall/answer.mp3
+سلام، آشپزخونه‌ست. چی میل دارید؟ 👩‍🍳 
+
+
+
+FILE: res://Audio/OrderCall/makaroni.mp3
+سلام سرآشپز! لطفاً ماکارانی برام آماده می‌کنید؟ 👩‍🍳 
+
+
+
+FILE: res://Audio/OrderCall/accept.mp3
+با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. 👩‍🍳 

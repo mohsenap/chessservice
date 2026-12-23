@@ -1,0 +1,27 @@
+FILE: res://Audio/RoastBeef/RoastBeef.wav
+رست‌بیف رو بردار و بیار روی میز کار. 👩‍🍳
+
+
+
+FILE: res://Audio/RoastBeef/add_meat.wav
+تکه‌های رست‌بیف را روی پنیر پخش کن. 👩‍🍳
+
+
+
+FILE: res://Audio/RoastBeef/welcome.wav
+سلااام سرآشپز! امروز مهمونمون پیتزای رست‌بیف سفارش داده. آماده‌ای؟ بزن بریم! 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/answer.mp3
+سلام، آشپزخونه‌ست. چی میل دارید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/roastbeef_pizza.mp3
+سلام سرآشپز! لطفاً پیتزای رست‌بیف برام آماده می‌کنید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/accept.mp3
+با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. 👩‍🍳

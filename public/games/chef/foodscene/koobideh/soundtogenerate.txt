@@ -1,0 +1,152 @@
+foodscene/koobideh/sound/order.mp3
+[warm] [excited] سلام سرآشپز! امشب چهار نفریم. دو دیس چلوکباب کوبیده با گوجه و ته‌دیگ برامون می‌فرستین؟ ☎️
+
+foodscene/koobideh/sound/welcome.mp3
+[cheerful] بوی کباب که بلند بشه، خود مهمونا راه میز رو پیدا می‌کنن! آماده‌ای چهار سیخ کوبیده بزنیم؟ 👨‍🍳
+
+foodscene/koobideh/sound/deliver.mp3
+[encouraging] عالیه، حالا ببرش روی میز کار. 🙌
+
+foodscene/koobideh/sound/finished.mp3
+[proud] دو دیس داغ، چهار تا کوبیده و یه میز پر از لبخند! دستت طلا، سرآشپز. 🌟
+
+foodscene/koobideh/sound/LambShoulder.mp3
+[friendly] از یخچال گوشت سردست رو بردار. پایهٔ کبابمون همینه. 👩‍🍳
+
+foodscene/koobideh/sound/LambFlank.mp3
+[friendly] قلوه‌گاه رو هم از یخچال بیار تا کبابمون آبدار بمونه. 👩‍🍳
+
+foodscene/koobideh/sound/KebabButter.mp3
+[friendly] کره رو از یخچال بیار، آخر کار یه غافلگیری خوش‌عطر داریم! 👩‍🍳
+
+foodscene/koobideh/sound/Onion.mp3
+[playful] چهار تا پیاز از سبد بردار. اشکت درنیاد سرآشپز! 🧅
+
+foodscene/koobideh/sound/MeatGrinder.mp3
+[friendly] چرخ گوشت توی کابینت پایینه. بیارش روی میز. 👩‍🍳
+
+foodscene/koobideh/sound/BoxGrater.mp3
+[friendly] رنده رو از کابینت بردار. امروز با قسمت ریزش کار داریم. 👩‍🍳
+
+foodscene/koobideh/sound/OnionCloth.mp3
+[friendly] پارچهٔ تمیز رو هم بیار تا آب پیازها رو بگیریم. 👩‍🍳
+
+foodscene/koobideh/sound/KebabTray.mp3
+[friendly] سینی مخصوص کباب رو از کابینت دربیار. 👩‍🍳
+
+foodscene/koobideh/sound/Paprika.mp3
+[friendly] برای رنگ و عطر مایه کمی پاپریکا لازم داریم. 👩‍🍳
+
+foodscene/koobideh/sound/Sumac.mp3
+[friendly] سماق رو یادت نره، ترشی ملایمش به کباب میاد. 👩‍🍳
+
+foodscene/koobideh/sound/CuttingBoard.mp3
+[guiding] تختهٔ برش رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/TableKnife.mp3
+[guiding] چاقو رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/MarinadeBowl.mp3
+[guiding] کاسهٔ استیل مخصوص مرینت را بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Oil.mp3
+[guiding] روغن رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Salt.mp3
+[guiding] نمک رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/BlackPepper.mp3
+[guiding] فلفل سیاه رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Teaspoon.mp3
+[guiding] قاشق رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/StockPot.mp3
+[guiding] قابلمه رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/RiceCup.mp3
+[guiding] پیمانه رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/RiceBag.mp3
+[guiding] کیسهٔ برنج رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/SautePan.mp3
+[guiding] ظرف شستن برنج رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/PotLid.mp3
+[guiding] در قابلمه رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Colander.mp3
+[guiding] آبکش رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Potato.mp3
+[guiding] سیب‌زمینی رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Platter.mp3
+[guiding] دیس رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/Tomatoes.mp3
+[guiding] گوجه‌فرنگی رو بردار. 👩‍🍳
+
+foodscene/koobideh/sound/grate.mp3
+[playful] یه پیاز، دو تا، سه تا، چهار تا! همه رو ریز رنده کن. حالا وقتشه اشکاتو پاک کنی! 🧅
+
+foodscene/koobideh/sound/squeeze.mp3
+[focused] گوشه‌های پارچه رو جمع کن و خوب بفشار. برای کباب، تفالهٔ نرم پیاز رو نگه می‌داریم. 💧
+
+foodscene/koobideh/sound/grind.mp3
+[confident] سردست و قلوه‌گاه رو تکه کن و با هم از چرخ رد کن. صدای چرخ گوشت رو می‌شنوی؟ 🥩
+
+foodscene/koobideh/sound/regrind.mp3
+[encouraging] یه دور دیگه چرخش کن. ببین بافت گوشت چقدر یکدست‌تر شد! ✨
+
+foodscene/koobideh/sound/knead.mp3
+[energetic] پیاز، نمک، فلفل سیاه، پاپریکا و کمی سماق! مایه رو تا بزن و حسابی ورز بده تا چسبنده بشه. 💪
+
+foodscene/koobideh/sound/rest.mp3
+[gentle] روی کاسه رو بپوشون و بذارش توی یخچال. دو ساعت فرصت داریم به پلومون برسیم. ❄️
+
+foodscene/koobideh/sound/measure.mp3
+[cheerful] برای چهار نفر سه پیمانه برنج بردار. حواست به پیمانهٔ سوم هست؟ 🍚
+
+foodscene/koobideh/sound/wash.mp3
+[calm] برنج رو آروم بشور تا آبش زلال بشه، بعد با نمک بذار خیس بخوره. 💦
+
+foodscene/koobideh/sound/boil.mp3
+[guiding] آب که جوش اومد برنج رو بریز توی قابلمه. دونه‌ها که قد کشیدن آمادهٔ آبکشن. 🍲
+
+foodscene/koobideh/sound/drain.mp3
+[focused] وقت آبکشه! آب برنج رو خالی کن و یه آب ملایم روش بگیر. 💧
+
+foodscene/koobideh/sound/tahdig.mp3
+[playful] سیب‌زمینی‌ها رو حلقه کن و کف قابلمهٔ روغنی بچین. سر این ته‌دیگ دعوا می‌شه! 🥔
+
+foodscene/koobideh/sound/steam.mp3
+[warm] برنج رو روی سیب‌زمینی‌ها بریز، چند راه برای بخار باز کن و در قابلمه رو بذار. 🍚
+
+foodscene/koobideh/sound/retrieve.mp3
+[delighted] دو ساعت گذشت! کاسه رو از یخچال بیار. ببین مایه چطور خودش رو گرفته! ⏳
+
+foodscene/koobideh/sound/thread.mp3
+[focused] چهار چونه بگیر، گوشت رو دور سیخ پهن کن و با انگشت شیار بنداز. گوجه‌ها رو هم بشور و سیخ کن. 🍅
+
+foodscene/koobideh/sound/grill.mp3
+[excited] صدای جلز و ولز رو می‌شنوی؟ سیخ‌ها رو به نوبت بچرخون تا دو طرف کباب‌ها برشته بشه. 🔥
+
+foodscene/koobideh/sound/butter.mp3
+[delighted] حالا نوبت کره‌ست! کره رو توی سینی تمیز بذار و هر چهار سیخ داغ رو توش بغلتون. 🧈
+
+foodscene/koobideh/sound/plate.mp3
+[proud] چه ته‌دیگ طلایی‌ای! توی هر دیس کنار پلو دو تا کوبیده و دو تا گوجه بذار. 🍽️
+
+foodscene/koobideh/sound/bring_cart.mp3
+[upbeat] چرخ پذیرایی رو بیار، مهمون‌ها منتظرن! 🛒
+
+foodscene/koobideh/sound/load_cart.mp3
+[careful] هر دو دیس رو کنار هم روی چرخ بذار. مواظب باش، هنوز داغن! 🔥
+
+foodscene/koobideh/sound/push_cart.mp3
+[happy] بریم سمت سالن. بوی کباب تا اون سر رستوران پیچیده! 🛎️
+
+foodscene/koobideh/sound/deliver_table.mp3
+[warm] اینم دو دیس چلوکباب کوبیده، با ته‌دیگ ترد و گوجهٔ کبابی. نوش جان! 😋
